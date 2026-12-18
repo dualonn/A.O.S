@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// People in the HUD: a folding "People" section in the research panel (classes, needs met and
@@ -10,7 +11,8 @@ using UnityEngine.UI;
 /// world's classes with what each needs and likes, schooling, and what to build next. Also puts
 /// comfort decorations on the houses in view.
 /// </summary>
-public class PeoplePanel : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class PeoplePanel : MonoBehaviour
 {
     public static PeoplePanel Instance { get; private set; }
 

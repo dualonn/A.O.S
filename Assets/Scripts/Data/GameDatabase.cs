@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Lists every age, resource, building and technology in the game, plus free mode tuning.
 /// Lives at Resources/GameDatabase so the settlement can load it from any scene.
 /// </summary>
 [CreateAssetMenu(fileName = "GameDatabase", menuName = "Age of Stickman/Game Database")]
+[NoAutoStaticsCleanup]
 public class GameDatabase : ScriptableObject
 {
     public const string ResourcePath = "GameDatabase";

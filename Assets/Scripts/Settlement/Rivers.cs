@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The rivers-and-sea buildings, by id: bridges and fords (placed in lines over water, like
@@ -7,7 +8,8 @@ using UnityEngine;
 /// ferry). The data assets come from Tools > Age of Stickman > Setup Rivers; this is what the
 /// game needs to know about them beyond their BuildingDefinition.
 /// </summary>
-public static class RiverCatalog
+[AutoStaticsCleanup]
+public static partial class RiverCatalog
 {
     public enum Kind { None, Bridge, Fishing, Harbour }
 
@@ -16,7 +18,7 @@ public static class RiverCatalog
     public struct HarbourInfo { public int ferrySeats; public float ferrySpeed; public int tier; }
 
     /// <summary>Bridges: how far out from the bank (tiles) a piece can stand.</summary>
-    public static readonly Dictionary<string, BridgeInfo> Bridges = new Dictionary<string, BridgeInfo>
+    [NoAutoStaticsCleanup] public static readonly Dictionary<string, BridgeInfo> Bridges = new Dictionary<string, BridgeInfo>
     {
         { "RiverFord", new BridgeInfo { reach = 1 } },
         { "RiverBridgeWood", new BridgeInfo { reach = 3 } },
@@ -27,7 +29,7 @@ public static class RiverCatalog
     };
 
     /// <summary>Fishing: the catch (water tiles, shoals count double) for full output, and the least water to build at all.</summary>
-    public static readonly Dictionary<string, FishingInfo> Fishing = new Dictionary<string, FishingInfo>
+    [NoAutoStaticsCleanup] public static readonly Dictionary<string, FishingInfo> Fishing = new Dictionary<string, FishingInfo>
     {
         { "RiverFishingDock", new FishingInfo { fullFish = 20f, minWater = 5 } },
         { "RiverFishery", new FishingInfo { fullFish = 26f, minWater = 6 } },
@@ -36,7 +38,7 @@ public static class RiverCatalog
     };
 
     /// <summary>Harbours: ferry seats and speed, and the age band of their boats (0 = reed rafts .. 5 = hover-barges).</summary>
-    public static readonly Dictionary<string, HarbourInfo> Harbours = new Dictionary<string, HarbourInfo>
+    [NoAutoStaticsCleanup] public static readonly Dictionary<string, HarbourInfo> Harbours = new Dictionary<string, HarbourInfo>
     {
         { "RiverRaftLanding", new HarbourInfo { ferrySeats = 3, ferrySpeed = 2.2f, tier = 0 } },
         { "RiverGalleyDock", new HarbourInfo { ferrySeats = 5, ferrySpeed = 2.5f, tier = 1 } },

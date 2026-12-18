@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Talking to the people of a world: a small badge under the top bar (on worlds with natives)
@@ -9,7 +10,8 @@ using UnityEngine.UI;
 /// gifts, tribute, peace, trade and alliance. At home, clicking a raider camp offers to buy the
 /// bandits off. Also brings allied warriors into the scene when they come to help.
 /// </summary>
-public class DiplomacyPanel : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class DiplomacyPanel : MonoBehaviour
 {
     public static DiplomacyPanel Instance { get; private set; }
 

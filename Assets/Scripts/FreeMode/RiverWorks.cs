@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Rivers and the sea in the free mode scene:
@@ -11,6 +12,7 @@ using UnityEngine;
 ///   outside your settlement's safe zone. Sink the boats first and the raiders aboard drown.
 /// Added to the free mode controller; nothing here is saved (bridges are buildings, the rest is live).
 /// </summary>
+[NoAutoStaticsCleanup]
 public class RiverWorks : MonoBehaviour
 {
     public static RiverWorks Instance { get; private set; }

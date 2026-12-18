@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Shared extension points so several systems can feed mood, production, research and growth
@@ -7,7 +8,8 @@ using System.Collections.Generic;
 /// with Add(...) (adding the same static method twice is ignored). Every source runs on the
 /// world currently being ticked (State is that world's while TickBackground runs).
 /// </summary>
-public static class SettlementHooks
+[AutoStaticsCleanup]
+public static partial class SettlementHooks
 {
     /// <summary>Adds mood reasons for the world being worked out: add(amount, reason). Runs once a second per world.</summary>
     public delegate void MoodSource(Settlement s, Action<float, string> add);

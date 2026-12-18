@@ -21,7 +21,7 @@ public static partial class PlaceholderArt
     {
         get
         {
-            var controller = Object.FindFirstObjectByType<FreeModeController>();
+            var controller = Object.FindAnyObjectByType<FreeModeController>();
             return controller != null ? controller.unitScale : 0.42f;
         }
     }

@@ -1,8 +1,10 @@
+using Unity.Scripting.LifecycleManagement;
 /// <summary>
 /// Fragments of the world's history, carved on lore stones and gathered in the journal. They hint
 /// at what lies further out: the old kingdoms, the barrow kings, and the lights in the sky.
 /// </summary>
-public static class Lore
+[AutoStaticsCleanup]
+public static partial class Lore
 {
     public struct Entry
     {
@@ -23,7 +25,7 @@ public static class Lore
     private const int Desert = (int)Biome.Desert, Tundra = (int)Biome.Tundra, Swamp = (int)Biome.Swamp,
         Volcanic = (int)Biome.Volcanic, Crystal = (int)Biome.Crystal;
 
-    public static readonly Entry[] Entries =
+    [NoAutoStaticsCleanup] public static readonly Entry[] Entries =
     {
         new Entry("The First Fire",
             "Before the first fire there was only the long dark and the hungry things in it. The one who struck the spark is not named here: only that they kept it burning, and that others came to sit by it."),

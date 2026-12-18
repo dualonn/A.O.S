@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>One line of the Chronicle: something worth remembering, and when.</summary>
 [Serializable]
@@ -516,6 +517,7 @@ public class XAchievement
 }
 
 /// <summary>The achievements, across every part of the game. Built once per database.</summary>
+[NoAutoStaticsCleanup]
 public static class XAchievements
 {
     private static List<XAchievement> all;

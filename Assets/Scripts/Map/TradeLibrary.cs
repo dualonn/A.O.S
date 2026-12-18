@@ -1,10 +1,12 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The caravans' looks, by vehicle tier (ox wagon .. hover freighter): looping frames drawn side on,
 /// facing right. Made by Tools > Age of Stickman > Setup Caravans (Assets/Resources/TradeLibrary.asset).
 /// </summary>
+[NoAutoStaticsCleanup]
 public class TradeLibrary : ScriptableObject
 {
     [System.Serializable]

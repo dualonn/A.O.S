@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Pathfinding over the free mode map: A* on tiles, 8 directions, water blocked,
@@ -7,6 +8,7 @@ using UnityEngine;
 /// Walls block everyone and gates block raiders. Raiders still plan through walls at a high
 /// cost: they go round through any gap, and only break through when there's no way round.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class MapNavigator
 {
     /// <summary>Set while a free mode map is active; null elsewhere (units then walk straight).</summary>
@@ -494,6 +496,7 @@ public class MapNavigator
 /// re-planning when the goal moves or the old plan gets stale. A trip that needs a long way
 /// round (the crossing of a river far off) is planned in full in the background, and kept.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class PathFollower
 {
     private List<Vector3> path = new List<Vector3>();

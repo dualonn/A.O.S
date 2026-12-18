@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Quest objectives on the map: a banner where a hero must go, a lair where a named boss sleeps
@@ -8,6 +9,7 @@ using UnityEngine;
 /// points at, and a marker for each on the zoomed-out maps. Tells the settlement when a hero
 /// arrives or a boss falls.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class QuestMarkers : MonoBehaviour
 {
     public static QuestMarkers Instance { get; private set; }

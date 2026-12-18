@@ -1,11 +1,13 @@
 using UnityEngine;
 using static Painter;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Iron Age and Classical Age buildings, ore deposits and resource icons.
 /// Same conventions as BuildingArt: drawn in grid cells, t runs 0..1 across the loop,
 /// upgrades (level) add visible changes. Crewed towers are roofless; the game adds the crew.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static partial class PlaceholderArt
 {
     private static readonly Color IronOreRock = new Color(0.5f, 0.42f, 0.4f);

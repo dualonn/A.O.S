@@ -1,12 +1,14 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The in-game pause menu: Escape, with no window open and nothing selected, stops the game and
 /// offers Resume, Save, Settings, Controls, Main menu and Quit.
 /// </summary>
-public class PauseMenu : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class PauseMenu : MonoBehaviour
 {
     private static PauseMenu instance;
 

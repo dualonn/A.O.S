@@ -1,13 +1,15 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Shows one settlement building in the free mode scene: its sprite (scaffolded while
 /// building, darkened when ruined), a progress/health bar, and a status label.
 /// Buildings that train units keep their troops alive here while the scene is open.
 /// </summary>
-public class BuildingView : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class BuildingView : MonoBehaviour
 {
     public BuildingState State { get; private set; }
     public BuildingDefinition Definition { get; private set; }

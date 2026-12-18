@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The sea on the world you're looking at (the Settlement keeps the numbers, SeaSim.cs):
@@ -13,6 +14,7 @@ using UnityEngine;
 /// - Lighthouse beams burn raiders', pirates' and monsters' hulls, and speed ships along.
 /// Created by the sea panel; nothing here is saved.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class SeaWorks : MonoBehaviour
 {
     public static SeaWorks Instance { get; private set; }

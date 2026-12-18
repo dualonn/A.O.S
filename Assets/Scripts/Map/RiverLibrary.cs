@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Rivers-and-sea things the scene needs that aren't buildings: the raiders' boats by age band
 /// (they carry a raid in from the sea), and a splash. Made by Tools > Age of Stickman > Setup Rivers
 /// (Assets/Resources/RiverLibrary.asset).
 /// </summary>
+[NoAutoStaticsCleanup]
 public class RiverLibrary : ScriptableObject
 {
     [Tooltip("Raiders' boats, by age band: dugout canoes, longboats, steam launches, hover-skiffs.")]

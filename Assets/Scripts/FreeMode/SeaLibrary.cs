@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The sea's art for the scene: fishing boats (dugout to void skiff), merchant ships (round ship to
@@ -8,6 +9,7 @@ using UnityEngine;
 /// plus the pirates' ships. Made by Tools > Age of Stickman > Setup Sea (Resources/SeaLibrary). Without
 /// it the sea still works; boats and ships are drawn as plain shapes.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class SeaLibrary : ScriptableObject
 {
     public const string ResourcePath = "SeaLibrary";

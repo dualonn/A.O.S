@@ -3,6 +3,7 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The random events' card: a title, a few lines of what's happening and up to three choices
@@ -10,6 +11,7 @@ using UnityEngine.UI;
 /// waits behind a small badge under the top bar until it passes; the badge also lists the effects
 /// in force and what happened recently.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class EventPanel : MonoBehaviour
 {
     private Settlement settlement;

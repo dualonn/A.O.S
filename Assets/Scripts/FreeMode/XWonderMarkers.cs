@@ -1,12 +1,14 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Natural wonders stand out on the map. Zoomed out (overview and strategy map) each has its own
 /// icon on a soft golden glow, bigger than other sites', with its name and blessing on hover; one
 /// not yet seen pulses. Up close, a small icon bobs over a wonder nobody has visited yet.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class XWonderMarkers : MonoBehaviour
 {
     private FreeModeController controller;

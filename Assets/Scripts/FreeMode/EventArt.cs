@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Art for the random events: an icon for each kind of event, the fallen star and lost cart that
@@ -7,6 +8,7 @@ using UnityEngine;
 /// Tools > Age of Stickman > Setup Events, kept in Resources so the scene can find it.
 /// </summary>
 [CreateAssetMenu(fileName = "EventArt", menuName = "Age of Stickman/Event Art")]
+[NoAutoStaticsCleanup]
 public class EventArt : ScriptableObject
 {
     public const string ResourcePath = "EventArt";

@@ -2,12 +2,14 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The Credits window: who made the game, the sounds and music (Resources/Audio/CREDITS, every
 /// line shown as written, since attribution licences ask for that) and the fonts. Scrolls.
 /// Opens from the HUD or the title screen: CreditsPanel.Open(canvasRoot).
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class CreditsPanel
 {
     /// <summary>The name on the "Made by" line.</summary>

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Shared free mode art (ground, path, scenery, UI). Lives at Resources/ArtLibrary.
@@ -8,7 +9,8 @@ using UnityEngine;
 /// replace any sprite here with hand-made art and the game uses it.
 /// </summary>
 [CreateAssetMenu(fileName = "ArtLibrary", menuName = "Age of Stickman/Art Library")]
-public class ArtLibrary : ScriptableObject
+[AutoStaticsCleanup]
+public partial class ArtLibrary : ScriptableObject
 {
     public const string ResourcePath = "ArtLibrary";
 

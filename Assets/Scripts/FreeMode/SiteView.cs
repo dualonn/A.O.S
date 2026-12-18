@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// A wild site on the map and what happens there:
@@ -11,6 +12,7 @@ using UnityEngine;
 /// - Caches and lost caravans: walk a unit over one.
 /// - Lore stones: a unit nearby reads it into the journal.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class SiteView : MonoBehaviour
 {
     public static readonly List<SiteView> Live = new List<SiteView>();

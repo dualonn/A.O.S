@@ -2,6 +2,7 @@ using System;
 using System.Text;
 using UnityEngine;
 using Random = UnityEngine.Random;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>The seasons of a world's year (which ones it has depends on its climate).</summary>
 public enum Season { Spring, Summer, Autumn, Winter, DrySeason, WetSeason, Rains, Still }
@@ -16,6 +17,7 @@ public enum Climate { Temperate, Cold, Arid, Tropical, Volcanic, Airless }
 /// The weather's effect on fighting on the world you're looking at, kept here so units can read
 /// it cheaply (Settlement updates it as the weather changes). All 1 when there's no weather.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class WeatherFx
 {
     /// <summary>How fast everyone on foot moves (rain, snow and sandstorms slow them).</summary>

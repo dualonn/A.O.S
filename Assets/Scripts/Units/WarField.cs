@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// One unit's war state (not saved: troops are trained again): its experience and rank, its
@@ -49,6 +50,7 @@ public class WarMind
 /// (worked out a couple of times a second, not every frame), routs and rallies, the commander's
 /// aura, siege engines joining raids, and the battle report when a raid is over.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class WarField : MonoBehaviour
 {
     private static WarField instance;

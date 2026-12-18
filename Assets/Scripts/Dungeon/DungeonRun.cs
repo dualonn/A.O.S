@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using P = PixelPalette;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// A dungeon as a small underground level. Troops sent into a dungeon's mouth go down into a
@@ -8,6 +9,7 @@ using P = PixelPalette;
 /// walks in; clearing a room raises the next gate and the party moves on, room by room, to the
 /// throne room and the Barrow King, then the hoard, then back up to the surface.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class DungeonRun : MonoBehaviour
 {
     public static readonly List<DungeonRun> Active = new List<DungeonRun>();

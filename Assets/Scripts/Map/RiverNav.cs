@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Getting about by boat: A* over open water (8 directions, no cutting corners past land), for
@@ -7,6 +8,7 @@ using UnityEngine;
 /// head straight for the nearest open water. Plans are kept per boat and re-made when the goal
 /// moves, every few seconds, or when bridges change (the map's WallVersion).
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class RiverNav
 {
     private const int Window = 256;

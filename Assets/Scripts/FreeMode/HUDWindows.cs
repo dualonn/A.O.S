@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Keeps the HUD's windows in order. Centre windows (Government, Culture, the Chronicle...) show
@@ -8,6 +9,7 @@ using UnityEngine;
 /// closes the top window before it clears the selection. Small drop-downs (the event list, the
 /// world list) close on Escape too, but don't push the centre windows away.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class HUDWindows
 {
     private class Entry
@@ -131,6 +133,7 @@ public static class HUDWindows
 /// Where the HUD's fixed panels are, so cards over the map can sit beside them and follow them
 /// when they fold. Canvas units.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class HUDLayout
 {
     public static RectTransform Canvas, BuildPanel, ResearchPanel, SelectionPanel, UnitPanel;

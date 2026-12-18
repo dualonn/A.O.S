@@ -5,12 +5,14 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The Chronicle: a folding section in the research panel (beside the Journal) that opens one
 /// window with tabs: the Chronicle of your people, achievements, statistics, all your worlds at a
 /// glance, the market, and every message you've had. Also the speed hotkeys ([ ] and P).
 /// </summary>
+[NoAutoStaticsCleanup]
 public class XRecordsPanel : MonoBehaviour
 {
     public static XRecordsPanel Instance { get; private set; }

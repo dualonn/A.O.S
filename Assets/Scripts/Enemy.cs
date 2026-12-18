@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// What a free-roaming raider needs from the scene it is attacking.
@@ -35,7 +36,8 @@ public interface IRaidTargets
 /// off once it can't carry more (killing it recovers the loot). Guard mode: stays around a
 /// camp and fights anyone who comes near.
 /// </summary>
-public class Enemy : Unit
+[AutoStaticsCleanup]
+public partial class Enemy : Unit
 {
     [Header("Raiding (free mode)")]
     [Tooltip("Resources stolen with each hit on a building.")]

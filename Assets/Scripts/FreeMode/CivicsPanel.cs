@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Government: a folding section in the research panel (the government, its legitimacy, and three
@@ -11,6 +12,7 @@ using UnityEngine.UI;
 /// Governments (the forms of government through the ages, with their crests), Laws (policies by
 /// category in slots, with a search box) and Taxes (the tax rate and tithes). Each world has its own.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class CivicsPanel : MonoBehaviour
 {
     public static CivicsPanel Instance { get; private set; }

@@ -4,12 +4,14 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The Settings window: sound volumes, display (UI scale, and on PC the window mode, screen size
 /// and VSync) and game options (autosave, hints). Changes apply at once and are saved through
 /// GameSettings. Opens from the HUD or the title screen: SettingsPanel.Open(canvasRoot).
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class SettingsPanel
 {
     private static RectTransform window, body;

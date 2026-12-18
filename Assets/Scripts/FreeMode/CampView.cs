@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// A raider camp on the free mode map: tents round a fire, guarded by a few raiders. Raids set
 /// out from it. Troops on Attack burn it down for loot; raiders move back in later.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class CampView : MonoBehaviour
 {
     /// <summary>Every camp standing in the scene (troops look here for targets).</summary>

@@ -160,7 +160,7 @@ public class TitleScreen : MonoBehaviour
         yield return null;
         var hudCanvas = GameObject.Find("FreeModeCanvas");
         if (hudCanvas != null) hudCanvas.SetActive(false);
-        var hud = FindFirstObjectByType<FreeModeHUD>();
+        var hud = FindAnyObjectByType<FreeModeHUD>();
         if (hud != null) hud.enabled = false;
         var cam = Camera.main;
         var camControl = cam != null ? cam.GetComponent<CameraController>() : null;

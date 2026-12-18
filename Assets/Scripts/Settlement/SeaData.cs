@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 // ===================================================================================================
 // The sea economy: fishing grounds, sea life, coastal trade and the buildings of the shore.
@@ -64,11 +65,12 @@ public class SeaSpecies
     public float food, coin, oil, mana;
 }
 
-public static class SeaCatalog
+[AutoStaticsCleanup]
+public static partial class SeaCatalog
 {
     // ---------- Buildings ----------
 
-    public static readonly Dictionary<string, SeaBuilding> Buildings = new Dictionary<string, SeaBuilding>
+    [NoAutoStaticsCleanup] public static readonly Dictionary<string, SeaBuilding> Buildings = new Dictionary<string, SeaBuilding>
     {
         // The rivers setup's fishing docks: their boats go out to the shoals, which add up to 30% to the catch.
         { "RiverFishingDock", Fish(SeaSite.River, 0, 7, 1, 0, 1f, 1.3f, 1.2f, 0.10f) },
@@ -158,7 +160,7 @@ public static class SeaCatalog
 
     // ---------- Creatures ----------
 
-    public static readonly SeaSpecies[] Species =
+    [NoAutoStaticsCleanup] public static readonly SeaSpecies[] Species =
     {
         new SeaSpecies { id = "SeaWhale", name = "Great Whale", plural = "whales", role = WildRole.Grazer, realm = 0, countMin = 1, countMax = 3,
             food = 320, coin = 25, oil = 40, note = "Slow giants of the open sea. Whalers hunt them for meat, and later for oil." },

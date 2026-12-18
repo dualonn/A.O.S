@@ -1,10 +1,12 @@
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// A short burst of chunky pixel blobs that swell, drift and fade: gun smoke at a muzzle, or the
 /// flash and smoke of a cannonball or fire flask bursting.
 /// </summary>
-public class Puff : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class Puff : MonoBehaviour
 {
     private SpriteRenderer[] blobs;
     private Vector3[] drift;

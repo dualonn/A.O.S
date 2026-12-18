@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Runs the free mode scene: starts the settlement, keeps building views in sync with it,
@@ -10,6 +11,7 @@ using UnityEngine.EventSystems;
 /// Raiders roam in from a random direction, smash and loot buildings, and run off with
 /// what they can carry; troops defend the whole town.
 /// </summary>
+[AutoStaticsCleanup]
 public partial class FreeModeController : MonoBehaviour, ILiveBattlefield, IRaidTargets
 {
     [Header("Scene references")]

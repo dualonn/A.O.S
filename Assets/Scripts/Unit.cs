@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Serialization;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 public enum Team
 {
@@ -13,6 +14,7 @@ public enum Team
 /// Shared behaviour for every fighting unit: health, targeting, melee attacks, facing and death.
 /// Troop and Enemy add their own movement on top.
 /// </summary>
+[NoAutoStaticsCleanup]
 public abstract class Unit : MonoBehaviour
 {
     [Tooltip("Optional. When set, its stats replace the values below at spawn.")]
@@ -612,7 +614,7 @@ public abstract class Unit : MonoBehaviour
             }
         }
         Vector2 step = push * SeparationStrength * Time.deltaTime + knockVelocity * Time.deltaTime;
-        if (step.sqrMagnitude < 1e-10f && (Time.frameCount + GetInstanceID()) % 16 != 0)
+        if (step.sqrMagnitude < 1e-10f && ((Time.frameCount + GetHashCode()) & 15) != 0)
         {
             return;   // nothing pushing (most idle units): skip the move, checking for water now and then
         }

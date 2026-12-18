@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>What a boss does besides hitting things.</summary>
 public enum BossAbility { None, Slam, WarCry, Summon }
@@ -11,7 +12,8 @@ public enum BossAbility { None, Slam, WarCry, Summon }
 /// camps. Always drops rare or better gear when it falls.
 /// </summary>
 [RequireComponent(typeof(Enemy))]
-public class Boss : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class Boss : MonoBehaviour
 {
     public static readonly List<Boss> Live = new List<Boss>();
 

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Art and data for hero quests: a lair for each kind of story (spirit grove, wyrm's nest,
@@ -8,6 +9,7 @@ using UnityEngine;
 /// they give. Made by Tools > Age of Stickman > Setup Quests, kept in Resources.
 /// </summary>
 [CreateAssetMenu(fileName = "QuestArt", menuName = "Age of Stickman/Quest Art")]
+[NoAutoStaticsCleanup]
 public class QuestArt : ScriptableObject
 {
     public const string ResourcePath = "QuestArt";

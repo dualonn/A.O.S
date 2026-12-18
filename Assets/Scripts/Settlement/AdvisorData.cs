@@ -1,10 +1,12 @@
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Small read-only summaries the Advisor card (FreeMode/AdvisorPanel.cs) reads. Kept in one place so
 /// that when a system's internals change (utilities especially), only these few lines need touching.
 /// Nothing here is saved and nothing here changes the game.
 /// </summary>
+[NoAutoStaticsCleanup]
 public partial class Settlement
 {
     /// <summary>The utilities of the world you're looking at, as the advisor needs them.</summary>

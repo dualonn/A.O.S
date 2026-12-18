@@ -3,9 +3,11 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>Small helpers for building uGUI from code.</summary>
-public static class UIBuilder
+[AutoStaticsCleanup]
+public static partial class UIBuilder
 {
     public static readonly Color PanelColor = new Color(0.08f, 0.08f, 0.1f, 0.85f);
     public static readonly Color ButtonColor = new Color(0.22f, 0.24f, 0.28f, 1f);

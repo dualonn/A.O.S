@@ -2,13 +2,15 @@ using System;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The top bar's raid chip as a threat meter (Settlement/RaidMarch.cs): "Quiet", "Restless camps",
 /// "War party NE ~1 min", "Under attack". Hover it for the camps and war parties; click it to look
 /// at the next war party (or the most restless camp).
 /// </summary>
-public static class RaidThreatHud
+[AutoStaticsCleanup]
+public static partial class RaidThreatHud
 {
     private static string cachedTip;
     private static float tipAt;

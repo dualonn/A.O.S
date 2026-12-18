@@ -1,12 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// How a kind of world generates and looks: its lands (biome mix, which biome surrounds the
 /// landing site), how much water and hill, rivers, which deposits are common, and its colours.
 /// The home profile reproduces the original map exactly.
 /// </summary>
-public class WorldProfile
+[AutoStaticsCleanup]
+public partial class WorldProfile
 {
     public const string HomeId = "Home";
 
@@ -42,7 +44,7 @@ public class WorldProfile
     [Tooltip("Tints for this world's sky (fog), water and hills.")]
     public Color sky = new Color(0.08f, 0.09f, 0.12f), water = Color.white, hills = Color.white;
 
-    public static readonly WorldProfile Home = new WorldProfile
+    [NoAutoStaticsCleanup] public static readonly WorldProfile Home = new WorldProfile
     {
         id = HomeId, displayName = "Homeworld",
         description = "Where the first fire was lit: green lands, rivers and hills, with stranger lands further out.",

@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Siege engines by tier (made by Tools > Age of Stickman > Setup Warfare). Lives at
 /// Resources/WarDatabase. Raids bring the raider engine of the latest tier your age has reached.
 /// </summary>
 [CreateAssetMenu(fileName = "WarDatabase", menuName = "Age of Stickman/War Database")]
+[NoAutoStaticsCleanup]
 public class WarDatabase : ScriptableObject
 {
     public const string ResourcePath = "WarDatabase";

@@ -1,8 +1,10 @@
 using UnityEngine;
 using UnityEditor;
 using UnityEditor.SceneManagement;
+using Unity.Scripting.LifecycleManagement;
 
 [InitializeOnLoad]
+[NoAutoStaticsCleanup]
 public class AutoSaveOnRunMenuItem
 {
     public const string MenuName = "Tools/Autosave On Run";

@@ -1,10 +1,12 @@
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Icons for the seasons and the weather, shown in the top bar (made by Tools > Age of Stickman >
 /// Setup Seasons and Weather). Kept in Resources so the HUD can find it.
 /// </summary>
-public class WeatherArt : ScriptableObject
+[AutoStaticsCleanup]
+public partial class WeatherArt : ScriptableObject
 {
     public const string ResourcePath = "WeatherArt";
 

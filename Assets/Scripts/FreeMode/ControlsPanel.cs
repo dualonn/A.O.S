@@ -1,12 +1,14 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The Controls window: every key and mouse control, grouped, read-only. Opens from the HUD or the
 /// title screen: ControlsPanel.Open(canvasRoot). Keep the list in step with the input code
 /// (CameraController, BuildingPlacer, FreeModeController, FreeModeHUD, GuideHints, XRecordsPanel).
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class ControlsPanel
 {
     private static RectTransform window;

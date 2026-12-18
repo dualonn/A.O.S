@@ -3,12 +3,14 @@ using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The player's settings (volumes, UI scale, screen, autosave, hints), saved in PlayerPrefs and
 /// loaded before the first scene. Every change applies at once, is saved, and raises Changed.
 /// The Settings window (SettingsPanel) edits these; the game reads them.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class GameSettings
 {
     // PlayerPrefs keys. The volume keys are shared with GameAudio ("AOS.Vol." + channel).

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>What a utility building does in its network (see Utilities.cs).</summary>
 public enum UtlRole
@@ -73,6 +74,7 @@ public class UtlSpec
 /// (relays, data centres, psionic and quantum networks) and the pollution industry makes (parks,
 /// scrubbers, recycling and terraformers against it). Every number lives here; ids start "Utl".
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class UtlCatalog
 {
     // ---------- Buildings (Setup Utilities) ----------

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Utilities on the map of the world you're looking at:
@@ -13,6 +14,7 @@ using UnityEngine.SceneManagement;
 /// Fixed textures and renderer pools, redrawn only when the networks are worked out again.
 /// Sets itself up in any scene with a free mode map.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class UtlView : MonoBehaviour
 {
     /// <summary>0 off, 1 water, 2 power, 3 data, 4 pollution.</summary>

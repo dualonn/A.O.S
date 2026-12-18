@@ -1,13 +1,15 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Spotted war parties on the map (and the zoomed-out overview): a raider war banner where the
 /// party is, a faint line to the town it's after, and how many there are. Unspotted parties
 /// aren't drawn: your scouts haven't seen them. Added by the raid loop when the scene starts.
 /// </summary>
-public class RaidMarchView : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class RaidMarchView : MonoBehaviour
 {
     private static Sprite banner;
     private readonly List<SpriteRenderer> marks = new List<SpriteRenderer>();

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Art for people: the decorations comfortable homes put out (planters, lamps, benches, banners,
@@ -7,6 +8,7 @@ using UnityEngine;
 /// Tools > Age of Stickman > Setup People, kept in Resources.
 /// </summary>
 [CreateAssetMenu(fileName = "PeopleArt", menuName = "Age of Stickman/People Art")]
+[NoAutoStaticsCleanup]
 public class PeopleArt : ScriptableObject
 {
     public const string ResourcePath = "PeopleArt";

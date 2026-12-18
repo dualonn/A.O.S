@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>Everything the natural disasters keep in the save (see DisSim.cs).</summary>
 [Serializable]
@@ -73,7 +74,8 @@ public class DisasterState
 public enum DisGuardKind { Fire, Water, Ash, Meteor, Heal }
 
 /// <summary>The disaster counter buildings, by id (assets from Tools > Age of Stickman > Setup Disasters).</summary>
-public static class DisCatalog
+[AutoStaticsCleanup]
+public static partial class DisCatalog
 {
     public const string Well = "DisWell", FireWatch = "DisFireWatch", FireStation = "DisFireStation", FireDrones = "DisFireDrones",
         Levee = "DisLevee", FloodBarrier = "DisFloodBarrier", Seismoscope = "DisSeismoscope", AshShelter = "DisAshShelter",
@@ -91,7 +93,7 @@ public static class DisCatalog
     }
 
     /// <summary>What each counter building guards, and how far (tiles from its middle).</summary>
-    public static readonly Dictionary<string, Guard[]> Guards = new Dictionary<string, Guard[]>
+    [NoAutoStaticsCleanup] public static readonly Dictionary<string, Guard[]> Guards = new Dictionary<string, Guard[]>
     {
         { Well, new[] { new Guard(DisGuardKind.Fire, 6, 0.3f), new Guard(DisGuardKind.Water, 6) } },
         { FireWatch, new[] { new Guard(DisGuardKind.Fire, 9, 0.45f), new Guard(DisGuardKind.Water, 8) } },

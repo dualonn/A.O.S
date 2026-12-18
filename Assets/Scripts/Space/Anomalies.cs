@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>Strange things out among the stars, found when a system is scanned.</summary>
 public enum AnomalyKind { None, Derelict, Nebula, Wormhole, AncientGate, AlienSignal, Comet, BlackHole, VoidRift, PrecursorBeacon, CrystalStorm }
@@ -11,6 +12,7 @@ public class AnomalyInfo
     public string title, text, choiceA, choiceB;
 }
 
+[AutoStaticsCleanup]
 public static partial class Galaxy
 {
     /// <summary>About one system in four holds something strange (never the home system).</summary>

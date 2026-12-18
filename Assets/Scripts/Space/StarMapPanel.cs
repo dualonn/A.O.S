@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The star map: the galaxy round your worlds. Drag to pan, scroll to zoom. Click a star for its
@@ -10,7 +11,8 @@ using UnityEngine.UI;
 /// traits, moons, how far it is and how long a ship takes, and whether you've settled it.
 /// Stars beyond your ships' reach are dim; systems you haven't scanned show only their star.
 /// </summary>
-public class StarMapPanel : MonoBehaviour, IDragHandler, IScrollHandler
+[AutoStaticsCleanup]
+public partial class StarMapPanel : MonoBehaviour, IDragHandler, IScrollHandler
 {
     private Settlement settlement;
     private RectTransform panel, viewport, content, info;
@@ -29,7 +31,7 @@ public class StarMapPanel : MonoBehaviour, IDragHandler, IScrollHandler
     private static Sprite dot;
 
     /// <summary>What a world button on the info card does (set by the systems that use the map, e.g. colony ships).</summary>
-    public static readonly List<(string label, System.Func<Planet, bool> shown, System.Action<Planet> act)> Actions =
+    [NoAutoStaticsCleanup] public static readonly List<(string label, System.Func<Planet, bool> shown, System.Action<Planet> act)> Actions =
         new List<(string, System.Func<Planet, bool>, System.Action<Planet>)>();
 
     public bool IsOpen => panel != null && panel.gameObject.activeSelf;

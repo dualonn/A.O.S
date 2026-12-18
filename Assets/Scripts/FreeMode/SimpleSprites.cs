@@ -1,7 +1,9 @@
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>Placeholder sprites generated in code, so free mode works before real art exists.</summary>
-public static class SimpleSprites
+[AutoStaticsCleanup]
+public static partial class SimpleSprites
 {
     private static Sprite square;
     private static Sprite gridCell;

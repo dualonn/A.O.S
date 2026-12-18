@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The wildlife of the world you're looking at (Settlement.Wild holds the herds):
@@ -12,6 +13,7 @@ using UnityEngine;
 /// - Beast Pens' tamed beasts are kept in the field as war beasts, and heroes' companions trot
 ///   along at their heels.
 /// </summary>
+[NoAutoStaticsCleanup]
 public class WildlifeView : MonoBehaviour
 {
     public static WildlifeView Instance { get; private set; }

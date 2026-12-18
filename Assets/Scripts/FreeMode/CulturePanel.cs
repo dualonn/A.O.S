@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Culture and faith: a small mood badge under the top bar (right of the world switcher) opens a
@@ -9,7 +10,8 @@ using UnityEngine.UI;
 /// (culture perks in slots), Faith (found a religion, tenets, blessings, hire great people) and
 /// Great People (use once, or settle in a building).
 /// </summary>
-public class CulturePanel : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class CulturePanel : MonoBehaviour
 {
     public static CulturePanel Instance { get; private set; }
 

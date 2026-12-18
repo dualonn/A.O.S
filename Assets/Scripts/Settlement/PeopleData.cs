@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// One world's people (saved on WorldState): how far the wants of its classes have come in
@@ -93,11 +94,12 @@ public struct PeopleSchoolSpec
 }
 
 /// <summary>The classes, goods, workshops and schools (shared by the game and its setup).</summary>
-public static class PeopleCatalog
+[AutoStaticsCleanup]
+public static partial class PeopleCatalog
 {
     public const int ClassCount = 17;
 
-    public static readonly PeopleClass[] Classes =
+    [NoAutoStaticsCleanup] public static readonly PeopleClass[] Classes =
     {
         new PeopleClass { tier = 0, name = "Tribesfolk", desc = "Hunters and gatherers round the fire. They ask little: food, a roof, and later a good pot.", needs = new string[0], lux = new[] { "Pottery" } },
         new PeopleClass { tier = 1, name = "Villagers", desc = "Farmers in mud-brick houses. They need pots to store grain, and like a woven cloak.", needs = new[] { "Pottery" }, lux = new[] { "Cloth" } },
@@ -118,7 +120,7 @@ public static class PeopleCatalog
         new PeopleClass { tier = 16, name = "Ascended", desc = "Beings of light at the end of the ages. They keep the old books and holo-dreams, and drink quintessence.", needs = new[] { "HoloMedia", "Books" }, lux = new[] { "Quintessence" } },
     };
 
-    public static readonly PeopleGoodSpec[] Goods =
+    [NoAutoStaticsCleanup] public static readonly PeopleGoodSpec[] Goods =
     {
         new PeopleGoodSpec { id = "Pottery", name = "Pottery", age = 1 },
         new PeopleGoodSpec { id = "Cloth", name = "Cloth", age = 1 },
@@ -135,7 +137,7 @@ public static class PeopleCatalog
         new PeopleGoodSpec { id = "Quintessence", name = "Quintessence", age = 15, shared = true },
     };
 
-    public static readonly PeopleWorkshopSpec[] Workshops =
+    [NoAutoStaticsCleanup] public static readonly PeopleWorkshopSpec[] Workshops =
     {
         new PeopleWorkshopSpec { id = "PplPotter", name = "Potter's Kiln", good = "Pottery", age = "BronzeAge", ageOrder = 1, w = 2, h = 2, tall = 1, workers = 2, rate = 0.15f, tech = "Pottery",
             inputs = new[] { ("Stone", 0.05f), ("Wood", 0.04f) },
@@ -160,7 +162,7 @@ public static class PeopleCatalog
             desc = "Dream-weavers recording whole worlds of light. Holo-media keeps the Augmented, Synthetics, Starborn and Ascended content." },
     };
 
-    public static readonly PeopleSchoolSpec[] Schools =
+    [NoAutoStaticsCleanup] public static readonly PeopleSchoolSpec[] Schools =
     {
         new PeopleSchoolSpec { id = "PplTabletHouse", name = "House of Tablets", age = "BronzeAge", ageOrder = 1, level = 1, seats = 15, size = 2, tall = 1, workers = 2, tech = "Writing", specialists = "Scribes",
             desc = "Scribes teach the young their signs on clay tablets. Schools people: research goes faster and schooled people work better." },

@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>One thing the advisor wants you to know about, with where "Show me" takes you.</summary>
 public class AdvisorIssue
@@ -87,11 +88,12 @@ public class AdvisorScan
 /// Add more with AdvisorChecks.Add(MyCheck) from a [RuntimeInitializeOnLoadMethod] (static methods only,
 /// so adding twice is ignored). Keep each cheap: they run every couple of seconds, not every frame.
 /// </summary>
-public static class AdvisorChecks
+[AutoStaticsCleanup]
+public static partial class AdvisorChecks
 {
     public delegate void Check(AdvisorScan scan);
 
-    public static readonly List<Check> All = new List<Check>
+    [NoAutoStaticsCleanup] public static readonly List<Check> All = new List<Check>
     {
         Raids, Food, Disasters, Civics, Mood, Ruined, Utilities, Housing, People, Trade, Sea, Research, OtherWorlds, GoodNews,
     };
@@ -507,7 +509,8 @@ public static class AdvisorChecks
 /// things that most need you right now, each with "Show me". Folds to a one-line pill; remembers that.
 /// Any kind of issue can be muted for ten minutes. Checks run every 2.5 seconds, never per frame.
 /// </summary>
-public class AdvisorPanel : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class AdvisorPanel : MonoBehaviour
 {
     private const int Rows = 3;
     private const float Every = 2.5f, MuteFor = 600f;
@@ -538,7 +541,7 @@ public class AdvisorPanel : MonoBehaviour
     private int problems;
     private float nextAt;
 
-    private static readonly Comparison<AdvisorIssue> ByUrgency = (a, b) => b.urgency.CompareTo(a.urgency);
+    [NoAutoStaticsCleanup] private static readonly Comparison<AdvisorIssue> ByUrgency = (a, b) => b.urgency.CompareTo(a.urgency);
 
     public static AdvisorPanel Create(Transform root, Settlement settlement, FreeModeController controller, Transform researchContent,
         Action<Func<string>> showTip, UnityAction hideTip, Action fitPanels)

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// The art and units of every wild creature: 12 frames for the animals you see roaming (idle,
@@ -9,6 +10,7 @@ using UnityEngine;
 /// Resources/WildlifeLibrary. Without it, herds still live in the simulation but aren't drawn.
 /// </summary>
 [CreateAssetMenu(fileName = "WildlifeLibrary", menuName = "Age of Stickman/Wildlife Library")]
+[NoAutoStaticsCleanup]
 public class WildlifeLibrary : ScriptableObject
 {
     public const string ResourcePath = "WildlifeLibrary";

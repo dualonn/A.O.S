@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Pixel-art crests for the governments, drawn in code (32x32): a heater shield in the government's
 /// colours with a metal rim and a charge (crown, sun, gear, stars...) with a drop shadow so it reads
 /// at a glance. Drawn once each and kept.
 /// </summary>
+[NoAutoStaticsCleanup]
 public static class CivicsEmblems
 {
     private static readonly Dictionary<string, Sprite> cache = new Dictionary<string, Sprite>();

@@ -5,13 +5,15 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Games: a folded section in the research panel (under the Chronicle) that opens one window with
 /// two tabs: your saved games (load, delete) and a new-game setup (map, difficulty, raids,
 /// starting age, home world, seed). Changing game always saves the one you're playing first.
 /// </summary>
-public class GamesPanel : MonoBehaviour
+[AutoStaticsCleanup]
+public partial class GamesPanel : MonoBehaviour
 {
     public static GamesPanel Instance { get; private set; }
 

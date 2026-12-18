@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 // Deeper warfare: veterancy, morale, commanders, siege and battle reports.
 // Saved state lives in SettlementState.war (WarSave); everything here has safe defaults so old
@@ -126,7 +127,8 @@ public class WarTrait
 }
 
 /// <summary>Ranks, command traits, doctrines and siege tiers: the fixed rules.</summary>
-public static class WarCatalog
+[AutoStaticsCleanup]
+public static partial class WarCatalog
 {
     public static readonly string[] RankNames = { "Recruit", "Regular", "Veteran", "Elite", "Legend" };
     public const int MaxRank = 4;
@@ -166,7 +168,7 @@ public static class WarCatalog
     public const float CommandRadius = 9f;
     public static int TraitSlots(int ageIndex) => Mathf.Min(8, 2 + ageIndex / 3);
 
-    public static readonly List<WarTrait> Traits = new List<WarTrait>
+    [NoAutoStaticsCleanup] public static readonly List<WarTrait> Traits = new List<WarTrait>
     {
         T("WarbandChief", "Warband Chief", 0, WarCounter.Battles, 3, WarCat.Any, "Leads from the front: +6 morale in the aura.", morale: 6),
         T("BloodedSpear", "Blooded Spear", 0, WarCounter.MeleeKills, 40, WarCat.Melee, "Hand-to-hand fighters in the aura hit 6% harder.", atk: 1.06f),

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Trade routes in the free mode scene:
@@ -10,6 +11,7 @@ using UnityEngine;
 /// - Road and rail tiles: their pieces join up with the roads (or rail) beside them.
 /// Added to the free mode controller; the routes themselves are saved per world (TradeRoutes.cs).
 /// </summary>
+[NoAutoStaticsCleanup]
 public class TradeWorks : MonoBehaviour
 {
     public static TradeWorks Instance { get; private set; }
