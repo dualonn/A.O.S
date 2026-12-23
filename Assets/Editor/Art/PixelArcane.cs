@@ -135,23 +135,31 @@ public static partial class PlaceholderArt
 
     private static void PxArcaneAcademy(K k)
     {
-        // A round wizards' tower over a practice yard; mana bolts streak at enchanted targets.
+        // A tall wizards' tower and hall over a paved practice yard; mana bolts streak at enchanted targets.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        MoonWall(k, 10, 50, 40, 74);
-        Cone(k, 6, 44, 75, 16);
-        for (int i = 0; i < 3; i++) k.Rect(16 + i * 8, 60, 18 + i * 8, 66, P.Glow[2]);
-        k.Door(22, 50, 7, 9, arched: true);
+        k.Paving(8, 6, 88, 44, Moon);
+        MoonWall(k, 34, 48, 90, 68); k.Shade(34, 48, 90, 68);
+        k.Roof(31, 93, 68, 14, K.RoofType.Slate, 8);
+        foreach (int wx in new[] { 42, 54, 66, 78 }) k.Window(wx, 55, 6, 8);
+        MoonWall(k, 8, 44, 32, 84); k.Shade(8, 44, 32, 84);
+        Cone(k, 4, 36, 85, 20);
+        for (int i = 0; i < 3; i++) k.Window(12 + i * 7, 70, 4, 7);
+        k.Ellipse(20, 62, 4, 4, P.Mana);
+        k.Door(15, 44, 10, 13, arched: true);
+        for (int i = 0; i < 40; i++) { float a = i / 40f * Mathf.PI * 2f; k.Px(Mathf.RoundToInt(62 + Mathf.Cos(a) * 26), Mathf.RoundToInt(24 + Mathf.Sin(a) * 16), (i + k.Frame * 3) % 10 < 3 ? P.Mana[3] : P.Arcane[2]); }
         for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 54 + (i % 2) * 18, y = 18 + (i / 2) * 24;
+            int x = 48 + (i % 2) * 28, y = 16 + (i / 2) * 18;
             int hover = (k.Frame + i) % 4 < 2 ? 0 : 1;
-            k.Ellipse(x, y + hover, 5, 4, P.Steel);
-            k.Ellipse(x + 1, y + hover, 2, 2, P.Mana);
-            k.HLine(x - 7, x - 4, y + 3 + hover, P.Steel[1]); k.HLine(x + 4, x + 7, y + 3 + hover, P.Steel[1]);
-            k.Px(x, y - 6 + hover, P.Mana[3]); k.Px(x, y - 8, P.Mana[1]);   // the lift glow under it
+            k.Ellipse(x, y - 5, 5, 1.6f, Moon);
+            k.Ellipse(x, y + 2 + hover, 6, 6, P.Steel); k.Ellipse(x, y + 2 + hover, 3.5f, 3.5f, P.Mana); k.Px(x, y + 2 + hover, P.White);
+            k.HLine(x - 9, x - 5, y + 4 + hover, P.Steel[1]); k.HLine(x + 5, x + 9, y + 4 + hover, P.Steel[1]);
         }
         int f = k.Frame;
-        k.Line(36 + f * 4, 46 - f * 6, 40 + f * 4, 44 - f * 6, P.Mana[3], 2);
+        k.Line(28 + f * 5, 42 - f * 5, 33 + f * 5, 38 - f * 5, P.Mana[3], 2);
+        if (k.Level >= 1) k.Banner(4, 6, 26);
+        if (k.Level >= 2) { k.Lamp(32, 6, 14, P.Mana[3]); k.Lamp(92, 6, 14, P.Mana[3]); }
+        if (k.Level >= 3) k.HLine(34, 90, 68, P.Gold[2]);
         k.Finish();
     }
 
@@ -240,32 +248,44 @@ public static partial class PlaceholderArt
 
     private static void PxRuneforge(K k)
     {
-        // A forge hall where runes are hammered into steel; a glowing anvil and violet sparks.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        MoonWall(k, 6, 8, 66, 30);
-        Cone(k, 4, 68, 31, 9);
-        k.Rect(74, 6, 88, 12, P.Iron[1]); k.Rect(78, 12, 84, 15, P.Iron[2]);
-        k.HLine(76, 86, 16, P.Arcane[k.Frame % 2 == 0 ? 3 : 2]);
-        for (int i = 0; i < 5; i++) k.Px(80 + k.R(-6, 6), 18 + k.R(0, 8), (i + k.Frame) % 2 == 0 ? P.Arcane[3] : P.Fire[3]);
-        k.Door(30, 8, 10, 12, arched: true);
+        // A moonstone forge hall where runes are hammered into steel: a glowing anvil and violet sparks.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Moon);
+        k.Stack(14, 56, 9, 26, Moon);
+        MoonWall(k, 6, 18, 60, 44); k.Shade(6, 18, 60, 44);
+        k.Roof(2, 64, 44, 26, K.RoofType.Slate, 14);
+        k.Door(25, 18, 16, 20, arched: true); k.Rect(29, 18, 37, 27, P.Arcane[k.Frame % 2 == 0 ? 3 : 2]);
+        k.Window(10, 28, 8, 9); k.Window(49, 28, 8, 9);
+        k.Ellipse(33, 56, 5, 5, P.Arcane); k.Px(33, 56, P.White);
+        k.Rect(72, 8, 82, 18, P.Iron[1]); k.Rect(66, 18, 90, 26, P.Iron[2]); k.HLine(66, 90, 26, P.Iron[3]); k.HLine(68, 88, 27, P.Arcane[k.Frame % 2 == 0 ? 3 : 2]);
+        for (int i = 0; i < 8; i++) k.Px(78 + k.R(-10, 11), 29 + k.R(0, 12), (i + k.Frame) % 2 == 0 ? P.Arcane[3] : P.Fire[3]);
+        for (int i = 0; i < 3; i++) { int y = 46 + i * 11 + ((k.Frame + i) % 4 < 2 ? 0 : 1); k.VLine(78, y, y + 5, P.Arcane[3]); k.Px(77, y + 4, P.Arcane[2]); k.Px(79, y + 2, P.Arcane[2]); k.Px(80, y + 3, P.Arcane[2]); }
+        for (int i = 0; i < k.Level + 1; i++) { k.Rect(8 + i * 11, 6, 16 + i * 11, 9, P.Steel[2]); k.HLine(8 + i * 11, 16 + i * 11, 9, P.Arcane[3]); }
+        if (k.Level >= 3) k.HLine(6, 60, 43, P.Gold[2]);
         k.Finish(60, 40);
     }
 
     private static void PxAnimatedWorkshop(K k)
     {
-        // A workshop where hammers and saws work on their own, floating over the benches.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        MoonWall(k, 6, 8, 80, 28);
-        k.Door(14, 8, 9, 11, arched: true);
+        // A moon-stone workshop where hammers and saws work on their own, floating over the benches.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Stack(72, 50, 9, 28, Moon);
+        MoonWall(k, 8, 16, 86, 44); k.Shade(8, 16, 86, 44);
+        k.Roof(4, 90, 44, 26, K.RoofType.Slate, 14);
+        k.Ellipse(40, 56, 6, 6, Moon); k.Ellipse(40, 56, 4, 4, P.Mana);
+        k.Door(40, 16, 15, 20, arched: true); k.Rect(44, 17, 50, 24, P.Arcane[k.Frame % 2 == 0 ? 3 : 2]);
+        foreach (int wx in new[] { 14, 27, 62, 75 }) k.Window(wx, 26, 7, 9);
         for (int i = 0; i < 3; i++)
         {
-            int x = 36 + i * 16, y = 30 + ((k.Frame + i) % 4 < 2 ? 2 : 6);
-            k.Rect(x, y, x + 1, y + 6, P.Wood[2]); k.Rect(x - 2, y + 6, x + 3, y + 8, P.Steel[2]);
-            k.Px(x + 4, y + 3, P.Arcane[3]);
+            int x = 14 + i * 30, y = ((k.Frame + i) % 4 < 2 ? 0 : 4);
+            k.Rect(x - 4, 5, x + 8, 7, P.Wood[2]); k.VLine(x - 3, 2, 5, P.Wood[1]); k.VLine(x + 7, 2, 5, P.Wood[1]); k.HLine(x - 4, x + 8, 8, P.Wood[3]);
+            k.Rect(x, 11 + y, x + 1, 17 + y, P.Wood[2]); k.Rect(x - 2, 17 + y, x + 3, 19 + y, P.Steel[2]); k.HLine(x - 2, x + 3, 19 + y, P.White);
+            k.Px(x + 5, 14 + y, P.Arcane[3]); k.Px(x - 4, 12 + y, P.Arcane[2]);
         }
-        k.HLine(6, 90, 5, Moon[1]);
-        for (int i = 0; i < 3; i++) k.Crate(8 + ((i * 28 + k.Frame * 4) % 80), 6);
-        k.Finish();
+        for (int i = 0; i < k.Level; i++) k.Crate(58 + i * 10, 9);
+        if (k.Level >= 2) k.Banner(3, 14, 28);
+        if (k.Level >= 3) k.HLine(8, 86, 44, P.Gold[2]);
+        k.Finish(76, 80);
     }
 
     private static void PxDrakePens(K k)
@@ -323,28 +343,29 @@ public static partial class PlaceholderArt
 
     private static void PxLeylineNexus(K k)
     {
-        // Standing stones round a pool where three leylines meet; light runs along the lines into the stones.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        k.Ellipse(48, 18, 16, 6, P.Mana);
+        // Tall standing stones round a pool where three leylines meet; a great crystal hangs over it.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(8, 8, 88, 52, Moon);
+        k.Ellipse(48, 30, 24, 12, Moon); k.Ellipse(48, 30, 20, 9.5f, P.Mana);
         int run = k.Frame * 8;
-        foreach (var (x, y) in new[] { (6, 4), (90, 6), (48, 38) })
+        foreach (var (x, y) in new[] { (6, 6), (90, 8), (48, 66) })
         {
-            k.Line(x, y, 48, 18, P.Arcane[1]);
+            k.Line(x, y, 48, 30, P.Arcane[1], 2);
             float t = (run % 32) / 32f;
-            k.Px(Mathf.RoundToInt(Mathf.Lerp(x, 48, t)), Mathf.RoundToInt(Mathf.Lerp(y, 18, t)), P.Arcane[3]);
+            k.Ellipse(Mathf.Lerp(x, 48, t), Mathf.Lerp(y, 30, t), 2, 2, P.Arcane);
         }
         for (int i = 0; i < 6; i++)
         {
-            float a = i * Mathf.PI / 3f;
-            int x = Mathf.RoundToInt(48 + Mathf.Cos(a) * 28), y = Mathf.RoundToInt(18 + Mathf.Sin(a) * 10);
-            k.Rect(x - 2, y, x + 2, y + 12, Moon[2]); k.VLine(x - 2, y, y + 12, Moon[3]);
-            k.Px(x, y + 8, P.Mana[(i + k.Frame) % 2 == 0 ? 3 : 2]);
+            float a = i * Mathf.PI / 3f + 0.5f;
+            int x = Mathf.RoundToInt(48 + Mathf.Cos(a) * 36), y = Mathf.RoundToInt(28 + Mathf.Sin(a) * 26);
+            k.Ellipse(x, y, 7, 2.4f, P.Stone);
+            k.Rect(x - 4, y, x + 4, y + 22, Moon[2]); k.VLine(x - 4, y, y + 22, Moon[3]); k.VLine(x - 3, y, y + 22, Moon[3]); k.VLine(x + 4, y, y + 22, Moon[1]);
+            k.Ellipse(x, y + 22, 4.5f, 2.6f, Moon);
+            for (int r = 0; r < 3; r++) k.Px(x + r % 2, y + 7 + r * 5, P.Mana[(i + r + k.Frame) % 2 == 0 ? 3 : 2]);
         }
-        k.Rect(78, 22, 90, 32, P.Steel[1]); k.Rect(79, 23, 89, 31, P.Steel[2]);
-        for (int i = 0; i < 3; i++) k.HLine(81, 87, 25 + i * 2, P.Steel[1]);
-        k.Px(88, 30, k.Frame % 2 == 0 ? P.Mana[3] : P.Mana[1]);
-        k.Line(64, 18, 78, 26, P.Coal[1]);
-        FloatingCrystal(k, 48, 30, 5);
+        FloatingCrystal(k, 48, 54, 10);
+        if (k.Level >= 1) { k.Lamp(6, 36, 12, P.Mana[3]); k.Lamp(90, 36, 12, P.Mana[3]); }
+        if (k.Level >= 3) k.HLine(36, 60, 17, P.Gold[2]);
         k.Finish();
     }
 
@@ -368,19 +389,21 @@ public static partial class PlaceholderArt
 
     private static void PxManaWell(K k)
     {
-        // A round well of moonstone where manastone is dissolved into glowing mana, drawn up into crystal jars.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        MoonWall(k, 6, 6, 50, 26);
-        Cone(k, 4, 52, 27, 10);
-        k.Door(22, 6, 9, 11, arched: true);
-        k.Ellipse(74, 12, 14, 6, Moon);
-        k.Ellipse(74, 14, 10, 3.5f, P.Mana);
+        // A moonstone distillery: manastone dissolved in a great round well and drawn up into crystal jars.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Moon);
+        MoonWall(k, 6, 18, 48, 46); k.Shade(6, 18, 48, 46);
+        Cone(k, 2, 52, 47, 26);
+        k.Door(21, 18, 12, 17, arched: true); k.Window(9, 30, 7, 8); k.Window(38, 30, 7, 8);
+        k.Ellipse(74, 18, 19, 9, Moon); k.Rect(56, 18, 92, 24, Moon[2]); k.HLine(56, 92, 18, Moon[1]); k.Ellipse(74, 24, 18, 7, Moon); k.Ellipse(74, 25, 14, 5, P.Mana);
         int bubble = k.Frame;
-        k.Px(70 + bubble * 2, 15, P.White); k.Px(78 - bubble, 14, P.Mana[3]);
-        k.VLine(62, 12, 34, P.Wood[1]); k.VLine(86, 12, 34, P.Wood[1]); k.HLine(60, 88, 34, P.Wood[2]);
-        for (int i = 0; i < 3; i++) { int x = 56 + i * 6; k.Rect(x, 4, x + 3, 9, P.Mana[2]); k.HLine(x, x + 3, 10, P.Steel[2]); }
-        k.HLine(50, 62, 16, P.Steel[2]); k.HLine(50, 62, 17, P.Steel[1]);
-        k.Ellipse(56, 21, 2.5f, 2.5f, P.Steel); k.Px(56 + (k.Frame % 2), 22, P.Red[3]);
+        k.Px(68 + bubble * 3, 26, P.White); k.Px(80 - bubble * 2, 24, P.Mana[3]);
+        k.VLine(58, 24, 60, P.Wood[1]); k.VLine(90, 24, 60, P.Wood[1]); k.VLine(59, 24, 60, P.Wood[2]); k.VLine(89, 24, 60, P.Wood[2]);
+        k.Roof(52, 96, 60, 10, K.RoofType.Shingle, 10);
+        k.Ellipse(74, 52, 5, 5, P.Steel); k.VLine(74, 30, 47, P.Steel[2]); k.Ellipse(74, 36 + (k.Frame % 2) * 2, 3.4f, 3.4f, P.Mana);
+        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) { int x = 8 + i * 10; k.Rect(x, 5, x + 6, 12, P.Mana[2]); k.VLine(x + 1, 6, 11, P.Mana[3]); k.HLine(x, x + 6, 13, P.Steel[2]); }
+        k.Pipe(48, 24, 56, 24, P.Steel);
+        if (k.Level >= 3) k.HLine(6, 48, 45, P.Gold[2]);
         k.Finish();
     }
 }

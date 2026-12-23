@@ -177,23 +177,28 @@ public static partial class PlaceholderArt
 
     private static void PxCrossbowRange(K k)
     {
-        // A shooting range: a timber gallery, pavise shields, straw targets far off.
+        // A shooting range: a timber gallery, straw butts down roped lanes, pavise shields on the firing line.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        k.Wall(8, 56, 88, 70, K.Mat.Planks);
-        Timbers(k, 8, 56, 88, 70, braces: false);
-        k.Roof(4, 92, 70, 12, K.RoofType.Shingle, 6);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) k.Target(10 + i * 22, 30);
+        k.Wall(8, 58, 88, 76, K.Mat.Planks);
+        Timbers(k, 8, 58, 88, 76, braces: false);
+        k.Door(43, 58, 10, 12);
+        k.Roof(4, 92, 76, 14, K.RoofType.Shingle, 8);
+        k.Backstop(10, 86, 42, 9, P.Straw);
+        int n = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < n; i++) k.Target(11 + i * 22, 34);
+        for (int i = 0; i <= 4; i++) k.LaneRail(5 + i * 21, 20, 34, P.Wood);
         // pavises (tall standing shields) along the firing line
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < 4; i++)
         {
-            int x = 14 + i * 26;
-            k.Rect(x, 6, x + 8, 20, k.Team[2]); k.Rect(x, 6, x + 1, 20, k.Team[3]); k.HLine(x, x + 8, 20, P.Wood[1]);
-            k.Px(x + 4, 13, P.Gold[2]); k.Px(x + 4, 14, P.Gold[2]);
+            int x = 11 + i * 22;
+            k.Rect(x, 5, x + 8, 19, k.Team[2]); k.Rect(x, 5, x + 1, 19, k.Team[3]); k.HLine(x, x + 8, 19, P.Wood[1]); k.HLine(x + 1, x + 7, 20, P.Wood[2]);
+            k.VLine(x + 8, 5, 19, k.Team[1]);
+            k.Px(x + 4, 12, P.Gold[2]); k.Px(x + 4, 13, P.Gold[3]); k.Px(x + 3, 12, P.Gold[2]); k.Px(x + 5, 12, P.Gold[2]);
         }
-        k.Barrel(86, 2);
-        if (k.Level >= 1) k.Banner(2, 4, 22);
-        if (k.Level >= 2) k.Banner(90, 30, 20);
-        if (k.Level >= 3) k.HLine(4, 92, 70, P.Gold[2]);
+        k.Barrel(84, 22); for (int i = 0; i < 4; i++) k.VLine(84 + i * 2, 29, 33, P.Iron[2]);
+        if (k.Level >= 1) k.Banner(2, 20, 26);
+        if (k.Level >= 2) k.Banner(90, 40, 24);
+        if (k.Level >= 3) k.HLine(4, 92, 76, P.Gold[2]);
         k.Finish();
     }
 

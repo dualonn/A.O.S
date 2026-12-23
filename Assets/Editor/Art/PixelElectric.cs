@@ -137,35 +137,59 @@ public static partial class PlaceholderArt
 
     private static void PxArcFurnace(K k)
     {
-        // A steel plant where great carbon electrodes arc into the melt: blue-white sparks through the roof.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        Corrugated(k, 6, 8, 70, 34, P.Chrome);
-        k.Rect(4, 34, 72, 37, Turquoise[1]);
-        for (int i = 0; i < 3; i++) { int x = 22 + i * 12; k.Rect(x, 38, x + 2, 52, P.Coal[2]); k.VLine(x + 1, 52, 56, P.Chrome[2]); }
-        Sparks(k, 22, 50, 48, 50);
-        k.Door(30, 9, 14, 16, open: true);
-        k.Rect(32, 9, 42, 18, k.Frame % 2 == 0 ? P.White : P.Glow[3]);
-        k.Rails(52, 94, 2);
-        k.Rect(78, 6, 90, 10, P.Chrome[1]); k.Ellipse(84, 13, 5, 4, P.Chrome);
+        // A steel plant where great carbon electrodes arc into the melt: blue-white sparks over the roof.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 14, Concrete);
+        k.Tank(82, 26, 9, 28, P.Chrome); k.Pipe(68, 36, 73, 36, P.Chrome);
+        Corrugated(k, 6, 14, 68, 44, P.Chrome);
+        k.Mass(6, 14, 68, 44, 18, Turquoise);
+        for (int i = 0; i < 3; i++)
+        {
+            int x = 20 + i * 13;
+            k.Ellipse(x + 2, 55, 6, 2.6f, P.Iron);
+            k.Rect(x, 55, x + 4, 78, P.Coal[2]); k.VLine(x, 55, 78, P.Coal[3]); k.VLine(x + 4, 55, 78, P.Coal[1]);
+            k.Rect(x - 1, 72, x + 5, 74, P.Gold[2]); k.VLine(x + 2, 79, 86, P.Chrome[2]);
+        }
+        k.HLine(22, 48, 86, P.Iron[2]);
+        Sparks(k, 22, 66, 48, 66);
+        k.Door(26, 14, 20, 22, open: true);
+        k.Rect(29, 14, 42, 26, k.Frame % 2 == 0 ? P.White : P.Glow[3]);
+        k.Rect(31, 14, 40, 20, P.Glow[2]);
+        k.Window(10, 28, 9, 8); k.Window(54, 28, 9, 8);
+        for (int i = 0; i < 3 + k.Level; i++) { int x = 56 + (i % 3) * 8, y = 4 + (i / 3) * 3; k.Rect(x, y, x + 6, y + 2, P.Steel[2]); k.HLine(x, x + 6, y + 2, P.Steel[3]); }
+        k.Rails(4, 50, 5);
+        if (k.Level >= 2) k.Lamp(92, 6, 18, P.Glow[3]);
+        if (k.Level >= 3) k.HLine(6, 68, 45, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxAutomatedPlant(K k)
     {
-        // A long white plant with robot arms working behind a glass wall and a conveyor of crates out front.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        ModernistWall(k, 6, 8, 80, 30);
-        k.Rect(10, 13, 76, 26, P.Water[1]);
+        // A long white plant with a sawtooth roof, robot arms behind a glass wall and a crate conveyor out front.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Concrete);
+        k.Stack(80, 40, 8, 40, P.Chrome, Turquoise);
+        ModernistWall(k, 6, 16, 90, 46);
+        k.Shade(6, 16, 90, 46);
+        k.Sawtooth(6, 74, 46, 18, 17, Stucco, P.Water);
+        k.Deck(74, 90, 46, 10, Turquoise, 0);
+        k.Rect(10, 21, 72, 40, P.Water[1]); k.HLine(10, 72, 40, P.Water[3]);
         for (int i = 0; i < 4; i++)
         {
-            int x = 18 + i * 16;
+            int x = 17 + i * 16;
             float a = (k.T + i * 0.25f) * Mathf.PI * 2;
-            k.VLine(x, 14, 18, P.Chrome[2]);
-            k.Line(x, 18, x + Mathf.Cos(a) * 5, 18 + Mathf.Abs(Mathf.Sin(a)) * 5, P.Gold[2]);
+            k.Rect(x - 2, 22, x + 2, 24, P.Chrome[1]); k.VLine(x, 24, 30, P.Chrome[2]);
+            float ex = x + Mathf.Cos(a) * 6, ey = 31 + Mathf.Abs(Mathf.Sin(a)) * 6;
+            k.Line(x, 30, ex, ey, P.Gold[2], 2); k.Px(Mathf.RoundToInt(ex), Mathf.RoundToInt(ey) - 1, P.White);
         }
-        Ribbon(k, 4, 84, 30, 6, Turquoise);
-        k.HLine(6, 90, 5, P.Iron[2]);
-        for (int i = 0; i < 4; i++) k.Crate(8 + ((i * 20 + k.Frame * 4) % 80), 6);
+        for (int x = 25; x < 72; x += 16) k.VLine(x, 21, 40, P.Chrome[1]);
+        k.Door(76, 16, 10, 16);
+        k.Rect(6, 8, 90, 11, P.Iron[2]); k.HLine(6, 90, 11, P.Iron[3]);
+        for (int x = 8; x < 90; x += 6) k.Px(x + k.Frame % 3, 9, P.Iron[0]);
+        for (int i = 0; i < 4; i++) k.Crate(8 + ((i * 20 + k.Frame * 4) % 76), 12);
+        if (k.Level >= 1) k.Vent(78, 52, P.Chrome);
+        if (k.Level >= 2) k.Lamp(4, 6, 18, P.Glow[3]);
+        if (k.Level >= 3) k.HLine(6, 90, 47, P.Gold[2]);
         k.Finish();
     }
 
@@ -190,28 +214,53 @@ public static partial class PlaceholderArt
 
     private static void PxBlasterRange(K k)
     {
-        // A firing hall facing a range of chrome target robots; green bolts streak downrange.
+        // A firing hall facing a range of chrome target robots down marked lanes; green bolts streak downrange.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        ModernistWall(k, 10, 56, 60, 68);
-        Ribbon(k, 6, 64, 68, 6, Turquoise);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) { int x = 12 + i * 22; k.Rect(x, 30, x + 6, 42, P.Chrome[2]); k.Ellipse(x + 3, 45, 3, 3, P.Chrome); k.Px(x + 3, 45, P.Red[3]); }
-        k.Rect(6, 8, 90, 11, Turquoise[1]);
+        k.Paving(6, 10, 90, 56, Concrete);
+        ModernistWall(k, 10, 56, 86, 72); k.Shade(10, 56, 86, 72);
+        Ribbon(k, 6, 90, 72, 14, Turquoise);
+        for (int x = 18; x < 82; x += 14) { k.Rect(x, 60, x + 8, 68, P.Water[1]); k.HLine(x, x + 8, 68, P.Water[4]); }
+        k.Backstop(10, 86, 40, 14, Concrete);
+        int n = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < n; i++)
+        {
+            int x = 12 + i * 22, nod = (k.Frame + i) % 4 == 0 ? 1 : 0;
+            k.Ellipse(x + 4, 31, 6, 2, Turquoise);
+            k.Rect(x + 1, 32, x + 7, 45, P.Chrome[2]); k.VLine(x + 1, 32, 45, P.Chrome[3]); k.VLine(x + 7, 32, 45, P.Chrome[1]);
+            k.HLine(x - 2, x + 10, 41, P.Chrome[1]); k.Ellipse(x + 4, 49 - nod, 4, 4, P.Chrome); k.Px(x + 3, 49 - nod, P.Red[3]); k.Px(x + 5, 49 - nod, P.Red[3]);
+            k.Ellipse(x + 4, 39, 2, 2, P.Red);
+        }
+        for (int i = 0; i <= 4; i++) k.LaneRail(5 + i * 21, 14, 30, P.Chrome);
+        k.Rect(4, 8, 92, 14, Turquoise[1]); k.HLine(4, 92, 14, Turquoise[3]); k.HLine(4, 92, 8, Turquoise[0]);
+        for (int i = 0; i < 4; i++) { int x = 14 + i * 21; k.Rect(x, 15, x + 6, 17, P.Coal[2]); k.HLine(x + 2, x + 9, 17, P.Chrome[2]); }
         int f = k.Frame;
-        k.Line(20 + f * 6, 14 + f * 6, 26 + f * 6, 20 + f * 6, P.Ray[2]);
+        k.Line(20 + f * 6, 18 + f * 5, 24 + f * 6, 22 + f * 5, P.Ray[2], 2);
+        k.Line(62 - f * 2, 38 - f * 5, 60 - f * 2, 33 - f * 5, P.Ray[3], 2);
+        if (k.Level >= 2) { k.Lamp(2, 16, 22, P.Glow[3]); k.Lamp(94, 16, 22, P.Glow[3]); }
+        if (k.Level >= 3) k.HLine(10, 86, 55, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxHoverPool(K k)
     {
-        // An open-fronted garage with a hover car floating on its glowing pad; a power charger.
-        k.Ground(2, 2, 94, 30);
-        ModernistWall(k, 6, 8, 64, 30);
-        Ribbon(k, 3, 67, 30, 6, Turquoise);
-        k.Rect(14, 9, 56, 26, P.Coal[1]);
+        // A barrel-roofed garage with two bays where hover cars float on glowing pads; a charger out front.
+        k.Ground(2, 2, 94, 68, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        ModernistWall(k, 6, 18, 74, 44); k.Shade(6, 18, 74, 44);
+        Ribbon(k, 3, 77, 44, 16, Turquoise);
         int bob = k.Frame % 2;
-        k.Ellipse(35, 11, 14, 2, P.Ray);
-        k.Ellipse(35, 16 + bob, 14, 4, P.Chrome); k.HLine(22, 48, 16 + bob, k.Team[2]);
-        k.Rect(78, 4, 86, 22, P.Chrome[2]); k.Ellipse(82, 18, 2, 2, P.Ray);
+        foreach (int bx in new[] { 10, 42 })
+        {
+            k.Rect(bx, 18, bx + 28, 38, P.Coal[1]); k.HLine(bx - 1, bx + 29, 39, P.Chrome[1]);
+            k.Ellipse(bx + 14, 21, 12, 2, P.Ray);
+            k.Ellipse(bx + 14, 27 + bob, 12, 4, P.Chrome); k.HLine(bx + 3, bx + 25, 26 + bob, k.Team[2]);
+            k.Ellipse(bx + 17, 31 + bob, 5, 2.6f, P.Water);
+        }
+        k.Rect(80, 8, 90, 34, P.Chrome[2]); k.VLine(80, 8, 34, P.Chrome[3]); k.Ellipse(85, 28, 3, 3, P.Ray); k.HLine(82, 88, 20, P.Coal[1]);
+        k.Pipe(74, 12, 80, 12, P.Chrome);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(8 + i * 10, 6);
+        if (k.Level >= 2) k.Lamp(48, 5, 9, P.Ray[3]);
+        if (k.Level >= 3) k.HLine(6, 74, 43, P.Gold[2]);
         k.Finish();
     }
 
@@ -272,14 +321,22 @@ public static partial class PlaceholderArt
 
     private static void PxHoverTankWorks(K k)
     {
-        // A huge hangar with a domed roof; a hover tank floats out on its glowing pad.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        ModernistWall(k, 4, 8, 68, 30);
-        k.Ellipse(36, 30, 32, 12, P.Chrome, l => l.y >= 30);
-        k.Rect(18, 9, 54, 26, P.Coal[1]);
+        // A huge hangar under a ribbed dome; a hover tank floats out on its glowing pad.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        k.Stack(78, 32, 9, 40, P.Chrome, Turquoise);
+        k.Ellipse(38, 46, 35, 24, P.Chrome, l => l.y >= 46);
+        for (int x = 14; x <= 62; x += 12) for (int y = 47; y < 70; y++) { float u = (x - 38) / 35f, v = (y - 46) / 24f; if (u * u + v * v < 0.92f) k.Px(x, y, P.Chrome[1]); }
+        ModernistWall(k, 4, 18, 72, 46); k.Shade(4, 18, 72, 46);
+        k.HLine(3, 73, 47, Turquoise[3]); k.HLine(3, 73, 46, Turquoise[1]);
+        k.Rect(18, 18, 56, 40, P.Coal[1]); k.HLine(17, 57, 41, P.Chrome[2]);
+        k.Window(8, 28, 7, 9); k.Window(61, 28, 7, 9);
         int bob = k.Frame % 2;
-        k.Ellipse(78, 6, 13, 2, P.Ray);
-        k.Ellipse(78, 12 + bob, 13, 4, P.Chrome); k.Line(78, 15 + bob, 94, 15 + bob, P.Chrome[1], 2);
+        k.Ellipse(68, 7, 18, 3, P.Ray);
+        k.Ellipse(68, 14 + bob, 18, 6, P.Chrome); k.HLine(52, 84, 13 + bob, k.Team[2]);
+        k.Ellipse(65, 21 + bob, 8, 5, P.Chrome); k.Line(69, 22 + bob, 92, 24 + bob, P.Chrome[1], 2); k.Px(93, 24 + bob, P.Ray[3]);
+        for (int i = 0; i < k.Level + 1; i++) k.Barrel(6 + i * 7, 5);
+        if (k.Level >= 3) k.HLine(4, 72, 48, P.Gold[2]);
         k.Finish();
     }
 

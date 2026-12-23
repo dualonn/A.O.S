@@ -127,20 +127,19 @@ public static partial class PlaceholderArt
 
     private static void PxLoomOfWorlds(K k)
     {
+        // A pearl hall under a rainbow arc, and in the yard a great loom pulling threads of light out of the air.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        PearlStone(k, 12, 50, 40, 74);
-        k.Door(22, 50, 7, 8);
-        RainbowArc(k, 26, 75, 13);
-        // a great loom in the yard pulling threads of light out of the air
-        k.VLine(52, 10, 46, P.Wood[2]); k.VLine(84, 10, 46, P.Wood[2]); k.HLine(52, 84, 46, P.Wood[3]); k.HLine(52, 84, 10, P.Wood[1]);
-        for (int i = 0; i < 8; i++)
-        {
-            int x = 55 + i * 4;
-            k.VLine(x, 12, 44, P.Prism[i % 4]);
-        }
-        int shuttle = 14 + (k.Frame * 8) % 28;
-        k.HLine(53, 83, shuttle, P.White);
-        k.Rect(64 + (k.Frame % 2) * 6, shuttle - 1, 68 + (k.Frame % 2) * 6, shuttle + 1, P.Gold[3]);
+        k.Paving(8, 6, 88, 44, Pl);
+        PearlStone(k, 10, 48, 86, 66); k.Mass(10, 48, 86, 66, 10, Pl);
+        RainbowArc(k, 48, 76, 17);
+        k.Door(42, 48, 12, 14, arched: true); foreach (int wx in new[] { 18, 30, 62, 74 }) k.Window(wx, 52, 6, 9);
+        k.VLine(16, 8, 42, P.Wood[2]); k.VLine(17, 8, 42, P.Wood[3]); k.VLine(79, 8, 42, P.Wood[2]); k.VLine(80, 8, 42, P.Wood[1]);
+        k.Rect(14, 42, 82, 45, P.Wood[3]); k.HLine(14, 82, 42, P.Wood[1]); k.Rect(14, 8, 82, 10, P.Wood[2]);
+        for (int i = 0; i < 15; i++) { int x = 20 + i * 4; k.VLine(x, 11, 41, P.Prism[i % 4]); }
+        int shuttle = 14 + (k.Frame * 7) % 24;
+        k.HLine(19, 77, shuttle, P.White); k.Rect(36 + (k.Frame % 2) * 16, shuttle - 1, 46 + (k.Frame % 2) * 16, shuttle + 1, P.Gold[3]);
+        for (int i = 0; i < k.Level + 1; i++) { k.Ellipse(6 + i * 3, 10 + i * 8, 3, 3, P.Prism); }
+        if (k.Level >= 2) k.Lamp(90, 6, 16, P.Gold[3]);
         k.Finish();
     }
 
@@ -212,53 +211,71 @@ public static partial class PlaceholderArt
 
     private static void PxCreationForge(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PearlStone(k, 6, 8, 64, 30);
-        k.Door(26, 8, 10, 11);
-        // a little star in a cradle, beaten into metal
-        k.Rect(70, 6, 88, 10, P.Gold[1]);
-        k.VLine(71, 10, 30, P.Gold[2]); k.VLine(87, 10, 30, P.Gold[2]);
+        // A pearl forge under a gold dome; beside it a little star in a cradle is beaten into metal.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Pl);
+        k.Ellipse(33, 58, 22, 20, P.Brass, l => l.y >= 58);
+        k.VLine(33, 77, 86, P.Gold[2]); k.Ellipse(33, 87, 3, 3, P.Brass);
+        PearlStone(k, 6, 16, 60, 44); k.Mass(6, 16, 60, 44, 14, Pl);
+        k.Door(26, 16, 14, 18, arched: true); k.Rect(30, 17, 36, 24, P.Gold[k.Frame % 2 == 0 ? 3 : 2]);
+        foreach (int wx in new[] { 11, 48 }) k.Window(wx, 27, 6, 9);
+        k.Rect(64, 8, 92, 16, P.Gold[1]); k.HLine(64, 92, 16, P.Gold[3]); k.Rect(68, 16, 88, 20, Pl[2]); k.HLine(68, 88, 20, Pl[3]);
+        k.Rect(66, 20, 68, 60, P.Gold[2]); k.Rect(88, 20, 90, 60, P.Gold[1]); k.HLine(66, 90, 60, P.Gold[3]); k.HLine(68, 88, 61, P.Gold[2]);
         int f = k.Frame;
-        k.Ellipse(79, 22, 5 + (f % 2), 5 + (f % 2), new[] { P.Gold[2], P.Gold[3], P.White, P.White });
-        if (f % 2 == 0) for (int i = 0; i < 5; i++) k.Px(72 + i * 4, 30 + (i * 3) % 6, i % 2 == 0 ? P.White : P.Gold[3]);
+        k.Ellipse(78, 40, 9 + (f % 2), 9 + (f % 2), new[] { P.Gold[2], P.Gold[3], P.White, P.White });
+        k.VLine(78, 50, 60, P.Gold[3]); k.VLine(78, 21, 30, P.Gold[3]);
+        for (int i = 0; i < 6; i++) k.Px(68 + (i * 7 + f * 5) % 22, 24 + (i * 11 + f * 3) % 32, i % 2 == 0 ? P.White : P.Gold[3]);
+        if (k.Level >= 1) k.Banner(3, 6, 22);
+        for (int i = 0; i < k.Level; i++) { k.Rect(14 + i * 9, 6, 20 + i * 9, 9, P.Prism[i % 4]); }
         k.Finish(60, 40);
     }
 
     private static void PxTimeworks(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PearlStone(k, 6, 8, 84, 26);
-        k.Door(14, 8, 9, 10);
-        Clock(k, 60, 34, 8);
-        // gears turning fast in the windows, the hours running faster in here
-        for (int i = 0; i < 3; i++)
+        // A pearl works with a clock tower; gears turn fast in its windows, the hours running faster in here.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Pl);
+        PearlStone(k, 6, 18, 90, 44); k.Mass(6, 18, 90, 44, 14, Pl);
+        PearlStone(k, 58, 45, 80, 72); k.Mass(58, 45, 80, 72, 6, Pl, 0);
+        k.Polygon(new[] { new Vector2(56, 79), new Vector2(82, 79), new Vector2(69, 92) }, l => (Color32?)(l.x < 69 ? P.Gold[2] : P.Gold[1]));
+        Clock(k, 69, 62, 8);
+        k.Door(12, 18, 12, 16, arched: true);
+        for (int i = 0; i < 4; i++)
         {
-            int x = 32 + i * 14;
-            k.Ellipse(x, 16, 3, 3, P.Chrono);
-            for (int j = 0; j < 6; j++) k.Px(Mathf.RoundToInt(x + Mathf.Cos(j * 1.047f + k.Frame * (i + 1)) * 4), Mathf.RoundToInt(16 + Mathf.Sin(j * 1.047f + k.Frame * (i + 1)) * 4), P.Chrono[2]);
-            k.Px(x, 16, P.Chrono[3]);
+            int x = 34 + i * 15;
+            k.Ellipse(x, 30, 6, 6, P.Coal);
+            k.Ellipse(x, 30, 3.6f, 3.6f, P.Chrono);
+            for (int j = 0; j < 6; j++) k.Px(Mathf.RoundToInt(x + Mathf.Cos(j * 1.047f + k.Frame * (i + 1)) * 5), Mathf.RoundToInt(30 + Mathf.Sin(j * 1.047f + k.Frame * (i + 1)) * 5), P.Chrono[2]);
+            k.Px(x, 30, P.Chrono[3]);
         }
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(10 + i * 11, 6);
+        if (k.Level >= 2) k.Lamp(90, 5, 10, P.Chrono[3]);
+        if (k.Level >= 3) k.HLine(6, 90, 43, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxWorldEngineCradle(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PearlStone(k, 4, 6, 40, 30);
-        k.Door(16, 6, 10, 10);
-        // a little ringed planet growing in a gold cradle, turning
-        k.Rect(52, 6, 90, 9, P.Gold[1]);
-        k.VLine(54, 9, 16, P.Gold[2]); k.VLine(88, 9, 16, P.Gold[2]);
-        int bob = k.Frame % 4 < 2 ? 0 : 1;
-        k.Ellipse(71, 26 + bob, 10, 10, new[] { P.Water[0], P.Water[1], P.Water[2], P.Water[3] });
-        k.Ellipse(68 + k.Frame, 28 + bob, 4, 3, new[] { P.Seed[1], P.Seed[2], P.Seed[2], P.Seed[3] });
-        k.Ellipse(75 - k.Frame, 22 + bob, 3, 2, new[] { P.Seed[1], P.Seed[2], P.Seed[2], P.Seed[3] });
-        for (int i = 0; i < 60; i++)
+        // A pearl works and a great gold cradle where a little ringed planet grows, turning.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Pl);
+        PearlStone(k, 4, 18, 36, 48); k.Mass(4, 18, 36, 48, 14, Pl, 0);
+        k.Door(13, 18, 13, 16, arched: true); k.Window(8, 37, 7, 8); k.Window(25, 37, 7, 8);
+        k.Ellipse(66, 12, 26, 7, P.Brass); k.Rect(58, 13, 74, 24, P.Gold[1]); k.VLine(58, 13, 24, P.Gold[3]);
+        k.Line(42, 14, 46, 56, P.Gold[2], 3); k.Line(90, 14, 87, 56, P.Gold[2], 3);
+        int bob = k.Frame % 4 < 2 ? 0 : 2;
+        k.Ellipse(66, 50 + bob, 21, 21, new[] { P.Water[0], P.Water[1], P.Water[2], P.Water[3] });
+        k.Ellipse(58 + k.Frame * 2, 56 + bob, 8, 6, new[] { P.Seed[1], P.Seed[2], P.Seed[2], P.Seed[3] });
+        k.Ellipse(75 - k.Frame * 2, 42 + bob, 6, 4, new[] { P.Seed[1], P.Seed[2], P.Seed[2], P.Seed[3] });
+        k.Ellipse(68, 66 + bob, 5, 2, new[] { P.White, P.White, P.White, P.White });
+        for (int i = 0; i < 130; i++)
         {
-            float t = i / 60f * Mathf.PI * 2f;
-            if (Mathf.Sin(t) < 0 && Mathf.Abs(Mathf.Cos(t)) < 0.55f) continue;   // behind the planet
-            k.Px(Mathf.RoundToInt(71 + Mathf.Cos(t) * 18), Mathf.RoundToInt(26 + bob + Mathf.Sin(t) * 4), Pl[3]);
+            float t = i / 130f * Mathf.PI * 2f;
+            if (Mathf.Sin(t) > 0 && Mathf.Abs(Mathf.Cos(t)) < 0.68f) continue;   // behind the planet
+            k.Px(Mathf.RoundToInt(66 + Mathf.Cos(t) * 29), Mathf.RoundToInt(50 + bob + Mathf.Sin(t) * 8), Pl[3]);
+            k.Px(Mathf.RoundToInt(66 + Mathf.Cos(t) * 29), Mathf.RoundToInt(49 + bob + Mathf.Sin(t) * 8), P.Gold[2]);
         }
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(10 + i * 11, 6);
         k.Finish();
     }
 
@@ -292,22 +309,28 @@ public static partial class PlaceholderArt
 
     private static void PxZeroPointTap(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        foreach (var (x, y) in new[] { (20, 6), (76, 6), (20, 30), (76, 30) }) { k.Rect(x - 2, y, x + 2, y + 10, Pl[2]); k.Px(x, y + 10, P.Gold[3]); }
-        // a gold ring round nothing at all, power pulled out of the empty middle
-        for (int i = 0; i < 60; i++)
+        // Four pearl pylons round a gold ring that holds nothing at all; power is pulled out of the empty middle.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 30, Pl);
+        foreach (var (x, y) in new[] { (12, 30), (84, 30), (12, 8), (84, 8) })
         {
-            float t = i / 60f * Mathf.PI * 2f;
-            k.Px(Mathf.RoundToInt(48 + Mathf.Cos(t) * 12), Mathf.RoundToInt(24 + Mathf.Sin(t) * 12), (i + k.Frame * 5) % 15 < 4 ? P.White : P.Gold[3]);
-            k.Px(Mathf.RoundToInt(48 + Mathf.Cos(t) * 13), Mathf.RoundToInt(24 + Mathf.Sin(t) * 13), P.Gold[1]);
+            k.Ellipse(x, y, 7, 2.4f, P.Brass);
+            k.Rect(x - 4, y, x + 4, y + 30, Pl[2]); k.VLine(x - 4, y, y + 30, Pl[3]); k.VLine(x + 4, y, y + 30, Pl[1]);
+            k.HLine(x - 5, x + 5, y + 30, P.Gold[3]); k.Ellipse(x, y + 35, 3, 3, new[] { P.Gold[2], P.Gold[3], P.White, P.White });
+        }
+        k.Ellipse(48, 14, 22, 6, Pl); k.Ellipse(48, 15, 16, 3.5f, P.Brass);
+        for (int i = 0; i < 130; i++)
+        {
+            float t = i / 130f * Mathf.PI * 2f;
+            for (int r = 24; r <= 26; r++) k.Px(Mathf.RoundToInt(48 + Mathf.Cos(t) * r), Mathf.RoundToInt(48 + Mathf.Sin(t) * r), (i + k.Frame * 8) % 33 < 8 ? P.White : r == 24 ? P.Gold[1] : P.Gold[3]);
         }
         int f = k.Frame;
-        for (int i = 0; i < 4; i++)
+        for (int i = 0; i < 8; i++)
         {
-            float a = i * 1.57f + f * 0.4f;
-            float d = 10 - (f % 4) * 2.5f;
-            k.Px(Mathf.RoundToInt(48 + Mathf.Cos(a) * d), Mathf.RoundToInt(24 + Mathf.Sin(a) * d), P.Prism[i]);
+            float a = i * 0.785f + f * 0.4f;
+            for (int j = 0; j < 3; j++) { float d = 20 - (f % 4) * 4f - j * 3; if (d > 3) k.Px(Mathf.RoundToInt(48 + Mathf.Cos(a) * d), Mathf.RoundToInt(48 + Mathf.Sin(a) * d), P.Prism[i % 4]); }
         }
+        k.Ellipse(48, 48, 4, 4, new[] { P.Coal[0], P.Coal[0], P.Coal[0], P.Coal[1] });
         k.Finish();
     }
 
@@ -328,19 +351,21 @@ public static partial class PlaceholderArt
 
     private static void PxGenesisCrucible(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PearlStone(k, 6, 6, 52, 26);
-        k.Door(22, 6, 9, 10);
-        // a gold crucible with new matter glowing in it, every colour at once
-        k.Ellipse(29, 32, 10, 5, new[] { P.Gold[0], P.Gold[1], P.Gold[2], P.Gold[3] });
-        for (int i = 0; i < 4; i++) k.Px(24 + i * 3, 34 + ((i + k.Frame) % 2), P.Prism[i]);
-        k.Rect(62, 6, 88, 9, Pl[1]);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
-        {
-            int x = 64 + i * 6;
-            k.Rect(x, 10, x + 3, 16, Pl[2]); k.Px(x + 1, 13, P.Prism[(i + k.Frame) % 4]);
-        }
-        k.VLine(62, 9, 28, Pl[2]); k.VLine(88, 9, 28, Pl[2]); k.HLine(60, 90, 28, P.Gold[3]);
+        // An arched pearl works round a great gold crucible with new matter glowing in it, every colour at once.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Pl);
+        PearlStone(k, 6, 18, 34, 52); k.Mass(6, 18, 34, 52, 12, Pl, 0);
+        PearlStone(k, 62, 18, 90, 52); k.Mass(62, 18, 90, 52, 12, Pl, 0);
+        k.Door(15, 18, 11, 16, arched: true); k.Door(71, 18, 11, 16, arched: true);
+        k.Window(17, 40, 7, 8); k.Window(73, 40, 7, 8);
+        for (int x = 20; x <= 76; x++) { int y = 58 + Mathf.RoundToInt(Mathf.Sin((x - 20) / 56f * Mathf.PI) * 18f); k.Px(x, y, P.Gold[3]); k.Px(x, y - 1, P.Gold[2]); k.Px(x, y - 2, P.Gold[0]); }
+        k.VLine(48, 58, 74, P.Gold[1]);
+        k.Ellipse(48, 30, 17, 16, new[] { P.Gold[0], P.Gold[1], P.Gold[2], P.Gold[3] }, l => l.y <= 32);
+        k.Ellipse(48, 33, 17, 4, P.Brass); k.Ellipse(48, 33, 13, 2.6f, new[] { P.Gold[3], P.White, P.White, P.White });
+        for (int i = 0; i < 9; i++) k.Px(37 + i * 3, 35 + ((i + k.Frame) % 3) * 2, P.Prism[(i + k.Frame) % 4]);
+        k.Rect(40, 8, 56, 15, P.Gold[1]); k.HLine(40, 56, 15, P.Gold[3]);
+        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) { int x = 62 + i * 7; k.Rect(x, 6, x + 4, 13, Pl[2]); k.Px(x + 2, 10, P.Prism[(i + k.Frame) % 4]); k.HLine(x, x + 4, 13, Pl[3]); }
+        if (k.Level >= 2) { k.Lamp(8, 5, 9, P.Gold[3]); k.Lamp(30, 5, 9, P.Gold[3]); }
         k.Finish();
     }
 

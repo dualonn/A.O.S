@@ -113,21 +113,26 @@ public static partial class PlaceholderArt
 
     private static void PxHelionAcademy(K k)
     {
-        // A tower with a sun-disc for a crown over a yard of targets burning in the light.
+        // A tall white tower crowned with a sun-disc, a hall, and a yard of targets burning in the light.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        WhiteStone(k, 10, 50, 40, 76);
-        SunWindows(k, 15, 36, 58, 7, 7);
-        SunDisc(k, 25, 84, 6);
-        k.Door(22, 50, 7, 8, arched: true);
+        k.Paving(8, 6, 88, 44, Concrete);
+        WhiteStone(k, 40, 48, 90, 66); k.Mass(40, 48, 90, 66, 14, White);
+        SunWindows(k, 46, 84, 54, 8, 9);
+        WhiteStone(k, 10, 44, 36, 76); k.Mass(10, 44, 36, 76, 6, White, 0);
+        SunWindows(k, 15, 32, 62, 7, 8);
+        SunDisc(k, 23, 86, 9);
+        k.Door(17, 44, 12, 13, arched: true);
         for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 54 + (i % 2) * 18, y = 18 + (i / 2) * 24;
-            k.Ellipse(x, y, 5, 5, new[] { White[0], White[1], Sun[2], White[2] });
-            k.VLine(x, y - 10, y - 5, White[0]);
-            if ((k.Frame + i) % 3 == 0) k.Px(x + 1, y + 6, P.Fire[3]);
+            int x = 46 + (i % 2) * 28, y = 16 + (i / 2) * 18;
+            k.VLine(x, y - 10, y - 5, White[0]); k.HLine(x - 4, x + 4, y - 10, White[1]);
+            k.Ellipse(x, y, 7, 7, new[] { White[0], White[1], Sun[2], White[2] }); k.Ellipse(x, y, 3, 3, P.Solar);
+            if ((k.Frame + i) % 3 == 0) { k.Px(x + 1, y + 8, P.Fire[3]); k.Px(x + 2, y + 9, P.Fire[2]); }
         }
         int f = k.Frame;
-        k.Line(36 + f * 4, 46 - f * 6, 40 + f * 4, 44 - f * 6, Sun[3], 2);
+        k.Line(30 + f * 5, 42 - f * 5, 35 + f * 5, 38 - f * 5, Sun[3], 2);
+        if (k.Level >= 2) k.Banner(4, 6, 26);
+        if (k.Level >= 3) k.HLine(40, 90, 66, P.Gold[2]);
         k.Finish();
     }
 
@@ -207,32 +212,42 @@ public static partial class PlaceholderArt
 
     private static void PxSunForge(K k)
     {
-        // A forge under a tilted mirror that throws a beam of sunlight into the crucible.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        WhiteStone(k, 6, 8, 66, 30);
-        SunWindows(k, 44, 62, 16, 6, 7);
-        k.Door(28, 8, 10, 11, arched: true);
-        k.Polygon(new[] { new Vector2(70, 34), new Vector2(92, 40), new Vector2(90, 46), new Vector2(68, 40) }, _ => White[2]);
-        k.Line(80, 38, 80, 16, k.Frame % 2 == 0 ? Sun[3] : Sun[2], 2);
-        k.Rect(74, 6, 88, 14, P.Iron[1]); k.Rect(76, 8, 86, 13, P.Heliolite[2]);
-        for (int i = 0; i < 4; i++) k.Px(80 + k.R(-6, 8), 16 + k.R(0, 8), (i + k.Frame) % 2 == 0 ? P.White : Sun[3]);
+        // A white forge under a great tilted mirror that throws a beam of sunlight into the crucible.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        WhiteStone(k, 6, 18, 58, 46); k.Mass(6, 18, 58, 46, 14, White);
+        SunWindows(k, 40, 52, 28, 6, 8);
+        k.Door(17, 18, 14, 18, arched: true); k.Rect(21, 18, 27, 25, Sun[k.Frame % 2 == 0 ? 3 : 2]);
+        k.Stack(12, 58, 8, 20, P.Iron);
+        k.VLine(76, 40, 72, P.Iron[2]); k.VLine(77, 40, 72, P.Iron[1]);
+        k.Polygon(new[] { new Vector2(62, 68), new Vector2(90, 78), new Vector2(87, 89), new Vector2(59, 79) }, l => (Color32?)(l.y > 80 ? P.White : White[2]));
+        k.Line(62, 68, 90, 78, P.Gold[2], 2);
+        for (int y = 24; y < 72; y++) { k.Px(74, y, Sun[2]); k.Px(75, y, (y + k.Frame * 3) % 7 < 3 ? P.White : Sun[3]); k.Px(76, y, Sun[2]); }
+        k.Ellipse(75, 16, 13, 10, P.Iron, l => l.y <= 20); k.Ellipse(75, 20, 13, 4, P.Iron); k.Ellipse(75, 21, 10, 2.6f, P.Heliolite);
+        for (int i = 0; i < 6; i++) k.Px(75 + k.R(-9, 10), 22 + k.R(0, 9), (i + k.Frame) % 2 == 0 ? P.White : Sun[3]);
+        for (int i = 0; i < k.Level + 1; i++) { k.Rect(34 + i * 8, 6, 40 + i * 8, 9, P.Gold[2]); k.HLine(34 + i * 8, 40 + i * 8, 9, P.Gold[3]); }
         k.Finish(60, 40);
     }
 
     private static void PxRadiantWorks(K k)
     {
-        // A glass hall; haloed constructs carry gears along a line.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        WhiteStone(k, 6, 8, 84, 26);
-        for (int x = 8; x < 84; x += 8) k.Polygon(new[] { new Vector2(x, 27), new Vector2(x + 8, 27), new Vector2(x + 8, 33) }, _ => Sun[2]);
-        k.Door(14, 8, 9, 10, arched: true);
-        for (int i = 0; i < 3; i++)
+        // A tall glass-roofed hall; haloed constructs carry gears along a line.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        WhiteStone(k, 6, 18, 90, 44); k.Shade(6, 18, 90, 44);
+        k.Sawtooth(6, 90, 44, 22, 21, White, P.Water);
+        for (int x = 26; x < 90; x += 21) k.Ellipse(x, 70, 2.6f, 2.6f, P.Solar);
+        k.Door(40, 18, 16, 19, arched: true); k.Rect(44, 18, 52, 24, Sun[k.Frame % 2 == 0 ? 3 : 2]);
+        foreach (int wx in new[] { 12, 26, 63, 77 }) k.Window(wx, 27, 7, 9);
+        k.Rect(6, 5, 90, 7, P.Gold[1]); k.HLine(6, 90, 7, P.Gold[3]);
+        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 34 + ((i * 20 + k.Frame * 5) % 56);
-            k.Rect(x, 9, x + 3, 16, White[2]); k.Ellipse(x + 1.5f, 18, 2, 2, White);
-            k.HLine(x - 1, x + 4, 21, Sun[3]);
-            k.Ellipse(x + 6, 14, 2, 2, P.Brass);
+            int x = 8 + ((i * 21 + k.Frame * 5) % 76);
+            k.Rect(x, 9, x + 3, 17, White[2]); k.VLine(x, 9, 17, White[3]); k.Ellipse(x + 1.5f, 20, 2.4f, 2.4f, White); k.HLine(x - 1, x + 4, 24, Sun[3]);
+            k.Ellipse(x + 7, 14, 2.4f, 2.4f, P.Brass);
         }
+        if (k.Level >= 2) k.Lamp(3, 6, 18, Sun[3]);
+        if (k.Level >= 3) k.HLine(6, 90, 45, P.Gold[2]);
         k.Finish();
     }
 
@@ -319,21 +334,28 @@ public static partial class PlaceholderArt
 
     private static void PxSunfireRefinery(K k)
     {
-        // A white hall under a great lens, melting heliolite into bottles of sunfire on a rack.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        WhiteStone(k, 6, 6, 52, 28);
-        k.Ellipse(29, 34, 12, 4, new[] { White[2], White[3], P.White, P.White });
-        k.Line(29, 30, 29, 18, k.Frame % 2 == 0 ? Sun[3] : Sun[2], 2);
-        k.Door(22, 6, 9, 10, arched: true);
-        k.Rect(62, 6, 88, 9, White[1]);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
+        // A white hall under a great lens, melting heliolite into bottles of sunfire stacked on a rack.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        WhiteStone(k, 6, 18, 56, 42); k.Mass(6, 18, 56, 42, 14, White);
+        k.Door(24, 18, 13, 16, arched: true); k.Window(10, 27, 8, 8); k.Window(44, 27, 8, 8);
+        k.Line(12, 56, 18, 74, P.Gold[1], 2); k.Line(52, 56, 46, 74, P.Gold[1], 2);
+        k.Ellipse(32, 76, 22, 7, new[] { White[2], White[3], P.White, P.White }); k.HLine(12, 52, 75, P.Gold[2]);
+        for (int y = 56; y < 70; y++) { k.Px(31, y, Sun[3]); k.Px(32, y, (y + k.Frame * 3) % 6 < 3 ? P.White : Sun[3]); k.Px(33, y, Sun[2]); }
+        k.Ellipse(32, 55, 8, 3, P.Heliolite);
+        k.Rect(62, 8, 92, 14, White[1]); k.VLine(63, 14, 60, White[2]); k.VLine(91, 14, 60, White[2]); k.HLine(61, 93, 61, Sun[2]); k.HLine(61, 93, 62, Sun[3]);
+        for (int shelf = 0; shelf < 3; shelf++)
         {
-            int x = 66 + i * 6;
-            k.Rect(x - 1, 10, x + 1, 15, P.Steel[3]);
-            k.Px(x, 12, (i + k.Frame) % 2 == 0 ? P.White : Sun[3]);
+            k.HLine(63, 91, 17 + shelf * 14, P.Gold[1]);
+            for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
+            {
+                int x = 66 + i * 7, y = 18 + shelf * 14;
+                k.Rect(x - 2, y, x + 2, y + 6, Sun[2]); k.VLine(x - 1, y + 1, y + 5, Sun[3]); k.Rect(x - 1, y + 7, x + 1, y + 9, P.Steel[3]);
+                if ((i + shelf + k.Frame) % 3 == 0) k.Px(x, y + 3, P.White);
+            }
         }
-        k.VLine(62, 9, 30, White[2]); k.VLine(88, 9, 30, White[2]); k.HLine(60, 90, 30, Sun[2]);
-        k.Ellipse(75, 24, 3, 3, P.Heliolite);
+        k.Pipe(56, 24, 62, 24, P.Brass);
+        if (k.Level >= 2) k.Lamp(4, 6, 16, Sun[3]);
         k.Finish();
     }
 }

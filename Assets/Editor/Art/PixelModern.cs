@@ -114,45 +114,44 @@ public static partial class PlaceholderArt
 
     private static void PxRefinery(K k)
     {
-        // Distillation towers, a tangle of pipes and a burning flare stack; tanks of fuel.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        foreach (var (x, h) in new[] { (14, 46), (28, 38) })
+        // Tall distillation columns, a tangle of pipes, round fuel tanks and a burning flare stack.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Concrete);
+        foreach (var (x, h) in new[] { (15, 76), (33, 64) })
         {
-            k.Rect(x - 4, 4, x + 4, h, P.Steel[2]); k.Rect(x - 4, 4, x - 3, h, P.Steel[3]);
-            for (int y = 10; y < h; y += 8) k.HLine(x - 5, x + 5, y, P.Iron[1]);
-            k.Ellipse(x, h, 4, 2, P.Steel);
+            k.Tank(x, 10, 7, h - 10, P.Steel);
+            for (int y = 24; y < h - 4; y += 14) { k.HLine(x - 10, x + 10, y, P.Iron[2]); k.HLine(x - 10, x + 10, y + 3, P.Iron[1]); k.VLine(x - 10, y, y + 3, P.Iron[1]); k.VLine(x + 10, y, y + 3, P.Iron[1]); }
         }
-        k.Line(18, 30, 24, 30, P.Iron[2], 2); k.Line(32, 22, 48, 22, P.Iron[2], 2); k.Line(48, 22, 48, 12, P.Iron[2], 2);
-        // fuel tanks
-        for (int i = 0; i < 2 + Mathf.Min(k.Level, 1); i++)
-        {
-            int x = 54 + i * 14;
-            k.Rect(x, 4, x + 11, 18, P.Steel[2]); k.Ellipse(x + 5.5f, 18, 6, 2, P.Steel);
-            k.HLine(x, x + 11, 11, P.Red[2]);
-        }
-        // the flare stack
-        k.VLine(88, 4, 50, P.Iron[2]); k.VLine(89, 4, 50, P.Iron[1]);
-        k.Fire(85, 51, 8, 6 + k.Frame % 2 * 2);
-        if (k.Level >= 2) k.Banner(2, 4, 22);
+        k.Pipe(22, 44, 26, 44, P.Iron); k.Pipe(40, 36, 60, 36, P.Iron); k.Pipe(60, 36, 60, 28, P.Iron); k.Pipe(33, 68, 33, 74, P.Iron); k.Pipe(33, 74, 58, 74, P.Iron); k.Pipe(58, 74, 58, 36, P.Iron);
+        for (int i = 0; i < 2 + Mathf.Min(k.Level, 1); i++) { int x = 50 + i * 15; k.Tank(x, 8 + (i % 2) * 3, 7, 16, P.Chrome); k.HLine(x - 7, x + 7, 17 + (i % 2) * 3, P.Red[2]); }
+        k.VLine(87, 24, 70, P.Iron[2]); k.VLine(88, 24, 70, P.Iron[1]); k.Line(83, 24, 87, 46, P.Iron[1]); k.Line(92, 24, 88, 46, P.Iron[1]);
+        k.Fire(83, 71, 10, 9 + k.Frame % 2 * 3);
+        for (int i = 0; i < k.Level; i++) k.Barrel(8 + i * 7, 5);
+        if (k.Level >= 2) k.Banner(2, 40, 22);
         k.Finish();
-        k.Smoke(88, 62, 0.6f, 120);
+        k.Smoke(88, 84, 0.6f, 120);
     }
 
     private static void PxSteelMill(K k)
     {
-        // A great steel mill: a long corrugated shed, a row of stacks, a ladle car of molten steel on rails.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        Corrugated(k, 6, 8, 70, 32);
-        k.Rect(4, 32, 72, 35, P.Iron[2]);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) k.Chimney(12 + i * 14, 36, 6, 22 + i * 3, SootBrick);
-        k.Door(30, 9, 14, 16, open: true);
+        // A great steel mill: a long corrugated shed, a row of tall stacks, a ladle car of molten steel on rails.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Concrete);
+        Corrugated(k, 6, 16, 72, 44); k.Shade(6, 16, 72, 44);
+        k.Sawtooth(6, 72, 44, 14, 22, P.Iron, P.Water);
+        int stacks = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < stacks; i++) k.Stack(12 + i * 15, 56, 7, 20 + i * 3, SootBrick);
+        k.Door(28, 16, 20, 22, open: true);
         float glow = 0.5f + 0.5f * k.Wave();
-        k.Rect(32, 9, 42, 18, glow > 0.5f ? P.Glow[2] : P.Fire[2]);
-        k.Rails(52, 94, 2);
-        k.Rect(76, 6, 90, 10, P.Iron[1]); k.Ellipse(83, 13, 6, 5, P.Iron);
-        k.Ellipse(83, 16, 4, 1.5f, P.Fire);
+        k.Rect(31, 16, 45, 30, glow > 0.5f ? P.Glow[2] : P.Fire[2]); k.Rect(34, 16, 42, 22, P.Glow[3]);
+        k.Window(10, 26, 10, 8); k.Window(56, 26, 10, 8);
+        k.Rails(5, 92, 5);
+        k.Rect(70, 9, 90, 13, P.Iron[1]); k.Ellipse(74, 9, 2.6f, 2.6f, P.Coal); k.Ellipse(86, 9, 2.6f, 2.6f, P.Coal);
+        k.Ellipse(80, 20, 9, 8, P.Iron); k.Ellipse(80, 27, 7, 2.4f, P.Fire); k.Px(80 + k.Frame % 3, 30, P.Glow[3]);
+        if (k.Level >= 2) k.Lamp(92, 24, 16, P.Glow[3]);
+        if (k.Level >= 3) k.HLine(6, 72, 45, P.Gold[2]);
         k.Finish();
-        for (int i = 0; i < 3; i++) k.Smoke(15 + i * 14, 62 + i * 3, 0.9f, 150);
+        for (int i = 0; i < 3; i++) k.Smoke(15 + i * 15, 80 + i * 3, 0.9f, 150);
     }
 
     private static void PxFactory(K k)
@@ -180,48 +179,76 @@ public static partial class PlaceholderArt
 
     private static void PxInfantryBarracks(K k)
     {
-        // Rows of brick barracks with a flagpole, a sandbagged firing step and rifles stacked by the door.
-        k.Ground(2, 2, 94, 30);
-        GeorgianWall(k, 6, 10, 70, 30);
-        k.Rect(6, 10, 70, 12, Concrete[2]);
-        for (int i = 0; i < 5; i++) if (i != 2) { int x = 10 + i * 13; k.Rect(x, 17, x + 6, 23, P.Iron[1]); k.Rect(x + 1, 18, x + 5, 22, P.Water[1]); }
-        k.Door(34, 11, 8, 12);
-        k.Roof(3, 73, 30, 8, K.RoofType.Slate, 8);
-        Sandbags(k, 74, 94, 4);
-        for (int i = 0; i < 2 + k.Level; i++) { int x = 76 + i * 6; k.Line(x, 12, x + 2, 22, P.Wood[1]); k.Px(x + 2, 23, P.Steel[3]); }
-        k.VLine(90, 12, 46, P.Iron[2]);
-        k.Banner(90, 40, 10);
+        // Two storeys of brick barracks with a flagpole, a sandbagged firing step and rifles stacked by the door.
+        k.Ground(2, 2, 94, 68, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        GeorgianWall(k, 6, 18, 74, 52); k.Shade(6, 18, 74, 52);
+        k.HLine(6, 74, 35, Concrete[3]); k.HLine(6, 74, 34, Concrete[1]);
+        k.Rect(6, 18, 74, 20, Concrete[2]);
+        for (int i = 0; i < 5; i++)
+        {
+            int x = 10 + i * 13;
+            k.Window(x, 40, 7, 8);
+            if (i != 2) k.Window(x, 24, 7, 8);
+        }
+        k.Door(35, 19, 9, 13, arched: true);
+        k.Roof(3, 77, 52, 16, K.RoofType.Slate, 12);
+        k.Chimney(16, 62, 6, 12, SootBrick); k.Chimney(58, 62, 6, 12, SootBrick);
+        Sandbags(k, 56, 92, 7, 2);
+        for (int i = 0; i < 2 + k.Level; i++) { int x = 10 + i * 6; k.Line(x, 5, x + 2, 15, P.Wood[1], 1); k.Px(x + 2, 16, P.Steel[3]); }
+        k.VLine(86, 16, 70, P.Iron[2]); k.Banner(86, 60, 10);
+        if (k.Level >= 2) k.Lamp(46, 5, 9, P.Glow[3]);
+        if (k.Level >= 3) k.HLine(6, 74, 52, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxMachineGunSchool(K k)
     {
-        // A sandbagged firing line facing a range of steel targets, a concrete hut behind.
+        // A concrete blockhouse behind marked lanes of steel targets, and a machine gun firing over sandbags.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        ConcreteBlock(k, 10, 56, 60, 70);
-        k.Rect(8, 70, 62, 72, Concrete[3]);
-        k.Door(30, 57, 8, 10);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) { int x = 12 + i * 22; k.Rect(x, 30, x + 6, 40, P.Iron[1]); k.Ellipse(x + 3, 36, 2, 2, P.Red); }
-        Sandbags(k, 6, 90, 8, 2);
-        // a machine gun on its tripod, firing
-        k.Line(44, 16, 54, 16, P.Iron[1], 2); k.Line(46, 16, 44, 12, P.Iron[2]); k.Line(46, 16, 49, 12, P.Iron[2]);
-        if (k.Frame % 2 == 0) { k.Px(56, 16, P.Glow[3]); k.Px(57, 17, P.White); }
-        if (k.Level >= 1) k.Banner(2, 12, 22);
+        ConcreteBlock(k, 10, 56, 86, 72); k.Mass(10, 56, 86, 72, 14, Concrete);
+        k.Door(43, 56, 10, 12);
+        foreach (int wx in new[] { 17, 29, 60, 72 }) { k.Rect(wx, 63, wx + 8, 66, P.Coal[1]); k.HLine(wx, wx + 8, 67, Concrete[3]); }
+        k.Backstop(10, 86, 40, 12, P.Khaki);
+        int n = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < n; i++) { int x = 13 + i * 22; k.VLine(x + 4, 30, 36, P.Iron[1]); k.Rect(x, 36, x + 8, 48, P.Iron[2]); k.HLine(x, x + 8, 48, P.Iron[3]); k.Ellipse(x + 4, 42, 3, 3, P.Red); k.Px(x + 4, 42, P.White); }
+        for (int i = 0; i <= 4; i++) k.LaneRail(5 + i * 21, 17, 34, P.Iron);
+        Sandbags(k, 6, 90, 8, 3);
+        k.Line(42, 20, 56, 21, P.Iron[0], 3); k.Line(45, 20, 41, 14, P.Iron[2]); k.Line(45, 20, 49, 14, P.Iron[2]); k.Ellipse(44, 21, 3, 2.4f, P.Olive);
+        if (k.Frame % 2 == 0) { k.Ellipse(60, 21, 3, 2, new[] { P.Glow[2], P.Glow[3], P.White, P.White }); }
+        if (k.Level >= 1) k.Banner(2, 20, 26);
+        if (k.Level >= 2) k.Banner(92, 40, 24);
+        if (k.Level >= 3) k.HLine(10, 86, 73, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxMotorPool(K k)
     {
-        // A corrugated garage with its doors open on an armoured car, oil drums and a fuel pump.
-        k.Ground(2, 2, 94, 30);
-        Corrugated(k, 6, 8, 62, 32, P.Olive);
-        k.Rect(4, 32, 64, 34, P.Iron[2]);
-        k.Rect(14, 9, 54, 26, P.Coal[1]);
-        k.Rect(20, 12, 46, 20, P.Olive[2]); k.HLine(20, 46, 20, P.Olive[3]);   // the car inside
-        k.Ellipse(25, 11, 3, 3, P.Coal); k.Ellipse(41, 11, 3, 3, P.Coal);
-        for (int i = 0; i < 2 + k.Level; i++) { k.Barrel(68 + i * 7, 2); k.Px(70 + i * 7, 6, P.Red[2]); }
-        k.Rect(86, 4, 92, 18, P.Red[2]); k.Ellipse(89, 18, 3, 2, P.Red);   // fuel pump
-        if (k.Level >= 1) k.Banner(92, 22, 18);
+        // A corrugated garage with a barrel roof, two bays with armoured cars, oil drums and a fuel pump.
+        k.Ground(2, 2, 94, 68, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        for (int x = 6; x <= 68; x++)
+        {
+            float u = (x - 37) / 31f; int top = 44 + Mathf.RoundToInt(Mathf.Sqrt(Mathf.Max(0f, 1f - u * u)) * 20f);
+            for (int y = 45; y <= top; y++) k.Px(x, y, y == top ? P.Iron[3] : (x - 6) % 4 == 0 ? P.Iron[0] : u < -0.3f ? P.Iron[2] : P.Iron[1]);
+        }
+        Corrugated(k, 6, 18, 68, 44, P.Olive); k.Shade(6, 18, 68, 44);
+        k.HLine(6, 68, 45, P.Iron[3]);
+        k.Ellipse(37, 53, 5, 5, P.Iron); k.Ellipse(37, 53, 3, 3, P.Water);
+        foreach (int bx in new[] { 10, 40 })
+        {
+            k.Rect(bx, 18, bx + 24, 37, P.Coal[1]); k.HLine(bx - 1, bx + 25, 38, P.Iron[2]);
+            k.Rect(bx + 3, 21, bx + 21, 28, P.Olive[2]); k.HLine(bx + 3, bx + 21, 28, P.Olive[3]);
+            k.Rect(bx + 7, 29, bx + 17, 33, P.Olive[1]); k.Px(bx + 5, 24, P.Glow[3]); k.Px(bx + 19, 24, P.Glow[3]);
+            k.Ellipse(bx + 6, 20, 3, 3, P.Coal); k.Ellipse(bx + 18, 20, 3, 3, P.Coal);
+        }
+        k.Tank(80, 24, 8, 20, P.Olive); k.HLine(73, 87, 34, P.Gold[2]);
+        k.Rect(80, 6, 88, 22, P.Red[2]); k.VLine(80, 6, 22, P.Red[3]); k.Rect(82, 15, 86, 19, P.White); k.Ellipse(84, 23, 3, 2, P.Red);
+        for (int i = 0; i < 2 + k.Level; i++) { k.Barrel(52 + i * 7, 5); k.Px(54 + i * 7, 9, P.Red[2]); }
+        for (int i = 0; i < 3; i++) { k.Ellipse(14, 6 + i * 4, 6, 2.4f, P.Coal); k.HLine(12, 16, 7 + i * 4, P.Iron[1]); }
+        if (k.Level >= 1) k.Banner(3, 18, 28);
+        if (k.Level >= 2) k.Lamp(28, 5, 9, P.Glow[3]);
+        if (k.Level >= 3) k.HLine(6, 68, 44, P.Gold[2]);
         k.Finish();
     }
 

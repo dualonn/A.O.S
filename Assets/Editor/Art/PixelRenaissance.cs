@@ -196,19 +196,25 @@ public static partial class PlaceholderArt
 
     private static void PxMusketRange(K k)
     {
-        // A firing line behind a low wall, targets far off, powder kegs, and drifting smoke.
+        // A firing line behind a low wall, targets against an earth bank, powder kegs and drifting smoke.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        k.Wall(8, 56, 88, 70, K.Mat.Plaster);
-        Arcade(k, 10, 86, 56, 12, 5);
-        k.Roof(4, 92, 70, 12, K.RoofType.Tile, 6);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) k.Target(10 + i * 22, 30);
-        k.Rect(6, 8, 90, 12, P.Stone[2]); k.HLine(6, 90, 12, P.Stone[4]);   // the firing wall
-        for (int i = 0; i < 2; i++) { k.Barrel(12 + i * 10, 2); k.Px(15 + i * 10, 6, P.Red[2]); }
-        if (k.Level >= 1) k.Banner(2, 14, 22);
-        if (k.Level >= 2) k.Banner(90, 30, 20);
+        k.Wall(8, 58, 88, 76, K.Mat.Plaster);
+        Arcade(k, 10, 86, 58, 13, 5);
+        k.Roof(4, 92, 76, 14, K.RoofType.Tile, 8);
+        k.Backstop(10, 86, 42, 10, P.Dirt);
+        int n = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < n; i++) k.Target(11 + i * 22, 34);
+        for (int i = 0; i <= 4; i++) k.LaneRail(5 + i * 21, 17, 34, P.Wood);
+        k.Rect(4, 9, 92, 16, P.Stone[2]); k.HLine(4, 92, 16, P.Stone[4]); k.HLine(4, 92, 9, P.Stone[0]);   // the firing wall
+        for (int x = 10; x < 92; x += 9) k.VLine(x, 10, 15, P.Stone[1]);
+        for (int i = 0; i < 4; i++) { int x = 12 + i * 22; k.Line(x, 14, x + 6, 22, P.Wood[2], 2); k.Line(x + 3, 19, x + 8, 25, P.Iron[2]); }
+        for (int i = 0; i < 3; i++) { k.Barrel(12 + i * 10, 2); k.Px(15 + i * 10, 6, P.Red[2]); }
+        if (k.Level >= 1) k.Banner(2, 18, 26);
+        if (k.Level >= 2) k.Banner(90, 40, 24);
+        if (k.Level >= 3) k.HLine(4, 92, 76, P.Gold[2]);
         k.Finish();
-        if (k.Frame == 1) { k.Px(40, 15, P.Glow[3]); k.Px(41, 15, P.White); }
-        k.Smoke(44, 16, 0.6f, 90);
+        if (k.Frame == 1) { k.Px(47, 27, P.Glow[3]); k.Px(48, 27, P.White); k.Px(48, 28, P.Glow[3]); }
+        k.Smoke(52, 28, 0.6f, 90);
     }
 
     private static void PxCuirassierStables(K k)

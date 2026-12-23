@@ -598,6 +598,141 @@ public class BuildingKit
         }
     }
 
+    // ---------- Massing: depth, roofs and industrial pieces ----------
+
+    /// <summary>Give a flat front wall some volume: a shaded side, a dark foot and a shadow under the roof.</summary>
+    public void Shade(int x0, int y0, int x1, int y1)
+    {
+        for (int y = y0; y <= y1; y++)
+            for (int x = x1 - 5; x <= x1; x++) Darken(x, y, x > x1 - 2 ? 0.45f : 0.28f);
+        for (int x = x0; x <= x1; x++) { Darken(x, y0, 0.4f); Darken(x, y0 + 1, 0.2f); Darken(x, y1, 0.3f); Darken(x, y1 - 1, 0.15f); }
+    }
+
+    /// <summary>A flat roof seen from above, standing on a wall whose top is 'y'; it narrows a little to the back.</summary>
+    public void Deck(int x0, int x1, int y, int depth, Color32[] ramp, int seam = 12)
+    {
+        for (int d = 0; d <= depth; d++)
+        {
+            int inset = d / 4, l = x0 + inset, r = x1 - inset;
+            for (int x = l; x <= r; x++)
+            {
+                Color32 col = d == 0 ? ramp[3] : d == depth ? ramp[3] : d == depth - 1 ? ramp[1] : ramp[2];
+                if (seam > 0 && d > 1 && d < depth - 1 && (x - x0) % seam == 0) col = ramp[1];
+                if (x == l) col = ramp[3];
+                if (x >= r - 1) col = ramp[1];
+                Px(x, y + 1 + d, col);
+            }
+        }
+    }
+
+    /// <summary>Shade a wall and roof it in one go.</summary>
+    public void Mass(int x0, int y0, int x1, int y1, int depth, Color32[] roof, int seam = 12)
+    {
+        Shade(x0, y0, x1, y1);
+        Deck(x0, x1, y1, depth, roof, seam);
+    }
+
+    /// <summary>A sawtooth factory roof: glazed north lights leaning in a row.</summary>
+    public void Sawtooth(int x0, int x1, int y, int h, int tooth, Color32[] roof, Color32[] glass)
+    {
+        for (int x = x0; x <= x1; x++)
+        {
+            int u = (x - x0) % tooth, top = y + 1 + h * (tooth - 1 - u) / (tooth - 1);
+            for (int yy = y + 1; yy <= top; yy++)
+                Px(x, yy, u < 3 ? glass[yy == top ? 3 : u == 0 ? 2 : 1] : yy == top ? roof[3] : roof[2]);
+        }
+        HLine(x0, x1, y + 1, roof[1]);
+    }
+
+    /// <summary>A round chimney or cooling stack with bands near the lip.</summary>
+    public void Stack(int x, int y, int w, int h, Color32[] ramp, Color32[] band = null)
+    {
+        for (int yy = y; yy <= y + h; yy++)
+            for (int i = 0; i < w; i++)
+            {
+                Color32[] r = band != null && yy < y + h - 1 && (y + h - yy) % 6 < 3 && y + h - yy < 12 ? band : ramp;
+                Px(x + i, yy, r[i == 0 ? 2 : i == 1 ? 3 : i >= w - 2 ? 1 : 2]);
+            }
+        HLine(x - 1, x + w, y + h, ramp[3]);
+        HLine(x, x + w - 1, y + h + 1, ramp[0]);
+    }
+
+    /// <summary>An upright storage tank with a domed cap and hoops.</summary>
+    public void Tank(int cx, int y, int r, int h, Color32[] ramp)
+    {
+        Ellipse(cx + 0.5f, y + h, r + 0.5f, r * 0.55f, ramp);
+        for (int yy = y; yy <= y + h; yy++)
+            for (int x = cx - r; x <= cx + r; x++)
+            {
+                float u = (x - cx + r) / (2f * r);
+                Color32 col = u < 0.15f ? ramp[2] : u < 0.4f ? ramp[3] : u < 0.75f ? ramp[2] : ramp[1];
+                if ((yy - y) % 9 == 4) col = u < 0.75f ? ramp[1] : ramp[0];
+                Px(x, yy, col);
+            }
+        HLine(cx - r, cx + r, y, ramp[0]);
+    }
+
+    /// <summary>A fat pipe run with a lit top edge.</summary>
+    public void Pipe(int x0, int y0, int x1, int y1, Color32[] ramp)
+    {
+        Line(x0, y0, x1, y1, ramp[1], 3);
+        if (y0 == y1) HLine(Mathf.Min(x0, x1), Mathf.Max(x0, x1), y0 + 1, ramp[3]);
+        else if (x0 == x1) VLine(x0 - 1, Mathf.Min(y0, y1), Mathf.Max(y0, y1), ramp[3]);
+    }
+
+    /// <summary>A roof vent with a turning fan.</summary>
+    public void Vent(int x, int y, Color32[] ramp)
+    {
+        Rect(x, y, x + 8, y + 4, ramp[1]);
+        HLine(x, x + 8, y + 5, ramp[3]);
+        Ellipse(x + 4.5f, y + 6, 3.6f, 1.8f, ramp);
+        if (Frame % 2 == 0) HLine(x + 2, x + 6, y + 6, ramp[0]);
+        else { Px(x + 3, y + 5, ramp[0]); Px(x + 4, y + 6, ramp[0]); Px(x + 5, y + 7, ramp[0]); }
+    }
+
+    /// <summary>A yard lamp on a post.</summary>
+    public void Lamp(int x, int y, int h, Color32 light)
+    {
+        VLine(x, y, y + h, P.Iron[1]);
+        HLine(x - 1, x + 1, y, P.Iron[0]);
+        Rect(x - 1, y + h, x + 1, y + h + 2, light);
+        Px(x, y + h + 3, P.Iron[1]);
+    }
+
+    /// <summary>Paved ground: big slabs with seams and a shaded front edge.</summary>
+    public void Paving(int x0, int y0, int x1, int y1, Color32[] ramp, int slab = 16)
+    {
+        Color32 seam = PixelCanvas.Mix(ramp[1], ramp[2], 0.6f);
+        for (int y = y0; y <= y1; y++)
+            for (int x = x0; x <= x1; x++)
+            {
+                int row = (y - y0) / 11, sx = (x - x0 + row * 8) % slab;
+                Color32 col = ((y - y0) % 11 == 10 || sx == 0) ? seam : (x * 7 + y * 11) % 41 == 0 ? ramp[3] : ramp[2];
+                if (y == y0) col = ramp[1];
+                if ((x == x0 || x == x1) && (y == y0 || y == y1)) continue;
+                Px(x, y, col);
+            }
+    }
+
+    /// <summary>A low rail running away from the viewer, dividing two shooting lanes.</summary>
+    public void LaneRail(int x, int y0, int y1, Color32[] ramp)
+    {
+        for (int y = y0; y <= y1; y++) { Px(x, y, ramp[2]); Px(x + 1, y, ramp[1]); }
+        for (int y = y0; y <= y1; y += 8) { Rect(x - 1, y, x + 2, y + 3, ramp[2]); HLine(x - 1, x + 2, y + 3, ramp[3]); }
+    }
+
+    /// <summary>The bank behind a row of targets that stops stray shots.</summary>
+    public void Backstop(int x0, int x1, int y, int h, Color32[] ramp)
+    {
+        for (int yy = y; yy <= y + h; yy++)
+            for (int x = x0; x <= x1; x++)
+            {
+                int row = (yy - y) / 4, u = (x - x0 + row * 4) % 9;
+                Color32 col = (yy - y) % 4 == 0 || u == 0 ? ramp[0] : (yy - y) % 4 == 3 ? ramp[3] : ramp[u > 6 ? 1 : 2];
+                Px(x, yy, col);
+            }
+    }
+
     public void Finish(int smokeX = int.MinValue, int smokeY = 0)
     {
         C.Shift = Vector2.zero;

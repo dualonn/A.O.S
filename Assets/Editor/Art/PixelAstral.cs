@@ -136,39 +136,48 @@ public static partial class PlaceholderArt
 
     private static void PxTechnomancyCollege(K k)
     {
-        // A glass-and-steel tower, spells running down its sides as light; target drones over the yard.
+        // A glass-and-steel tower, spells running down its sides as light, a lecture hall, and target drones over the yard.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        StarSteel(k, 10, 50, 40, 76);
-        for (int y = 54; y < 74; y++) if ((y + k.Frame * 3) % 9 < 2) { k.Px(13, y, P.Mana[3]); k.Px(37, y, P.Mana[3]); }
-        StarWindows(k, 16, 36, 60, 6, 8);
-        GlassDome(k, 25, 76, 15, 9);
-        k.Door(22, 50, 7, 8);
+        k.Paving(8, 6, 88, 44, Star);
+        StarSteel(k, 40, 48, 90, 66); k.Mass(40, 48, 90, 66, 14, Star);
+        StarWindows(k, 46, 84, 54, 8, 8);
+        StarSteel(k, 10, 44, 36, 82);
+        for (int y = 48; y < 80; y++) if ((y + k.Frame * 3) % 9 < 2) { k.Px(13, y, P.Mana[3]); k.Px(33, y, P.Mana[3]); }
+        StarWindows(k, 16, 30, 62, 6, 8);
+        GlassDome(k, 23, 82, 14, 11);
+        k.Door(17, 44, 12, 13, arched: true);
         for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 54 + (i % 2) * 18, y = 18 + (i / 2) * 24, hover = (k.Frame + i) % 4 < 2 ? 0 : 1;
-            k.Ellipse(x, y + hover, 5, 4, Star);
-            k.Ellipse(x + 1, y + hover, 2, 2, P.Gold);
-            k.HLine(x - 7, x - 4, y + 3 + hover, Star[1]); k.HLine(x + 4, x + 7, y + 3 + hover, Star[1]);
-            k.Px(x, y - 6 + hover, P.Mana[3]);
+            int x = 46 + (i % 2) * 28, y = 14 + (i / 2) * 18, hover = (k.Frame + i) % 4 < 2 ? 0 : 1;
+            k.Ellipse(x, y - 7, 5, 1.6f, P.Steel);
+            k.Ellipse(x, y + hover, 7, 6, Star); k.Ellipse(x + 1, y + hover, 3, 3, P.Gold); k.Px(x + 1, y + hover, P.White);
+            k.HLine(x - 10, x - 6, y + 4 + hover, Star[1]); k.HLine(x + 6, x + 10, y + 4 + hover, Star[1]);
         }
         int f = k.Frame;
-        k.Line(36 + f * 4, 46 - f * 6, 40 + f * 4, 44 - f * 6, P.Gold[3], 2);
+        k.Line(30 + f * 5, 42 - f * 5, 35 + f * 5, 38 - f * 5, P.Gold[3], 2);
+        if (k.Level >= 2) k.Banner(4, 6, 26);
+        if (k.Level >= 3) k.HLine(40, 90, 66, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxSkylancerHangar(K k)
     {
-        // A curved hangar with a launch rail on its roof; a jetbike shoots off the end of the rail.
-        k.Ground(2, 2, 94, 30);
-        StarSteel(k, 8, 4, 80, 24);
-        k.Ellipse(44, 24, 36, 10, Star, l => l.y >= 24);
-        k.Rect(24, 4, 64, 18, P.Coal[1]);
-        for (int x = 26; x < 64; x += 6) k.VLine(x, 4, 18, Star[1]);
-        k.Line(14, 34, 92, 42, P.Steel[2], 2);
-        int t = (k.Frame * 14) % 56;
-        int bx = 30 + t, by = 37 + t / 7;
-        k.Rect(bx - 6, by, bx + 6, by + 3, Star[2]); k.HLine(bx - 6, bx + 6, by + 3, P.Gold[2]);
-        k.Ellipse(bx - 8, by + 1.5f, 2, 1.2f, P.Mana);
+        // A tall curved hangar with a launch rail over its roof; a jetbike shoots off the end of the rail.
+        k.Ground(2, 2, 94, 68, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        k.Ellipse(44, 44, 38, 20, Star, l => l.y >= 44);
+        for (int x = 18; x <= 70; x += 13) for (int y = 45; y < 64; y++) { float u = (x - 44) / 38f, v = (y - 44) / 20f; if (u * u + v * v < 0.92f) k.Px(x, y, Star[1]); }
+        StarSteel(k, 6, 18, 82, 44); k.Shade(6, 18, 82, 44);
+        k.HLine(5, 83, 45, P.Gold[2]);
+        k.Rect(22, 18, 66, 37, P.Coal[1]); k.HLine(21, 67, 38, Star[3]);
+        for (int x = 26; x < 66; x += 7) k.VLine(x, 18, 37, Star[1]);
+        k.Window(10, 28, 7, 9); k.Window(72, 28, 7, 9);
+        k.VLine(16, 56, 66, P.Steel[1]); k.VLine(72, 60, 76, P.Steel[1]);
+        k.Line(8, 64, 93, 80, P.Steel[2], 3); k.Line(8, 65, 93, 81, P.Steel[3]);
+        int t = (k.Frame * 14) % 56; int bx = 30 + t, by = 70 + t * 16 / 85;
+        k.Rect(bx - 7, by, bx + 7, by + 4, Star[2]); k.HLine(bx - 7, bx + 7, by + 4, P.Gold[2]); k.Ellipse(bx, by + 7, 3, 3, P.Synth); k.Ellipse(bx - 10, by + 2, 3, 1.6f, P.Mana);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(8 + i * 10, 6);
+        if (k.Level >= 2) k.Lamp(90, 5, 14, P.Mana[3]);
         k.Finish();
     }
 
@@ -236,57 +245,67 @@ public static partial class PlaceholderArt
 
     private static void PxStarFoundry(K k)
     {
-        // A star-steel foundry; a crucible of molten starmetal tips, gold-white sparks flying.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        StarSteel(k, 6, 8, 66, 32);
-        StarWindows(k, 44, 62, 18, 6, 7);
-        k.Rect(14, 32, 20, 40, Star[1]); k.Rect(26, 32, 32, 38, Star[1]);
-        if (k.Frame % 2 == 0) k.Ellipse(17, 42, 3, 2, P.Mana);
-        k.Door(28, 8, 10, 11);
+        // A star-steel foundry with twin furnace stacks; a great crucible tips molten starmetal into a mould.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        StarSteel(k, 6, 18, 58, 46); k.Mass(6, 18, 58, 46, 14, Star);
+        k.Stack(14, 58, 9, 22, Star); k.Stack(34, 58, 9, 16, Star);
+        if (k.Frame % 2 == 0) { k.Ellipse(18, 84, 4, 2.4f, P.Mana); } else k.Ellipse(38, 78, 4, 2.4f, P.Mana);
+        StarWindows(k, 40, 54, 30, 6, 8);
+        k.Door(17, 18, 16, 19, arched: true); k.Rect(21, 18, 29, 27, P.Gold[k.Frame % 2 == 0 ? 3 : 2]);
         int tip = k.Frame % 4;
-        k.Rect(74, 8, 88, 18, P.Iron[1]); k.Rect(76, 10, 86, 17, P.Starmetal[4]);
-        k.Line(86, 17, 90, 10 - tip, P.Gold[3], 2);
-        for (int i = 0; i < 5; i++) k.Px(80 + k.R(-6, 8), 20 + k.R(0, 8), (i + k.Frame) % 2 == 0 ? P.White : P.Gold[3]);
+        k.VLine(64, 10, 50, P.Iron[2]); k.VLine(92, 10, 50, P.Iron[2]); k.HLine(64, 92, 50, P.Iron[3]); k.VLine(76, 40 - tip, 50, P.Iron[1]);
+        k.Ellipse(76, 34 - tip, 11, 9, P.Iron, l => l.y <= 37 - tip); k.Ellipse(76, 37 - tip, 11, 3, P.Iron); k.Ellipse(76, 38 - tip, 8, 1.8f, P.Starmetal);
+        k.Line(84, 36 - tip, 86, 16, P.Gold[3], 2);
+        k.Rect(68, 7, 92, 14, P.Iron[1]); k.HLine(70, 90, 15, P.Starmetal[4]); k.HLine(84, 89, 16, P.White);
+        for (int i = 0; i < 6; i++) k.Px(84 + k.R(-8, 8), 17 + k.R(0, 9), (i + k.Frame) % 2 == 0 ? P.White : P.Gold[3]);
+        for (int i = 0; i < k.Level + 1; i++) { k.Rect(8 + i * 10, 6, 15 + i * 10, 9, P.Starmetal[4]); }
         k.Finish(60, 40);
     }
 
     private static void PxConstructWorks(K k)
     {
-        // A glass-roofed works; star-steel constructs carry gears along a line.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        StarSteel(k, 6, 8, 84, 26);
-        for (int x = 8; x < 84; x += 8) k.Polygon(new[] { new Vector2(x, 27), new Vector2(x + 8, 27), new Vector2(x + 8, 33) }, _ => P.Mana[2]);
-        k.Door(14, 8, 9, 10);
-        k.HLine(6, 90, 5, Star[1]);
-        for (int i = 0; i < 3; i++)
+        // A works with a tall glass sawtooth roof; star-steel constructs carry gears along a line.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Star);
+        k.Stack(82, 40, 9, 40, Star);
+        StarSteel(k, 6, 18, 90, 44); k.Shade(6, 18, 90, 44);
+        k.Sawtooth(6, 78, 44, 22, 18, Star, P.Mana);
+        k.Deck(78, 90, 44, 10, Star, 0);
+        k.Door(40, 18, 16, 19, open: true); k.Rect(44, 18, 52, 24, P.Mana[k.Frame % 2 == 0 ? 2 : 1]);
+        foreach (int wx in new[] { 12, 26, 63, 77 }) k.Window(wx, 27, 7, 9);
+        k.Rect(6, 5, 90, 7, Star[1]); k.HLine(6, 90, 7, Star[3]);
+        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 34 + ((i * 20 + k.Frame * 5) % 56), step = (k.Frame + i) % 2;
-            k.Rect(x, 9, x + 3, 16, P.Synth[2]); k.Ellipse(x + 1.5f, 18, 2, 2, P.Synth);
-            k.Px(x + 2, 18, P.Mana[3]);
-            k.VLine(x + step, 6, 8, P.Synth[1]); k.VLine(x + 3 - step, 6, 8, P.Synth[1]);
-            k.Ellipse(x + 6, 14, 2, 2, P.Brass);
+            int x = 8 + ((i * 21 + k.Frame * 5) % 76), step = (k.Frame + i) % 2;
+            k.Rect(x, 10, x + 3, 17, P.Synth[2]); k.VLine(x, 10, 17, P.Synth[3]); k.Ellipse(x + 1.5f, 20, 2.4f, 2.4f, P.Synth);
+            k.Px(x + 2, 20, P.Mana[3]);
+            k.VLine(x + step, 8, 10, P.Synth[1]); k.VLine(x + 3 - step, 8, 10, P.Synth[1]);
+            k.Ellipse(x + 7, 14, 2.4f, 2.4f, P.Brass);
         }
+        if (k.Level >= 2) k.Lamp(3, 6, 18, P.Mana[3]);
+        if (k.Level >= 3) k.HLine(6, 90, 45, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxThroneWorks(K k)
     {
-        // A star-steel hall with a gold launch ring before it; a throne-disc hovers in the ring, crystals circling.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        StarSteel(k, 4, 8, 50, 30);
-        k.Door(18, 8, 14, 16);
-        k.Ellipse(74, 8, 18, 4, new[] { P.Gold[1], P.Gold[2], Star[1], Star[1] });
-        k.Ellipse(74, 8, 14, 2.6f, P.Mana);
-        int bob = k.Frame % 4 < 2 ? 0 : 1;
-        k.Ellipse(74, 18 + bob, 12, 3, Star); k.HLine(62, 86, 18 + bob, P.Gold[2]);
-        k.Rect(69, 19 + bob, 79, 27 + bob, Star[2]); k.Rect(70, 26 + bob, 78, 29 + bob, Star[3]); k.HLine(69, 79, 22 + bob, P.Gold[2]);
-        k.Line(80, 24 + bob, 90, 25 + bob, Star[1], 2); k.Ellipse(91, 25 + bob, 1.6f, 1.6f, P.Gold);
+        // A tall star-steel hall with a gold launch ring beside it; a throne-disc hovers there, crystals circling.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Star);
+        StarSteel(k, 4, 18, 48, 52); k.Mass(4, 18, 48, 52, 14, Star);
+        GlassDome(k, 26, 67, 14, 12);
+        k.Door(18, 18, 16, 22, arched: true); k.Window(8, 34, 6, 10); k.Window(40, 34, 6, 10);
+        k.Ellipse(72, 14, 22, 7, new[] { P.Gold[1], P.Gold[2], Star[1], Star[1] }); k.Ellipse(72, 15, 17, 4.5f, P.Mana);
+        int bob = k.Frame % 4 < 2 ? 0 : 2;
+        k.Ellipse(72, 34 + bob, 18, 5, Star); k.HLine(55, 89, 34 + bob, P.Gold[2]);
+        k.Rect(65, 36 + bob, 79, 56 + bob, Star[2]); k.VLine(65, 36 + bob, 56 + bob, Star[3]); k.Ellipse(72, 56 + bob, 7, 4, Star); k.Rect(68, 38 + bob, 76, 46 + bob, P.Red[1]); k.HLine(65, 79, 48 + bob, P.Gold[2]);
+        k.Line(80, 40 + bob, 92, 42 + bob, Star[1], 3); k.Ellipse(93, 42 + bob, 2, 2, P.Gold);
         float a = k.T * Mathf.PI * 2f;
-        for (int i = 0; i < 3; i++)
-        {
-            float t = a + i * 2.1f;
-            k.Px(Mathf.RoundToInt(74 + Mathf.Cos(t) * 15), Mathf.RoundToInt(24 + bob + Mathf.Sin(t) * 3), P.Mana[3]);
-        }
+        for (int i = 0; i < 3; i++) { float t = a + i * 2.1f; k.Ellipse(72 + Mathf.Cos(t) * 21, 48 + bob + Mathf.Sin(t) * 6, 1.6f, 2.4f, P.Mana); }
+        for (int y = 17; y < 29; y += 2) k.Px(72, y, P.Mana[3]);
+        if (k.Level >= 2) k.Banner(4, 56, 18);
+        if (k.Level >= 3) k.HLine(4, 48, 51, P.Gold[2]);
         k.Finish();
     }
 
@@ -309,35 +328,53 @@ public static partial class PlaceholderArt
 
     private static void PxStarport(K k)
     {
-        // A landing pad with a control tower; a star frigate settles in its cradle, its drive glowing.
+        // A landing apron with a control tower; a star frigate settles over its cradle, its drive glowing.
         k.Ground(2, 2, 94, 70, P.Dirt);
-        for (int x = 4; x < 92; x++) for (int y = 30; y < 40; y++) k.Px(x, y, (x + y) % 9 == 0 ? Star[1] : Star[2]);
-        k.Ellipse(56, 35, 20, 4, new[] { P.Gold[1], P.Gold[2], Star[2], Star[2] }, l => Mathf.Abs(l.x - 56) > 16 || Mathf.Abs(l.y - 35) > 2.5f);
-        StarSteel(k, 8, 40, 22, 66);
-        StarWindows(k, 10, 20, 60, 4, 6);
-        GlassDome(k, 15, 66, 8, 5);
-        int bob = k.Frame % 4 < 2 ? 0 : 1;
-        k.Polygon(new[] { new Vector2(40, 50 + bob), new Vector2(76, 50 + bob), new Vector2(84, 54 + bob), new Vector2(76, 58 + bob), new Vector2(40, 58 + bob) },
-            l => l.y > 56 + bob ? (Color32?)Star[3] : Star[2]);
-        k.HLine(42, 78, 54 + bob, P.Gold[2]);
-        k.Polygon(new[] { new Vector2(48, 50 + bob), new Vector2(62, 50 + bob), new Vector2(42, 44 + bob) }, _ => Star[1]);
-        k.Ellipse(38, 54 + bob, 2 + k.Frame % 2, 1.6f, P.Mana);
+        k.Paving(5, 4, 91, 34, Star);
+        for (int x = 8; x < 90; x += 7) k.Px(x, 20, (x / 7 + k.Frame) % 3 == 0 ? P.White : P.Gold[3]);
+        StarSteel(k, 6, 36, 22, 76); k.Mass(6, 36, 22, 76, 6, Star, 0);
+        StarWindows(k, 9, 18, 44, 4, 6);
+        GlassDome(k, 14, 83, 10, 8);
+        k.Ellipse(58, 26, 26, 8, new[] { P.Gold[1], P.Gold[2], Star[2], Star[2] }); k.Ellipse(58, 27, 20, 5, P.Mana);
+        int bob = k.Frame % 4 < 2 ? 0 : 2;
+        k.Polygon(new[] { new Vector2(42, 48 + bob), new Vector2(62, 48 + bob), new Vector2(34, 34 + bob) }, _ => Star[1]);
+        k.Polygon(new[] { new Vector2(32, 48 + bob), new Vector2(80, 46 + bob), new Vector2(94, 55 + bob), new Vector2(78, 64 + bob), new Vector2(34, 62 + bob) }, l => (Color32?)(l.y > 58 + bob ? Star[3] : l.y > 52 + bob ? Star[2] : Star[1]));
+        k.HLine(34, 86, 54 + bob, P.Gold[2]);
+        for (int x = 46; x < 76; x += 6) k.Rect(x, 57 + bob, x + 2, 58 + bob, P.Mana[3]);
+        k.Polygon(new[] { new Vector2(44, 62 + bob), new Vector2(60, 63 + bob), new Vector2(38, 76 + bob) }, _ => Star[2]);
+        k.Ellipse(29, 55 + bob, 3 + k.Frame % 2, 4, P.Mana);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(26 + i * 11, 6);
+        if (k.Level >= 2) k.Lamp(91, 6, 16, P.Mana[3]);
         k.Finish();
     }
 
     private static void PxAstralReactor(K k)
     {
-        // A ring of star-steel turning round a captured leyline; light runs up into it from the ground.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        StarSteel(k, 8, 4, 30, 20);
-        k.Rect(78, 6, 90, 18, Star[1]); for (int i = 0; i < 3; i++) k.HLine(80, 88, 9 + i * 3, Star[3]);
-        k.Px(88, 16, k.Frame % 2 == 0 ? P.Mana[3] : P.Mana[1]);
-        k.Rect(44, 4, 68, 8, Star[1]); k.HLine(44, 68, 8, P.Gold[2]);
-        for (int y = 9; y < 40; y++) if ((y + k.Frame * 4) % 6 < 3) k.Px(56, y, P.Arcane[3]); else k.Px(56, y, P.Arcane[1]);
-        FloatingRing(k, 56, 26, 14, 10);
-        FloatingRing(k, 56, 26, 10, 14);
-        k.Ellipse(56, 26, 3, 3, new[] { P.Arcane[2], P.Mana[3], P.White, P.White });
-        k.Line(30, 12, 44, 6, P.Coal[1]); k.Line(68, 6, 78, 12, P.Coal[1]);
+        // A tall pair of star-steel rings turning round a captured leyline, held between two pylons.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Star);
+        foreach (int px in new[] { 8, 76 })
+        {
+            StarSteel(k, px, 16, px + 12, 56); k.Mass(px, 16, px + 12, 56, 6, Star, 0);
+            k.HLine(px, px + 12, 30, P.Gold[2]); k.HLine(px, px + 12, 44, P.Gold[2]);
+            k.Ellipse(px + 6, 68, 4, 4, new[] { P.Arcane[2], P.Arcane[3], P.White, P.White });
+        }
+        k.Rect(30, 8, 66, 18, Star[1]); k.HLine(30, 66, 18, P.Gold[2]); k.Ellipse(48, 19, 14, 4, Star);
+        for (int y = 20; y < 88; y++) { var c = (y + k.Frame * 4) % 6 < 3 ? P.Arcane[3] : P.Arcane[1]; k.Px(48, y, c); if (y < 70) k.Px(47, y, c); }
+        for (int i = 0; i < 150; i++)
+        {
+            float a = i / 150f * Mathf.PI * 2f;
+            var lit = (i + k.Frame * 9) % 37 < 9 ? P.White : Star[3];
+            foreach (var (rx, ry) in new[] { (28f, 17f), (17f, 29f) })
+            {
+                float x = 48 + Mathf.Cos(a) * rx, y = 50 + Mathf.Sin(a) * ry;
+                k.Px(Mathf.RoundToInt(x), Mathf.RoundToInt(y), lit); k.Px(Mathf.RoundToInt(x), Mathf.RoundToInt(y) - 1, P.Gold[2]);
+            }
+        }
+        k.Ellipse(48, 50, 8, 8, new[] { P.Arcane[2], P.Mana[3], P.White, P.White });
+        k.Line(21, 24, 32, 14, P.Coal[1], 2); k.Line(75, 24, 64, 14, P.Coal[1], 2);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(8 + i * 10, 5);
+        if (k.Level >= 2) k.Lamp(90, 5, 12, P.Mana[3]);
         k.Finish();
     }
 
@@ -359,47 +396,54 @@ public static partial class PlaceholderArt
 
     private static void PxColonyHub(K k)
     {
-        // The landed colony ship opened into a hub: its hull on landing legs, a glass dome over the
-        // hold, a ramp down to the ground, solar wings and a beacon blinking on a mast.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        foreach (int x in new[] { 18, 34, 62, 78 }) { k.Line(x, 4, x + (x < 48 ? 4 : -4), 12, Star[1], 2); k.HLine(x - 3, x + 3, 3, Star[2]); }
-        k.Ellipse(48, 18, 36, 9, Star, l => l.y >= 12);
-        StarSteel(k, 14, 12, 82, 24);
-        k.Line(46, 4, 56, 12, P.Steel[2], 3);   // the ramp
-        k.Rect(44, 12, 54, 20, P.Coal[1]);
-        GlassDome(k, 48, 24, 18, 11);
-        for (int i = 0; i < 3; i++) k.Px(40 + i * 6, 28 + (i % 2) * 2, P.Leaf[2]);   // gardens under the dome
-        // solar wings either side
+        // The landed colony ship opened into a hub: a tall hull on landing legs, a great glass dome over
+        // the gardens, a ramp down, solar wings and a beacon blinking on a mast.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 14, Concrete);
+        k.VLine(74, 40, 86, P.Steel[2]); k.VLine(75, 40, 86, P.Steel[1]);
+        k.Px(74, 87, k.Frame % 2 == 0 ? P.Red[3] : P.Red[1]); k.Px(75, 87, k.Frame % 2 == 0 ? P.Red[2] : P.Red[0]);
         for (int side = -1; side <= 1; side += 2)
         {
             int x0 = side < 0 ? 2 : 80, x1 = side < 0 ? 16 : 94;
-            k.Rect(x0, 20, x1, 26, P.Mana[0]);
-            for (int x = x0 + 2; x < x1; x += 3) k.VLine(x, 20, 26, P.Mana[1]);
-            k.HLine(x0, x1, 26, P.Gold[2]);
+            k.Rect(x0, 30, x1, 46, P.Mana[0]);
+            for (int x = x0 + 2; x < x1; x += 3) k.VLine(x, 30, 46, P.Mana[1]);
+            k.HLine(x0, x1, 38, P.Gold[1]); k.HLine(x0, x1, 46, P.Gold[2]); k.HLine(x0, x1, 47, P.Gold[3]);
         }
-        k.VLine(70, 24, 44, P.Steel[2]);
-        k.Px(70, 45, k.Frame % 2 == 0 ? P.Red[3] : P.Red[1]);
-        k.Px(71, 45, k.Frame % 2 == 0 ? P.Red[2] : P.Red[0]);
+        foreach (int x in new[] { 18, 34, 62, 78 }) { k.Line(x, 6, x + (x < 48 ? 5 : -5), 22, Star[1], 3); k.HLine(x - 4, x + 4, 5, Star[2]); }
+        GlassDome(k, 48, 44, 28, 26);
+        for (int i = 0; i < 9; i++) k.Ellipse(30 + i * 4.5f, 49 + (i % 3) * 3, 2.6f, 2.4f, new[] { P.Leaf[0], P.Leaf[1], P.Leaf[2], P.Leaf[3] });
+        k.Ellipse(48, 30, 36, 16, Star, l => l.y >= 22);
+        StarSteel(k, 14, 20, 82, 36); k.Shade(14, 20, 82, 36);
+        for (int x = 20; x < 80; x += 9) k.Window(x, 26, 5, 6);
+        k.Line(46, 6, 58, 20, P.Steel[2], 5); k.Line(46, 7, 58, 21, P.Steel[3]);
+        k.Rect(42, 20, 56, 32, P.Coal[1]); k.HLine(41, 57, 33, P.Gold[2]);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(6 + i * 9, 5);
+        if (k.Level >= 2) k.Lamp(88, 5, 12, P.Mana[3]);
         k.Finish();
     }
 
     private static void PxCoreForge(K k)
     {
-        // A star-steel forge where starmetal is shaped round a drop of mana; finished cores glow on a rack.
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        StarSteel(k, 6, 6, 52, 28);
-        GlassDome(k, 29, 28, 14, 8);
-        k.Door(22, 6, 9, 10);
-        k.Rect(62, 6, 88, 9, Star[1]);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
+        // A star-steel forge under a great glass dome; finished cores glow on a tall rack beside it.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Star);
+        GlassDome(k, 31, 54, 22, 22);
+        k.Ellipse(31, 62, 6, 6, new[] { P.Mana[1], P.Mana[2], P.Mana[3], P.White });
+        StarSteel(k, 6, 16, 56, 42); k.Mass(6, 16, 56, 42, 14, Star);
+        k.Door(24, 16, 15, 17, arched: true); k.Rect(28, 17, 34, 24, P.Mana[k.Frame % 2 == 0 ? 3 : 2]);
+        k.Window(11, 27, 7, 8); k.Window(46, 27, 7, 8);
+        k.Rect(62, 8, 92, 14, Star[1]); k.HLine(62, 92, 14, Star[3]);
+        k.VLine(63, 14, 62, Star[2]); k.VLine(91, 14, 62, Star[2]); k.HLine(61, 93, 63, P.Gold[2]); k.HLine(61, 93, 64, P.Gold[3]);
+        for (int shelf = 0; shelf < 3; shelf++)
         {
-            int x = 66 + i * 6;
-            k.Ellipse(x, 13, 2.6f, 2.6f, Star);
-            k.Px(x, 13, (i + k.Frame) % 2 == 0 ? P.White : P.Mana[3]);
+            k.HLine(63, 91, 22 + shelf * 14, Star[3]);
+            for (int i = 0; i < 2 + Mathf.Min(k.Level, 1); i++)
+            {
+                int x = 68 + i * 8, y = 27 + shelf * 14;
+                k.Ellipse(x, y, 3.2f, 3.2f, Star); k.Px(x, y, (i + shelf + k.Frame) % 2 == 0 ? P.White : P.Mana[3]);
+            }
         }
-        k.VLine(62, 9, 30, Star[2]); k.VLine(88, 9, 30, Star[2]); k.HLine(60, 90, 30, P.Gold[2]);
-        k.Ellipse(75, 24, 3, 3, new[] { P.Mana[1], P.Mana[2], P.Mana[3], P.White });
-        if (k.Frame % 2 == 0) { k.Px(71, 22, P.White); k.Px(79, 26, P.Mana[3]); }
+        if (k.Level >= 2) k.Lamp(4, 6, 16, P.Mana[3]);
         k.Finish();
     }
 }

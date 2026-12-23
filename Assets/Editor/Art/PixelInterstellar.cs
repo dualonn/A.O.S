@@ -93,33 +93,45 @@ public static partial class PlaceholderArt
 
     private static void PxGravityAcademy(K k)
     {
+        // A slate spire with stones orbiting it, over a paved yard where students hold boulders in the air.
         k.Ground(2, 2, 94, 80, P.Dirt);
-        PhaseSlate(k, 12, 50, 38, 78);
-        k.Door(22, 50, 7, 8);
-        for (int i = 0; i < 4; i++) Orbiter(k, 25, 70, 22, 6, i * 1.57f, 3);
-        // stones held up in the yard by students' staffs
+        k.Paving(8, 6, 88, 48, Concrete);
+        PhaseSlate(k, 40, 52, 90, 68); k.Mass(40, 52, 90, 68, 14, DarkSlate);
+        foreach (int wx in new[] { 48, 60, 72 }) k.Window(wx, 56, 6, 8);
+        PhaseSlate(k, 10, 46, 36, 88); k.Mass(10, 46, 36, 88, 8, DarkSlate, 0);
+        k.Door(17, 46, 12, 14, arched: true); k.Window(20, 66, 6, 10);
+        for (int i = 0; i < 5; i++) Orbiter(k, 23, 80, 22, 7, i * 1.26f, 3);
         for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
         {
-            int x = 54 + (i % 2) * 18, y = 18 + (i / 2) * 24, bob = (k.Frame + i) % 4 < 2 ? 0 : 2;
-            k.Ellipse(x, y + bob + 6, 4, 3, DarkSlate);
-            k.Ellipse(x, y - 2, 6, 1.5f, new[] { Ph[0], Ph[1], Ph[2], Ph[3] });
+            int x = 40 + (i % 2) * 32, y = 14 + (i / 2) * 20, bob = (k.Frame + i) % 4 < 2 ? 0 : 3;
+            k.Ellipse(x, y - 3, 10, 3, DarkSlate); k.Ellipse(x, y - 2, 7, 2, new[] { Ph[0], Ph[1], Ph[2], Ph[3] });
+            for (int yy = y; yy < y + bob + 6; yy += 2) k.Px(x, yy, Ph[3]);
+            k.Ellipse(x, y + bob + 9, 6, 5, P.Stone);
         }
+        if (k.Level >= 1) k.Banner(4, 6, 26);
+        if (k.Level >= 2) { k.Lamp(56, 6, 14, Ph[3]); k.Lamp(90, 6, 14, Ph[3]); }
+        if (k.Level >= 3) k.HLine(40, 90, 69, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxLeviathanRoost(K k)
     {
-        // A great frame of rings where a star whale rests, its glowing spots slowly pulsing.
-        k.Ground(2, 2, 94, 30);
-        PhaseSlate(k, 4, 4, 22, 46);
-        PhaseSlate(k, 72, 4, 90, 46);
-        k.Ellipse(47, 40, 30, 10, new[] { Ph[1], Ph[2], Ph[2], Ph[3] }, l => Vector2.Distance(l, new Vector2(47, 40)) > 0 && Mathf.Abs((l.x - 47) / 30f * (l.x - 47) / 30f + (l.y - 40) / 10f * (l.y - 40) / 10f - 1f) < 0.25f);
+        // A great frame of rings between two slate towers where a star whale rests, its spots slowly pulsing.
+        k.Ground(2, 2, 94, 68, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        PhaseSlate(k, 4, 10, 20, 70); k.Mass(4, 10, 20, 70, 8, DarkSlate, 0);
+        PhaseSlate(k, 76, 10, 92, 70); k.Mass(76, 10, 92, 70, 8, DarkSlate, 0);
+        k.Ellipse(48, 12, 24, 6, DarkSlate); k.Ellipse(48, 13, 18, 3, new[] { Ph[0], Ph[1], Ph[2], Ph[3] });
+        for (int i = 0; i < 100; i++) { float a = i / 100f * Mathf.PI * 2f; k.Px(Mathf.RoundToInt(48 + Mathf.Cos(a) * 29), Mathf.RoundToInt(46 + Mathf.Sin(a) * 22), (i + k.Frame * 6) % 20 < 6 ? Ph[3] : Ph[1]); }
         var whale = P.Whale;
-        int bob = k.Frame % 4 < 2 ? 0 : 1;
-        k.Ellipse(47, 40 + bob, 20, 6, whale);
-        k.Ellipse(49, 37 + bob, 14, 2, new[] { whale[2], whale[3], whale[3], P.White });
-        k.Polygon(new[] { new Vector2(28, 40 + bob), new Vector2(20, 46 + bob), new Vector2(22, 40 + bob), new Vector2(20, 34 + bob) }, _ => whale[1]);
-        for (int i = 0; i < 5; i++) k.Px(36 + i * 5, 43 + bob, (i + k.Frame) % 2 == 0 ? whale[3] : whale[2]);
+        int bob = k.Frame % 4 < 2 ? 0 : 2;
+        k.Polygon(new[] { new Vector2(30, 44 + bob), new Vector2(17, 57 + bob), new Vector2(22, 44 + bob), new Vector2(17, 31 + bob) }, _ => whale[1]);
+        k.Ellipse(50, 44 + bob, 26, 12, whale); k.Ellipse(53, 38 + bob, 19, 4, new[] { whale[2], whale[3], whale[3], P.White });
+        k.Polygon(new[] { new Vector2(46, 38 + bob), new Vector2(56, 38 + bob), new Vector2(42, 26 + bob) }, _ => whale[1]);
+        k.Px(68, 47 + bob, P.White); k.Px(69, 47 + bob, P.Coal[0]); k.HLine(66, 74, 40 + bob, whale[0]);
+        for (int i = 0; i < 6; i++) k.Px(34 + i * 5, 50 + bob + (i % 2), (i + k.Frame) % 2 == 0 ? P.White : whale[3]);
+        foreach (int tx in new[] { 12, 84 }) for (int y = 20; y < 64; y += 14) k.Window(tx - 3, y, 6, 7);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(26 + i * 11, 5);
         k.Finish();
     }
 
@@ -172,42 +184,66 @@ public static partial class PlaceholderArt
 
     private static void PxFoldForge(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PhaseSlate(k, 6, 8, 66, 30);
-        k.Door(28, 8, 10, 11);
-        // a bar of metal passing in and out of a fold, again and again
+        // A slate forge with twin seam-lit stacks; a bar of metal passes in and out of a fold, again and again.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 16, Concrete);
+        k.Stack(12, 52, 9, 32, DarkSlate, Ph); k.Stack(28, 52, 9, 22, DarkSlate, Ph);
+        PhaseSlate(k, 6, 16, 60, 42); k.Mass(6, 16, 60, 42, 16, DarkSlate);
+        k.Door(24, 16, 16, 18, open: true); k.Rect(28, 16, 36, 24, Ph[k.Frame % 2 == 0 ? 3 : 2]);
         int f = k.Frame;
-        k.Rect(72, 6, 90, 10, DarkSlate[2]);
-        k.Ellipse(78, 20, 5, 7, new[] { P.Coal[0], P.Coal[0], Ph[1], Ph[3] });
-        k.Ellipse(86, 20, 5, 7, new[] { P.Coal[0], P.Coal[0], Ph[1], Ph[3] });
-        k.Rect(78 + f * 2 - 2, 18, 78 + f * 2 + 4, 21, P.Steel[3]);
+        k.Rect(64, 6, 92, 14, DarkSlate[2]); k.HLine(64, 92, 14, Ph[2]);
+        k.Ellipse(70, 34, 7, 18, DarkSlate); k.Ellipse(70, 34, 5, 15, new[] { P.Coal[0], P.Coal[0], Ph[1], Ph[3] });
+        k.Ellipse(87, 34, 7, 18, DarkSlate); k.Ellipse(87, 34, 5, 15, new[] { P.Coal[0], P.Coal[0], Ph[1], Ph[3] });
+        k.Rect(70 + f * 4, 31, 76 + f * 4, 36, P.Steel[2]); k.HLine(70 + f * 4, 76 + f * 4, 36, P.White);
+        for (int i = 0; i < 2 + k.Level; i++) { k.Rect(8 + i * 10, 6, 15 + i * 10, 9, P.Steel[2]); k.HLine(8 + i * 10, 15 + i * 10, 9, P.White); }
+        if (k.Level >= 3) k.HLine(6, 60, 43, P.Gold[2]);
         k.Finish(60, 40);
     }
 
     private static void PxPrismWorks(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PhaseSlate(k, 6, 8, 84, 26);
-        k.Door(14, 8, 9, 10);
+        // A slate works crowned with great riftstone prisms; workers cut and carry crystal out front.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        PhaseSlate(k, 6, 18, 90, 42); k.Mass(6, 18, 90, 42, 18, DarkSlate);
         for (int i = 0; i < 3; i++)
         {
-            int x = 34 + ((i * 20 + k.Frame * 5) % 56);
-            k.Polygon(new[] { new Vector2(x, 9), new Vector2(x + 4, 9), new Vector2(x + 5, 16), new Vector2(x + 2, 20), new Vector2(x - 1, 16) },
-                l => l.x < x + 2 ? (Color32?)P.Riftstone[3] : P.Riftstone[2]);
-            k.Ellipse(x + 7, 14, 2, 2, P.Brass);
+            int x = 22 + i * 26, h = i == 1 ? 32 : 22;
+            k.Ellipse(x, 52, 9, 3, P.Steel);
+            k.Polygon(new[] { new Vector2(x - 6, 52), new Vector2(x + 6, 52), new Vector2(x + 7, 52 + h - 8), new Vector2(x, 52 + h), new Vector2(x - 7, 52 + h - 8) },
+                l => l.x < x - 2 ? (Color32?)P.Riftstone[3] : l.x < x + 3 ? P.Riftstone[2] : P.Riftstone[1]);
+            if ((k.Frame + i) % 4 == 0) k.Px(x - 3, 52 + h - 8, P.White);
         }
+        k.Door(42, 18, 12, 15);
+        foreach (int wx in new[] { 14, 28, 62, 76 }) k.Window(wx, 26, 7, 8);
+        for (int i = 0; i < 3; i++)
+        {
+            int x = 10 + ((i * 24 + k.Frame * 5) % 72);
+            k.Polygon(new[] { new Vector2(x, 6), new Vector2(x + 4, 6), new Vector2(x + 5, 13), new Vector2(x + 2, 17), new Vector2(x - 1, 13) },
+                l => l.x < x + 2 ? (Color32?)P.Riftstone[3] : P.Riftstone[2]);
+            k.Ellipse(x + 8, 9, 2.4f, 2.4f, P.Brass);
+        }
+        if (k.Level >= 1) { k.Lamp(4, 6, 14, Ph[3]); }
+        if (k.Level >= 2) { k.Lamp(92, 6, 14, Ph[3]); }
+        if (k.Level >= 3) k.HLine(6, 90, 43, P.Gold[2]);
         k.Finish();
     }
 
     private static void PxPyramidForge(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        k.Polygon(new[] { new Vector2(4, 6), new Vector2(56, 6), new Vector2(30, 40) }, l => l.x < 24 ? (Color32?)DarkSlate[3] : DarkSlate[2]);
-        for (int i = 1; i < 4; i++) k.HLine(4 + i * 6, 56 - i * 6, 6 + i * 8, Ph[1]);
-        k.Door(24, 6, 12, 10);
-        int bob = k.Frame % 4 < 2 ? 0 : 1;
-        k.Polygon(new[] { new Vector2(66, 16 + bob), new Vector2(90, 16 + bob), new Vector2(78, 36 + bob) }, l => l.x < 76 ? (Color32?)P.Coal[1] : P.Coal[2]);
-        k.Ellipse(78, 10, 12, 2, new[] { Ph[0], Ph[1], Ph[2], Ph[3] });
+        // A tall slate pyramid with lit courses, a capstone floating over it and a smaller one hovering on a pad.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 14, Concrete);
+        k.Polygon(new[] { new Vector2(3, 14), new Vector2(65, 14), new Vector2(34, 72) }, l => l.x < 26 ? (Color32?)DarkSlate[3] : l.x < 46 ? DarkSlate[2] : DarkSlate[1]);
+        for (int i = 1; i < 6; i++) { int y = 14 + i * 9, half = (72 - y) * 31 / 58; k.HLine(34 - half, 34 + half, y, Ph[(i + k.Frame) % 3 == 0 ? 3 : 1]); }
+        int bob = k.Frame % 4 < 2 ? 0 : 2;
+        k.Polygon(new[] { new Vector2(28, 75 + bob), new Vector2(40, 75 + bob), new Vector2(34, 87 + bob) }, l => l.x < 34 ? (Color32?)Ph[3] : Ph[2]);
+        k.Door(27, 14, 14, 16, open: true); k.Rect(30, 14, 38, 22, Ph[2]);
+        k.Polygon(new[] { new Vector2(66, 28 + bob), new Vector2(92, 28 + bob), new Vector2(79, 56 + bob) }, l => l.x < 76 ? (Color32?)P.Coal[2] : P.Coal[1]);
+        k.HLine(66, 91, 28 + bob, Ph[3]);
+        k.Ellipse(79, 14, 14, 4, DarkSlate); k.Ellipse(79, 15, 10, 2.4f, new[] { Ph[0], Ph[1], Ph[2], Ph[3] });
+        k.VLine(79, 18, 25, Ph[(k.Frame % 2) + 2]);
+        for (int i = 0; i < k.Level + 1; i++) k.Crate(48 + i * 10, 6);
         k.Finish();
     }
 
@@ -227,17 +263,26 @@ public static partial class PlaceholderArt
 
     private static void PxFoldYard(K k)
     {
+        // A dockyard: a seam-lit control tower and a great ring on the apron with a cruiser's prow sliding through.
         k.Ground(2, 2, 94, 70, P.Dirt);
-        for (int x = 4; x < 92; x++) for (int y = 30; y < 40; y++) k.Px(x, y, (x + y) % 9 == 0 ? DarkSlate[1] : DarkSlate[2]);
-        PhaseSlate(k, 10, 40, 24, 66);
-        // a great ring standing on the apron, a cruiser's prow coming through it
-        for (int i = 0; i < 60; i++)
+        k.Paving(5, 6, 91, 36, Concrete);
+        for (int x = 6; x < 90; x += 8) { k.Line(x, 8, x + 5, 13, P.Gold[2], 2); }
+        PhaseSlate(k, 6, 38, 30, 74); k.Mass(6, 38, 30, 74, 10, DarkSlate, 0);
+        k.Rect(4, 64, 32, 74, P.Water[1]); k.HLine(4, 32, 74, P.Water[4]); k.HLine(4, 32, 64, Ph[2]);
+        k.Door(12, 38, 12, 13);
+        k.Rect(44, 36, 80, 42, DarkSlate[2]); k.HLine(44, 80, 42, Ph[2]);
+        for (int i = 0; i < 90; i++)
         {
-            float t = i / 60f * Mathf.PI * 2f;
-            k.Px(Mathf.RoundToInt(62 + Mathf.Cos(t) * 10), Mathf.RoundToInt(56 + Mathf.Sin(t) * 16), (i + k.Frame * 5) % 15 < 5 ? Ph[3] : Ph[1]);
+            float t = i / 90f * Mathf.PI * 2f;
+            var c = (i + k.Frame * 7) % 22 < 7 ? Ph[3] : Ph[1];
+            k.Px(Mathf.RoundToInt(62 + Mathf.Cos(t) * 18), Mathf.RoundToInt(64 + Mathf.Sin(t) * 26), c);
+            k.Px(Mathf.RoundToInt(62 + Mathf.Cos(t) * 16), Mathf.RoundToInt(64 + Mathf.Sin(t) * 24), DarkSlate[3]);
         }
-        int slide = k.Frame * 2;
-        k.Polygon(new[] { new Vector2(56 + slide, 52), new Vector2(76 + slide, 54), new Vector2(56 + slide, 60) }, l => (Color32?)P.Coal[2]);
+        int slide = k.Frame * 3;
+        k.Polygon(new[] { new Vector2(52 + slide, 56), new Vector2(84 + slide, 62), new Vector2(52 + slide, 74) }, l => (Color32?)(l.y > 66 ? P.Steel[3] : l.y > 61 ? P.Steel[2] : P.Steel[1]));
+        for (int i = 0; i < 3; i++) k.Px(57 + slide + i * 6, 63, Ph[3]);
+        for (int i = 0; i < 2 + k.Level; i++) k.Crate(34 + i * 11, 20);
+        if (k.Level >= 2) { k.Lamp(36, 24, 18, Ph[3]); k.Lamp(90, 24, 18, Ph[3]); }
         k.Finish();
     }
 
@@ -274,17 +319,29 @@ public static partial class PlaceholderArt
 
     private static void PxWarpCellPlant(K k)
     {
-        k.Ground(2, 2, 94, 40, P.Dirt);
-        PhaseSlate(k, 6, 6, 52, 28);
-        k.Door(22, 6, 9, 10);
-        k.Ellipse(29, 34, 9, 4, new[] { P.Coal[0], P.Coal[0], Ph[1], Ph[3] });
-        k.Rect(62, 6, 88, 9, DarkSlate[1]);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
+        // A slate works with a warp coil on its roof; finished cells are charged in a tall rack.
+        k.Ground(2, 2, 94, 70, P.Dirt);
+        k.Paving(5, 4, 91, 18, Concrete);
+        PhaseSlate(k, 6, 18, 56, 44); k.Mass(6, 18, 56, 44, 14, DarkSlate);
+        k.Door(23, 18, 14, 17, arched: true); k.Window(10, 28, 8, 8); k.Window(43, 28, 8, 8);
+        k.Ellipse(31, 62, 12, 4, DarkSlate);
+        k.Ellipse(31, 70, 14, 10, new[] { Ph[0], Ph[1], Ph[2], Ph[3] }); k.Ellipse(31, 70, 9, 6, new[] { P.Coal[0], P.Coal[0], P.Coal[1], Ph[1] });
+        float a = k.T * Mathf.PI * 2f;
+        for (int i = 0; i < 3; i++) k.Px(Mathf.RoundToInt(31 + Mathf.Cos(a + i * 2.1f) * 11), Mathf.RoundToInt(70 + Mathf.Sin(a + i * 2.1f) * 8), P.White);
+        k.Rect(62, 8, 92, 14, DarkSlate[2]); k.HLine(62, 92, 14, Ph[2]);
+        k.VLine(63, 14, 62, DarkSlate[3]); k.VLine(91, 14, 62, DarkSlate[3]); k.HLine(61, 93, 63, Ph[2]); k.HLine(61, 93, 64, Ph[3]);
+        for (int shelf = 0; shelf < 3; shelf++)
         {
-            int x = 64 + i * 6;
-            k.Rect(x, 10, x + 3, 15, Ph[1]); k.Px(x + 1, 12, (i + k.Frame) % 2 == 0 ? P.Coal[0] : Ph[3]);
+            k.HLine(63, 91, 17 + shelf * 15, Ph[1]);
+            for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++)
+            {
+                int x = 65 + i * 7, y = 18 + shelf * 15;
+                k.Rect(x, y, x + 3, y + 9, Ph[1]); k.HLine(x, x + 3, y + 10, P.Steel[3]);
+                k.VLine(x + 1, y + 1, y + 2 + ((i + shelf + k.Frame) % 4) * 2, Ph[3]);
+            }
         }
-        k.VLine(62, 9, 30, DarkSlate[2]); k.VLine(88, 9, 30, DarkSlate[2]); k.HLine(60, 90, 30, Ph[2]);
+        k.Pipe(56, 24, 62, 24, DarkSlate);
+        if (k.Level >= 2) k.Lamp(4, 6, 16, Ph[3]);
         k.Finish();
     }
 }

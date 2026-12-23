@@ -12,6 +12,11 @@ The game is still in development, so versions are below 1.0.0; 1.0.0 will be the
 
 ---
 
+## [Unreleased]
+
+### Art
+- Redrew 61 flat-looking buildings (factories, hangars, ranges, academies and late-age works) with roofs, depth, paved yards, stacks, tanks and more detail at higher upgrade levels.
+
 ## [0.9.0] - 2026-11-17
 
 ### Title screen and menus

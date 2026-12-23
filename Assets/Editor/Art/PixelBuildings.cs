@@ -623,15 +623,20 @@ public static partial class PlaceholderArt
     {
         k.Ground(2, 2, 94, 80, P.Dirt);
         // a colonnade along the back
-        k.Wall(10, 54, 86, 74, K.Mat.Marble);
-        for (int i = 0; i < 6; i++) k.Column(12 + i * 14, 54, 20);
-        k.Roof(6, 90, 74, 12, K.RoofType.Tile, 6);
-        for (int i = 0; i < 3 + Mathf.Min(k.Level, 1); i++) k.Target(10 + i * 22, 28);
-        k.Fence(4, 92, 12, 5);
-        k.Barrel(84, 2);
-        if (k.Level >= 1) k.Banner(2, 4, 22);
-        if (k.Level >= 2) k.Banner(90, 30, 20);
-        if (k.Level >= 3) k.HLine(6, 90, 74, P.Gold[2]);
+        k.Wall(10, 56, 86, 76, K.Mat.Marble);
+        for (int i = 0; i < 6; i++) k.Column(12 + i * 14, 56, 20);
+        k.Roof(6, 90, 76, 14, K.RoofType.Tile, 8);
+        // the butts: a straw-bale bank behind the targets
+        k.Backstop(10, 86, 40, 9, P.Straw);
+        int n = 3 + Mathf.Min(k.Level, 1);
+        for (int i = 0; i < n; i++) k.Target(11 + i * 22, 32);
+        for (int i = 0; i <= 4; i++) k.LaneRail(5 + i * 21, 14, 32, P.Wood);
+        k.Fence(4, 92, 10, 6);
+        for (int i = 0; i < n; i++) { int x = 16 + i * 21; k.VLine(x, 3, 12, P.Wood[2]); k.Px(x + 1, 4, P.Wood[3]); k.Px(x + 2, 6, P.Wood[3]); k.Px(x + 2, 8, P.Wood[3]); k.Px(x + 1, 11, P.Wood[3]); k.VLine(x + 3, 5, 10, P.Linen[3]); }
+        k.Barrel(84, 2); for (int i = 0; i < 4; i++) k.VLine(84 + i * 2, 9, 14, P.Wood[3]);
+        if (k.Level >= 1) k.Banner(2, 14, 26);
+        if (k.Level >= 2) k.Banner(90, 40, 24);
+        if (k.Level >= 3) k.HLine(6, 90, 76, P.Gold[2]);
         k.Finish();
     }
 
