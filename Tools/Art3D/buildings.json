@@ -1,0 +1,16166 @@
+{
+"AegisHall": {
+"age": "GalacticAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A hall of dark glass, a blade with a black-hole edge set over its",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"AetherMine": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A drift into the hill, lit violet. Must be built on or next to Aether,",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Brass Pumps",
+"Resonance Drills"
+]
+},
+"Airfield": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A grass strip, a hangar and a windsock. Builds Biplanes: fast fighters",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Hangar",
+"Synchronised Guns"
+]
+},
+"AirshipMast": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A lattice mooring mast and a hangar. Builds Airships, which float",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Mooring",
+"Bigger Bombs"
+]
+},
+"AlchemistLab": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A crooked tower full of green light. Trains Alchemists, who hurl flasks",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Alembic",
+"Greek Fire"
+]
+},
+"AndroidLab": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A white lab where androids are brought online in glass cradles. The",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Cradle",
+"Neural Lattice"
+]
+},
+"AnimatedWorkshop": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Hammers and saws working on their own over the benches. Gears without",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Tireless Tools"
+]
+},
+"ApartmentBlock": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall brick block of flats with steel-framed windows. Houses 90 people.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Extra Storey",
+"Lifts"
+]
+},
+"ArcFurnace": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Carbon electrodes arc into the melt: steel by the trainload, with",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Electrodes",
+"Continuous Casting"
+]
+},
+"ArcaneAcademy": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A wizards' tower over a yard of hovering target drones. Trains Arcanists,",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"ArcaneObelisk": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A rune-carved obelisk, a crystal spinning over its tip that throws",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Seeing Eye",
+"Brighter Crystal"
+]
+},
+"ArcaneTreasury": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A gold-domed vault, enchanted coins circling over it. Coin that counts",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lead into Gold",
+"Self-Counting Coins"
+]
+},
+"ArcherAcademy": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Trains Composite Archers.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Composite Bows",
+"Iron Volleys",
+"Second Range"
+]
+},
+"ArcheryRange": {
+"age": "IronAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Trains Archers, who shoot raiders from a distance.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Straw Targets",
+"Fletchers",
+"Longer Lines"
+]
+},
+"ArchmagesSpire": {
+"age": "ArcaneAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+8
+],
+"desc": "A tower that grows a floor for every spell ever written, past the",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ArkYard": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A yard of gantries round an ark the size of a city. Builds Dreadnought",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Gantry",
+"Ark Shields"
+]
+},
+"ArmsHall": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A stone keep and hall. Trains Men-at-Arms: mail, a great helm, sword",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"ArtilleryPark": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A walled gun park and powder magazine. Trains Howitzers, which lob",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Battery",
+"Explosive Shells"
+]
+},
+"AstralLance": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A needle of star-steel, a lens at its tip that fires bolts of starlight.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Long Lens",
+"Brighter Star"
+]
+},
+"AstralReactor": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of star-steel round a captured leyline, singing as it spins.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Faster Ring",
+"Second Leyline"
+]
+},
+"AstralSanctum": {
+"age": "AstralAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white dome with a great lens at its crown, focusing starlight. Trains",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Lens",
+"Focused Light"
+]
+},
+"AtomicCannon": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A heavy chrome gun ringed with glowing coils. Its shells burst green",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Barrel",
+"Enriched Shells"
+]
+},
+"AtomicReactor": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A white containment dome and a cooling tower. Turns Uranium into Power",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Control Rods",
+"Second Core"
+]
+},
+"AutomatedPlant": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Robot arms working behind a wall of glass. Gears and parts without",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Faster Arms",
+"Night Shift"
+]
+},
+"AutomatonWorkshop": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A brass-domed workshop under crackling coils. Builds Clockwork Automatons:",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Assembly Line",
+"Aether Cores"
+]
+},
+"AvatarSanctum": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A sanctum open to the night where avatars of the sky step down from",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Night",
+"Brighter Crowns"
+]
+},
+"AxeHall": {
+"age": "BronzeAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Trains Axemen: hard-hitting but lightly protected infantry with bronze",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Crescent Blades",
+"Leather Caps",
+"Second Hearth"
+]
+},
+"BallistaTower": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A crewed ballista shoots heavy bolts at raiders.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 1b2f615cc6112c841a889aa1e364c043, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Torsion Springs",
+"Iron Bolts",
+"Marble Facing"
+]
+},
+"Bank": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Marble, pilasters and a dome: a counting house that turns gold into",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Letters of Credit",
+"Bourse"
+]
+},
+"Barracks": {
+"age": "StoneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Trains Clubmen to defend the settlement.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Running Drills",
+"Bigger Bunks",
+"Hardened Clubs"
+]
+},
+"BastionGate": {
+"age": "RenaissanceAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A brick gate between angled bastions.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"BastionWall": {
+"age": "RenaissanceAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A low, thick brick wall, angled to turn cannon shot.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"BessemerWorks": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A steel mill with a roaring converter: steel by the ton.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Converter",
+"Rolling Mill"
+]
+},
+"BlastFurnace": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tall stone furnace fed with coke, its bellows worked by a water",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Hot Blast",
+"Puddling Furnace"
+]
+},
+"BlasterRange": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A firing hall facing chrome target robots. Trains Blaster Gunners.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"BombardFoundry": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A casting pit and a boring mill for great bombards: huge guns that",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"BowyersRange": {
+"age": "BronzeAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A mud-brick workshop where bows are strung, with butts of straw to",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Camp",
+"Better Weapons",
+"Seasoned Leaders"
+]
+},
+"BronzeFoundry": {
+"age": "BronzeAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Smelts bronze.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Clay Crucibles",
+"Bellows"
+]
+},
+"BurningMirror": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A great curved mirror on a turret, a mage at its foot aiming it. It",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Wider Glass",
+"Noonday Focus"
+]
+},
+"Campfire": {
+"age": "StoneAge",
+"size": [
+2,
+1
+],
+"art": [
+2,
+2
+],
+"desc": "The heart of your settlement. Place it where you want to live.",
+"fps": 7.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Fire Pit",
+"Gathering Circle"
+]
+},
+"CannonBastion": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A low, thick brick bastion with a cannon on top. Its shot bursts among",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 323126c7c4f3b5f4981d8acdde26782f, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Barrel",
+"Chain Shot",
+"Earth Rampart"
+]
+},
+"CannonFoundry": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Casts bronze guns. Trains Field Cannons: slow and fragile, but their",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Mould",
+"Bored Barrels"
+]
+},
+"CasemateBattery": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A low star-fort casemate of dressed stone. The gunners work under",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Ravelin",
+"Grapeshot",
+"Glacis"
+]
+},
+"CastleGatehouse": {
+"age": "MedievalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A gatehouse with towers. Opens for your people, holds against raiders.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CastleTower": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A round stone tower. A crossbowman on its open top shoots at raiders",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 6b85cdacfabd56b43b35a078c59f6dc7, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Machicolations",
+"Steel Prods",
+"Thick Walls"
+]
+},
+"CastleWall": {
+"age": "MedievalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A tall curtain wall of dressed stone.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CelestialGate": {
+"age": "GalacticAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A gate of night-black stone that opens onto stars.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CelestialSpire": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tower of dark glass reaching into orbit, a city on every floor.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Orbital Gardens",
+"Sky Cities"
+]
+},
+"CelestialWall": {
+"age": "GalacticAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A wall of night-black stone, the stars showing through it as if it",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CelestialWorks": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A hall where workers of living starlight make gears. Gears without",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Starlight",
+"Unending Night Shift"
+]
+},
+"CentralBank": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "An art-deco tower of stone and gilt. Coin pours out of it.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"War Bonds",
+"Vault Doors"
+]
+},
+"CharcoalKiln": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Burns wood slowly under turf into charcoal, the fuel for smelting",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Turf Clamp",
+"Brick Beehive"
+]
+},
+"ChariotYard": {
+"age": "BronzeAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Builds War Chariots: fast two-horse carts whose spearmen ride down",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Spoked Wheels",
+"Wicker Sides",
+"Second Team"
+]
+},
+"ChipFab": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A white clean-room fab. Turns Silicon and Power Cells into Microchips.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Smaller Transistors",
+"Bigger Wafers"
+]
+},
+"Chronosanctum": {
+"age": "UniversalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A temple round a great hourglass where the sand runs up as often as",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Hourglass",
+"Borrowed Hours"
+]
+},
+"CoalMine": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A pithead and winding gear over a deep shaft. Must be built on or",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Pumping Engine",
+"Second Shaft"
+]
+},
+"ColonyHub": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "The landed colony ship, opened up into a town centre: a dome over",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CometHangar": {
+"age": "GalacticAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A launch ring with a captive comet hanging in it. Trains Comet Riders:",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"ConcreteGate": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Steel doors between concrete posts.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ConcreteWall": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Poured concrete with barbed wire along the top.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ConstructVault": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A sealed vault of star-steel; astral constructs stand waiting in its",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Alcove",
+"Better Programs"
+]
+},
+"ConstructWorks": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A glass-roofed works where constructs of star-steel build gears day",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Constructs",
+"Sleepless Shifts"
+]
+},
+"CoreForge": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge where starmetal is shaped round a drop of mana into an Astral",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Finer Moulds",
+"Mana Quench"
+]
+},
+"CradleOfCreation": {
+"age": "UniversalAge",
+"size": [
+6,
+6
+],
+"art": [
+6,
+9
+],
+"desc": "A machine that makes new worlds out of a seed of Genesis Matter.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"CreationForge": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge round a little star, beaten into metal the way the first stars",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Younger Star",
+"First Iron"
+]
+},
+"CrossbowRange": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A shooting range behind pavises. Trains Crossbowmen: slow to reload,",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"CuirassierStables": {
+"age": "RenaissanceAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Brick stables for heavy horse. Trains Cuirassiers, who ride in close",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"CulAmphitheatre": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Stone tiers round a stage: comedies, tragedies and choruses for the",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulBardsHall": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A long hall of song and harp, where bards keep the deeds of the people.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulBroadcastPalace": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A chrome tower that sends music and news to every home on the air.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulCinema": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Moving pictures under a marquee of a hundred bulbs. Makes culture",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulCosmicChoir": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Voices of a thousand worlds, sung through crystal into the void. Makes",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulDataArtsHub": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A glass cube of screens and studios where art is made of light and",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulIllusionTheatre": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Mages stage dreams that walk off the stage among the crowd. Makes",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulMuseum": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Columns, an iron-and-glass roof and halls of treasures from every",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulOperaHouse": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Gilded boxes, a painted ceiling and a full orchestra. Makes culture",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulPlayhouse": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A round timber theatre, a flag up when there's a play on. Makes culture",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulStarDome": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A dome where the whole sky is played as music. Makes culture and cheers",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"CulStoryCircle": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Logs round a fire and a painted stone, where the old stories are told.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Patrons",
+"Grand Season"
+]
+},
+"DataArk": {
+"age": "InformationAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "A vault of crystal memory under a mountain, cooled by an underground",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DataBank": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A black finance hub, walls of servers blinking. Coin moves at the",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"High-Frequency Trading",
+"Server Farm"
+]
+},
+"DawnCathedral": {
+"age": "StellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A cathedral of white glass, lit gold from within. Trains Dawnkeepers.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Morning Choir",
+"First Light"
+]
+},
+"DisAshShelter": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A stone vault dug into the ground, roofed with turf. <color=#fc8>Protects",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisFireDrones": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A white hub where firefighting drones dock, with a water tank and",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisFireStation": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A red-brick fire station and its steam pumper, with a hose-drying",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisFireWatch": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A timber watchtower with a fire bell, a hand pump and racks of leather",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisFloodBarrier": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A wall of poured concrete with a steel coping. Drag out a line along",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisLevee": {
+"age": "BronzeAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A bank of packed earth faced with turf. Drag out a line along the",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisSeismoscope": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A bronze urn ringed by eight dragons, each with a ball in its mouth:",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Signal Drums",
+"Pendulum Vault"
+]
+},
+"DisShieldDome": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A pylon that throws a dome of force over the town. <color=#fc8>Stops",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DisWell": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A stone-lined well with a windlass and a leather bucket. <color=#fc8>Protects",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"DragoonStables": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Long brick stables with iron-framed doors. Trains Dragoons, who ride",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"DrakePens": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Moonstone pens round a great barred gate, a drake''s head looking",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pen",
+"Warded Barding"
+]
+},
+"DroneHangar": {
+"age": "InformationAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A flat roof of landing circles. Builds Drones: pilotless flyers with",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"DysonRelay": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A dish that catches power beamed down from mirrors round the sun.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Mirrors",
+"Tighter Beam"
+]
+},
+"ElephantPen": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Keeps a War Elephant: slow, enormous and almost unstoppable.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Leather Barding",
+"Tusk Blades",
+"Second Stall"
+]
+},
+"EngineWorks": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A great engine shed with rails out of its doors. Builds Steam Crawlers:",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Slip",
+"Armoured Hulls"
+]
+},
+"Exchange": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Columns, a glass-and-iron vault and a ticking clock: shares change",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Ticker Tape",
+"Trading Floor"
+]
+},
+"Factory": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "An assembly-line factory with great steel windows. Gears and parts",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Conveyor Belts",
+"Electric Motors"
+]
+},
+"Farm": {
+"age": "BronzeAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Fields of grain. Thrives near water.",
+"fps": 3.0,
+"sort": 2.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Irrigation Ditches",
+"Scarecrow & Plough"
+]
+},
+"FieldHospital": {
+"age": "ModernAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Ward tents and a concrete treatment hut. Trains Medics.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Ambulance",
+"Blood Bank"
+]
+},
+"FineryForge": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A water-driven forge that hammers pig iron into wrought iron and steel",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tilt Hammer",
+"Second Hearth"
+]
+},
+"FireballSpire": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat tower crowned with a brazier. Each volley is a fireball that",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Dragonfire"
+]
+},
+"FirstLightArray": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A prism the size of a house, splitting the light of the first moment",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Further Still",
+"Heavier Blows"
+]
+},
+"FlareCannon": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat white tower with a ring of mirrors round a captive flare.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Hotter Flares"
+]
+},
+"FoldExchange": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A hall where crates arrive through the air before they are sent. Coin",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Early Arrivals",
+"Seven-World Ledger"
+]
+},
+"FoldForge": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge that folds the metal through space a thousand times. Steel",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Thousand Folds",
+"Rift Crucibles"
+]
+},
+"FoldNexus": {
+"age": "InterstellarAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "A knot of a thousand folds of space, doors to everywhere. Ships fly",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"FoldYard": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A yard of rings where cruisers jump in and out of folded space. Builds",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Ring",
+"Phase Hulls"
+]
+},
+"ForagerCamp": {
+"age": "StoneAge",
+"size": [
+2,
+1
+],
+"art": [
+2,
+2
+],
+"desc": "Gathers berries and game.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Woven Baskets",
+"Drying Racks"
+]
+},
+"ForceFieldGate": {
+"age": "ElectricAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A force field that parts for friends.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ForceFieldWall": {
+"age": "ElectricAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Chrome pylons with a shimmering curtain of force between them.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"FortifiedGatehouse": {
+"age": "ClassicalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Put it in a wall: your people and troops walk through, raiders have",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"FortifiedWall": {
+"age": "ClassicalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Drag out a line to build it. Blocks everyone; raiders have to smash",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"FthArcaneSanctum": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Floating rings of runes round a well of mana. Makes faith (and a little",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthBasilica": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A great dome on a drum of columns, gold inside. Makes faith (and a",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthCathedral": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A rose window, a bell tower and a choir at vespers. Makes faith (and",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthCosmicCathedral": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Spires of starmetal round a window onto the birth of stars. Makes",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthLightningChapel": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A chapel of brass and neon whose spire calls down the storm. Makes",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthShrine": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A carved spirit post and an offering stone. Makes faith (and a little",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthSunTemple": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A stepped temple under a captured spark of a star. Makes faith (and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FthTemple": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Columns, a sacred flame and a priest at the door. Makes faith (and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lay Brothers",
+"Holy Relics"
+]
+},
+"FusionReactor": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of magnets holding a star. Power cells by the thousand, from",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Stronger Magnets",
+"Second Ring"
+]
+},
+"GalacticExchange": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A hall under a dome painted with the whole galaxy, every world's coin",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Every World's Coin",
+"The Long Ledger"
+]
+},
+"GalacticSenate": {
+"age": "GalacticAge",
+"size": [
+6,
+6
+],
+"art": [
+6,
+8
+],
+"desc": "A domed hall where every world sends someone to argue in a thousand",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GalvanicLab": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A philosopher's tower with copper globes and banks of Leyden jars.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Battery",
+"Voltaic Pile"
+]
+},
+"Garrison": {
+"age": "IronAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Trains Swordsmen.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Iron Helmets",
+"Forged Blades",
+"Drill Yard"
+]
+},
+"GateFoundry": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A cradle where gate rings are raised and taught to walk. Builds Gate",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Cradle",
+"Wider Rings"
+]
+},
+"GatlingTower": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat iron-clad tower with a crank-turned gatling gun. Short reach,",
+"fps": 10.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"More Barrels",
+"Riveted Plate"
+]
+},
+"GenesisCrucible": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Primordium is melted with mana into Genesis Matter: the stuff of",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Hotter Crucible",
+"Mana of Making"
+]
+},
+"GenesisEngine": {
+"age": "UniversalAge",
+"size": [
+4,
+4
+],
+"art": [
+0,
+0
+],
+"desc": "A vast gold armillary turning round a heart of new creation, making",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GenesisHall": {
+"age": "UniversalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A pearl-white hall with a worldblade set over its door, a little new",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"GenesisLance": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A pearl spire with a seed of creation at its tip that fires bolts",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Reach",
+"Harder Strikes"
+]
+},
+"GeorgianTownhouse": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall, flat-fronted brick townhouse with white sash windows. Houses",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Garret",
+"Mews Behind"
+]
+},
+"GoldMine": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Mines and washes gold from the hills. Build it near gold ore.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Water Sluices",
+"Deep Galleries"
+]
+},
+"GolemSanctum": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of standing stones open to the sky, where golems are woken",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Circle",
+"Deeper Runes"
+]
+},
+"Golemworks": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A rune-lit quarry where colossi are carved and woken. They stride",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"GrandCathedral": {
+"age": "MedievalAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "Four lifetimes of masonry under a spire you can see three valleys",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GrandObservatory": {
+"age": "RenaissanceAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "A dome on bronze rails round the greatest telescope ever made. Research",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GravityAcademy": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tower with stones floating round it in slow orbits. Trains Gravimancers.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"GravityLens": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of bent space on a black pillar. It drops crushing wells on",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Further Still",
+"Heavier Blows"
+]
+},
+"GreatEngine": {
+"age": "IndustrialAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "The largest machine ever built, driving every mill in the city through",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GreatLibrary": {
+"age": "ClassicalAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+6
+],
+"desc": "A marble hall of a hundred thousand scrolls, every book ever written",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GreatSunforge": {
+"age": "StellarAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+7
+],
+"desc": "A forge round a captured piece of the sun that melts anything. +25%",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GreatZiggurat": {
+"age": "BronzeAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+6
+],
+"desc": "A man-made mountain of mud brick, stepped to the sky, a temple on",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"GrenadierDepot": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Brick barracks with an iron-bound magazine. Trains Grenadiers, whose",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"GriffinRoost": {
+"age": "ArcaneAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A tall stone perch of nests. Raises Griffin Riders: flyers that throw",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Guildhall": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "The merchants'' hall: strikes coin from gold, faster than any mint.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Counting House",
+"Charter"
+]
+},
+"GunEmplacement": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A big concrete emplacement with a heavy gun under a curved shield.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Range Tables",
+"High-Explosive Shells",
+"Overhead Cover"
+]
+},
+"HangingGardens": {
+"age": "IronAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+6
+],
+"desc": "Terraces of trees and flowers piled into a green mountain, watered",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"HardLightGate": {
+"age": "InformationAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Light that steps aside for friends.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"HardLightWall": {
+"age": "InformationAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Black posts and a hexagonal grid of solid light.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"HeavyGunPark": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Sandbagged gun pits and an ammunition dump. Siege howitzers shell",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"HeliolitePit": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "An open pit glowing orange from the heliolite in its walls. Must be",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Cool Picks",
+"Sun Dowsing"
+]
+},
+"HelionAcademy": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tower with a sun-disc for a crown and a yard of burning targets.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"HelionTower": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A white tower crowned with a sun-disc that drinks the day and glows",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Sun Terraces",
+"Halls of Light"
+]
+},
+"Hospital": {
+"age": "RenaissanceAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A long loggia and a domed chapel. Trains Physicians, the best healers",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Surgery",
+"Apothecary"
+]
+},
+"House": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Sun-dried brick walls and a flat roof. Houses more people than a hut.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Whitewashed Walls",
+"Upper Room"
+]
+},
+"HoverPool": {
+"age": "ElectricAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "An open garage where hover cars float on glowing pads. Builds Hover",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"HoverTankWorks": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A huge domed hangar. Builds Hover Tanks: heavy armour and a ray cannon.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Bay",
+"Deflector Shields"
+]
+},
+"HuntingLodge": {
+"age": "StoneAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A hide-roofed lodge hung with antlers and drying meat. Trains Hunters:",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Camp",
+"Better Weapons",
+"Seasoned Leaders"
+]
+},
+"HussarStables": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Elegant stables with arched doors and a cupola. Trains Hussars: fast",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Hut": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Houses your people.",
+"fps": 1.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Thatched Roof",
+"Wattle Walls"
+]
+},
+"InfantryBarracks": {
+"age": "ModernAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Rows of brick barracks and a sandbagged firing step. Trains Infantrymen",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Infirmary": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A tall brick infirmary with clean linen boiled by steam. Trains Field",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Surgical Ward",
+"Ether"
+]
+},
+"Insula": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A Roman apartment block. Houses many people.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Upper Storeys",
+"Fountain"
+]
+},
+"IronMine": {
+"age": "IronAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Digs iron ore out of the hills. Build it near iron ore.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Timber Shafts",
+"Ore Carts"
+]
+},
+"IroncladGate": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Iron-plated doors between armoured posts.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"IroncladWall": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Brick faced with riveted iron plate.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"JagerRange": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "\"A forester's lodge at the edge of a range. Trains J\\xE4gers: rifled",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"JetHangar": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A runway and a hardened hangar. Builds Jet Fighters: the fastest",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Runway",
+"Stealth Coating"
+]
+},
+"KnightsHall": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Stone stables for war horses. Trains Knights: armoured riders with",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"LaserTower": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slim white tower with a red-lensed emitter. Its beam crosses half",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Focusing Lens",
+"Ruby Rod"
+]
+},
+"LegionFort": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Trains Legionaries.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Testudo Drills",
+"Gladius Training",
+"Extra Contubernium"
+]
+},
+"LeviathanRoost": {
+"age": "InterstellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A great frame of rings where star whales rest between flights. Raises",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"LeylineNexus": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Standing stones where three leylines meet, wired to a transformer.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Fourth Line",
+"Deep Taps"
+]
+},
+"LookoutPlatform": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A platform of lashed poles with a spear-thrower on watch. Shoots raiders",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 985f51701151832469d539ac58bba960, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.45}"
+]
+],
+"ups": [
+"Hardened Points",
+"Taller Poles"
+]
+},
+"LoomOfWorlds": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A great loom where weavers pull threads of light out of the air and",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"LumberCamp": {
+"age": "StoneAge",
+"size": [
+2,
+1
+],
+"art": [
+2,
+2
+],
+"desc": "Chops wood.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Flint Axes",
+"Log Sledges"
+]
+},
+"MachineGunSchool": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A sandbagged firing line facing steel targets. Trains Machine Gunners:",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"MachineWorks": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A machine shop of lathes and belts: turns Steel and Coal into Gears.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Line Shafting",
+"Steam Hammers"
+]
+},
+"ManaWell": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A moonstone well where manastone is dissolved into glowing Mana.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Deeper Well",
+"Crystal Jars"
+]
+},
+"ManastoneMine": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "An open pit glittering with blue crystal. Must be built on or next",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Singing Picks",
+"Crystal Dowsing"
+]
+},
+"MarksmanTower": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slim stone tower with a loophole near the top. A marksman picks",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Rifled Barrel",
+"Steady Rest"
+]
+},
+"MechBay": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A gantry and a reactor bay for siege mechs: they stride over rough",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"MediLab": {
+"age": "ElectricAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white clinic with a healing-ray lamp on its roof. Trains Ray Nurses.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Ambulance Hover",
+"Regeneration Ray"
+]
+},
+"MerchantHouse": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall stucco house over a shop arcade. Houses 54 people.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Fourth Floor",
+"Balconies"
+]
+},
+"MeteorArray": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A great dish of star-steel turned to the sky. It calls meteors down",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Wider Dish",
+"Iron Stars"
+]
+},
+"MeteorMine": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A crane over a meteor crater, cutting starmetal from the fallen star.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Mana Saws",
+"Crater Survey"
+]
+},
+"Mint": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Strikes gold into coin. Every person pays a little Coin in taxes;",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Die Engravers",
+"Assay Office"
+]
+},
+"MissileBattery": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A rack of guided missiles. Each salvo bursts wide among the raiders.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Range",
+"Cluster Warheads"
+]
+},
+"Monastery": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A church, a cloister and herb gardens. Trains Monks, who heal your",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Infirmary",
+"Herbarium"
+]
+},
+"MotorPool": {
+"age": "ModernAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A corrugated garage and a fuel pump. Builds Armoured Cars: fast,",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"MudBrickGate": {
+"age": "BronzeAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Put it in a wall: your people and troops walk through, raiders have",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"MudBrickWall": {
+"age": "BronzeAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Drag out a line to build it. Blocks everyone; raiders have to smash",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"MusketRange": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A firing line and distant targets. Trains Arquebusiers: slow to load,",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"MusketeerBarracks": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A long Georgian barracks round a parade ground. Trains Musketeers:",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"NanoClinic": {
+"age": "InformationAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white clinic with a glowing cyan cross. Trains Nanomedics.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Med Drone",
+"Nanite Swarm"
+]
+},
+"Nanoassembler": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Parts slide out of a glowing assembler. Gears without end.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Parallel Lines",
+"Self-Repair"
+]
+},
+"Nanoforge": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A sleek forge where clouds of nanites knit steel. Steel without end.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Denser Swarm",
+"Atomic Printing"
+]
+},
+"NovaBattery": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat star-steel tower with a sun caught in a cage on top. Each",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Hotter Suns"
+]
+},
+"OilWell": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A nodding pump jack. Must be built on or next to Oil (black seeps",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Deeper Bore",
+"Diesel Pump"
+]
+},
+"OrbForge": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A domed forge where suns are caught in glass. Builds Sun Orbs: hovering",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Kiln",
+"Tempered Glass"
+]
+},
+"OrbitalUplink": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A mast and a dish aimed at the sky: it calls down a beam from a satellite",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Second Satellite",
+"Focused Beam"
+]
+},
+"PaladinCitadel": {
+"age": "StellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white citadel, a burning sword over its gate. Trains Solar Paladins.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Palisade": {
+"age": "StoneAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Drag out a line to build it. Blocks everyone; raiders have to smash",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"PalisadeGate": {
+"age": "StoneAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Put it in a wall: your people and troops walk through, raiders have",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ParadoxBattery": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tower with a clock for a face that fires before it aims. Each shot",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Wider Bursts"
+]
+},
+"PhaseGate": {
+"age": "InterstellarAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A gate that friends simply walk through.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"PhaseLance": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A spike of teal crystal that flickers in and out of the world as it",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Reach",
+"Harder Strikes"
+]
+},
+"PhaseWall": {
+"age": "InterstellarAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A shimmering wall of teal light that is only half in this world, and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"PikeYard": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A timbered barracks and drill yard. Trains Pikemen, whose long pikes",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Pillbox": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat concrete pillbox. Its machine gun swings to meet the raiders",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Twin Guns",
+"Range Finder",
+"Thicker Walls"
+]
+},
+"PlasmaRange": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A firing gallery facing holographic targets. Trains Plasma Gunners.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"PlasmaTankWorks": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A great black hangar. Builds Plasma Tanks.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Bay",
+"Reactive Armour"
+]
+},
+"PlasmaTurret": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A black dome turret with twin plasma barrels. A stream of star-hot",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Targeting Computer",
+"Hotter Plasma"
+]
+},
+"PowderMill": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A water-driven stamp mill: grinds Saltpetre and Charcoal into Gunpowder.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Corning Sieves",
+"Second Wheel"
+]
+},
+"PplAcademy": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A colonnaded grove where philosophers argue with their pupils. Schools",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplArcaneCollege": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Spired towers where apprentices learn to weave mana into code. Schools",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplBrewery": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Barley malted, mashed and brewed (and grapes trodden for wine). Ale",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplHoloStudio": {
+"age": "StellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Dream-weavers recording whole worlds of light. Holo-media keeps the",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplNeuralAcademy": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Students learn in linked dreams under a dome of sunlight. Schools",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplOmniversity": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A floating ring of halls where every world''s knowledge is taught.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplPlantation": {
+"age": "RenaissanceAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Rows of coffee bushes, sugar cane and spice, and a drying floor. Merchants",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplPolytechnic": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Red-brick lecture halls and workshops where engines are taught. Schools",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplPotter": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A potter''s wheel and a domed kiln: jars, bowls and lamps from clay.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplRadioWorks": {
+"age": "ElectricAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A chrome factory turning out radios, gramophones and, later, every",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplRadiumInstitute": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A gleaming tower of labs crowned with a Tesla spire. Schools people:",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplResearchInstitute": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Glass labs, a data centre and a campus lawn. Schools people: research",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplRoyalAcademy": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A domed hall of natural philosophers, its observatory and great library.",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplScriptorium": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Copyists at their desks, and later a printing press: books for burghers,",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PplTabletHouse": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Scribes teach the young their signs on clay tablets. Schools people:",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplUniversity": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Cloisters, a library and gowned masters teaching law, medicine and",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Teachers",
+"Great Library"
+]
+},
+"PplWeaver": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Flax and wool spun and woven on an upright loom. Cloth clothes nearly",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands",
+"Master Craft"
+]
+},
+"PrimordialGate": {
+"age": "UniversalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A gate of pearl-white stone under an arch of light.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"PrimordialWall": {
+"age": "UniversalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A wall of pearl-white stone from the first moment, rainbow light running",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"PrimordiumRift": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A crack in the world where stone from the first moment of everything",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Deeper Crack",
+"First Seams"
+]
+},
+"PrismVault": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A vault of crystal where sentinels grow facet by facet.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Vault",
+"Sharper Facets"
+]
+},
+"PrismWorks": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A crystal hall where faceted constructs turn out gears. Gears without",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Facets",
+"Endless Shifts"
+]
+},
+"PyramidForge": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A black pyramid hangar where gravity engines are raised. Builds Gravity",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Cradle",
+"Denser Stone"
+]
+},
+"Quarry": {
+"age": "StoneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Cuts stone.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bone Wedges",
+"Rope Hoists"
+]
+},
+"QuasarBattery": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A squat tower with a quasar's twin beams spinning on top. Each shot",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Wider Bursts"
+]
+},
+"QuicksilverMine": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Digs cinnabar from the hills and boils out the quicksilver. Must be",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Deeper Adit",
+"Better Retorts"
+]
+},
+"QuintessenceDistillery": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Stardust is distilled with mana into Quintessence, the fifth element,",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Purer Stills",
+"Mana Condensers"
+]
+},
+"RadiantSanctum": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of white pillars round a pool of light, where automata stand",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pool",
+"Brighter Halos"
+]
+},
+"RadiantWorks": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A glass hall where radiant constructs work without rest. Gears without",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Hands of Light",
+"Day and Night"
+]
+},
+"RailgunTower": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A brick base carrying a long aether railgun: it hurls a slug across",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Rails",
+"Aether Capacitors"
+]
+},
+"RamShed": {
+"age": "BronzeAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A yard and a hide-roofed shed where covered rams are built. Rams",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"Refinery": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Distillation towers and a flare stack: boils Oil into Fuel.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Cracking Tower",
+"Catalysts"
+]
+},
+"RidingSchool": {
+"age": "IronAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A timber school round a paddock, where riders learn to shoot from",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Paddock",
+"Horn Bows"
+]
+},
+"RifleRange": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A covered firing shed and iron targets far down the range. Trains",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"RiftMortar": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A cracked dome holding a small, angry rift. Each shot is a shard of",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Throw",
+"Wider Bursts"
+]
+},
+"RiftSpire": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slender spire much bigger inside than out, its windows opening onto",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Folded Halls",
+"Pocket Districts"
+]
+},
+"RiftTap": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of pylons round a small rift, drawing power from between worlds.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Wider Rift",
+"Steady Folds"
+]
+},
+"RiftbladeHall": {
+"age": "InterstellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A hall whose doorway shows a different room every time. Trains Riftblades.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"RiftstoneQuarry": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A quarry where the stone flickers half out of the world. Must be built",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Phase Picks",
+"Fold Survey"
+]
+},
+"RiverAquafarm": {
+"age": "InformationAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Glowing fish pens out on the water, watched over by a white research",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Kelp Pens",
+"Smart Feeders"
+]
+},
+"RiverBridgeEnergy": {
+"age": "ElectricAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A glowing walkway of hard force between humming pylons. Reaches 11",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverBridgeIron": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Riveted iron plate on lattice girders. Reaches 6 tiles out from the",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverBridgeSteel": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A road deck with crash rails and street lamps. Reaches 8 tiles out",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverBridgeStone": {
+"age": "ClassicalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Cobbled arches between stout piers. Reaches 4 tiles out from the bank,",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverBridgeWood": {
+"age": "BronzeAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Planks on piles driven into the riverbed, with a rope rail. Reaches",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverCannery": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A brick cannery on a stone quay, its crane swinging crates of tins",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Steam Trawlers",
+"Tin Cans"
+]
+},
+"RiverFishery": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A timber smokehouse, barrels of salt herring and a sailing smack",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Smokehouse",
+"Herring Fleet"
+]
+},
+"RiverFishingDock": {
+"age": "StoneAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A reed hut on stilts, nets drying on poles and a dugout pulled up",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Nets",
+"Drying Racks"
+]
+},
+"RiverFord": {
+"age": "StoneAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Stepping stones on a gravel bar across the shallows. Reaches 1 tile",
+"fps": 4.0,
+"sort": 0.97,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RiverGalleyDock": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A stone quay and a boathouse, a galley on the slip. Trains War Galleys",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Slip",
+"Bronze Rams",
+"Oar Banks"
+]
+},
+"RiverHoverDock": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A landing pad of glowing rings and a dome hangar, a hover-barge humming",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Extra Pad",
+"Galvanic Guns",
+"Field Hulls"
+]
+},
+"RiverLongshipYard": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A long timber hall and a dragon-prowed longship on its rollers. Trains",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Extra Slip",
+"Shield Walls",
+"Veteran Crews"
+]
+},
+"RiverRaftLanding": {
+"age": "StoneAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A log slipway, bundles of reeds drying and a raft being lashed together.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Raft",
+"Hide Sails"
+]
+},
+"RiverShipyard": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A galleon rising in its frame of props, a sheer-legs crane and stacks",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Dry Dock",
+"Bronze Cannon",
+"Copper Sheathing"
+]
+},
+"RiverSteamDockyard": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "An ironclad in a dry dock under an iron gantry, brick sheds and a",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Berth",
+"Armour Belt",
+"Breech Loaders"
+]
+},
+"RobotFoundry": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A chrome-domed foundry where giant robots are switched on for the",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Assembly Bay",
+"Positronic Brains"
+]
+},
+"RocketBattery": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A motor pool and a control bunker for missile carriers: they ripple",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"RocketPad": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A launch pad and a gantry. Trains Rocketeers, who fly on rocket packs",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Pad",
+"Atomic Packs"
+]
+},
+"RoyalAcademy": {
+"age": "EnlightenmentAge",
+"size": [
+5,
+5
+],
+"art": [
+5,
+6
+],
+"desc": "A palace given over to argument: philosophers, surgeons and engineers",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RoyalBank": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A Palladian bank with a giant portico and the royal arms. Turns gold",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Banknotes",
+"Bullion Vault"
+]
+},
+"RuneQuarry": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Cuts runestone from the hills. Must be built on or next to a Runestone",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Rune Masons",
+"Glyph Saws"
+]
+},
+"RuneShrine": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of carved stones. Trains Rune Wardens, who loose bolts of rune-light",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Deeper Carvings",
+"Ley Line"
+]
+},
+"Runeforge": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge hall where runes are hammered into the steel. Steel without",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Rune Anvils",
+"Singing Hammers"
+]
+},
+"RunewardGate": {
+"age": "ArcaneAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A moonstone gate that knows its friends.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"RunewardWall": {
+"age": "ArcaneAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Pale moonstone, warded with glowing runes.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SaltpetreWorks": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Nitre beds and boiling vats. Must be built on or next to Saltpetre",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Beds",
+"Copper Vats"
+]
+},
+"SeaBeacon": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A cairn tower with a fire basket on top. Beam: 14 tiles. Its beam",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Pitch Fires"
+]
+},
+"SeaCogHarbour": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A stone harbour wall, a treadwheel crane and cogs with high castles",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Treadwheel Crane",
+"Counting House"
+]
+},
+"SeaContainerPort": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Stacks of containers and a gantry crane over a container ship. Build",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Gantry",
+"Automated Yard"
+]
+},
+"SeaDeepHarvester": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A white hub sending harvester drones out to shoals 22 tiles away,",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Swarm Drones",
+"Bycatch Filters"
+]
+},
+"SeaDome": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A glass dome on a ring of floats with gardens and towers inside:",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Hanging Gardens",
+"Second Ring"
+]
+},
+"SeaFishPens": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Stone-walled pens let into the shore, where fish are kept and fattened.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Pens",
+"Breeding Tanks"
+]
+},
+"SeaFishWeir": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A fence of stakes and wicker out into the water that steers fish into",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Wicker Traps",
+"Second Weir"
+]
+},
+"SeaFloatingHomes": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Houses on pontoons linked by gangways, solar panels on the roofs:",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pontoon"
+]
+},
+"SeaHarpoonWharf": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Steam catchers with harpoon guns at the bow, out to 24 tiles: they",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Explosive Harpoons",
+"Factory Ship"
+]
+},
+"SeaHoverQuay": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Glowing landing rings on the water and a dome terminal for hover-barges.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Extra Ring",
+"Traffic Control"
+]
+},
+"SeaKelpFarm": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Rows of floats with kelp growing on lines beneath: a big, steady",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Longer Lines",
+"Nutrient Pumps"
+]
+},
+"SeaLampLighthouse": {
+"age": "EnlightenmentAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A banded tower with an oil lamp behind a ground-glass lens. Beam:",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Fresnel Lens",
+"Fog Horn"
+]
+},
+"SeaLeviathanRanch": {
+"age": "ArcaneAge",
+"size": [
+4,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A pen of rune-carved posts out in the sea where tamed leviathans graze,",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Song Circles",
+"Second Pen"
+]
+},
+"SeaLighthouse": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A tall stone pharos with a keeper''s lodge and a great fire behind",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bronze Mirrors",
+"Keeper's Watch"
+]
+},
+"SeaOilRig": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Steel legs standing in the open sea, a derrick and a gas flare. Drills",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Well",
+"Deep Drill"
+]
+},
+"SeaPearlDivers": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A diving platform over clear water. Its divers work the oyster beds",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Diving Stones",
+"Oyster Knives"
+]
+},
+"SeaPierHouses": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Timber-framed houses on a pier with washing lines between. Build",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Upper Floors",
+"Fish Market"
+]
+},
+"SeaPlanktonLattice": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A lattice of glowing tubes where plankton blooms under tuned light:",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bloom Lamps",
+"Seeded Strains"
+]
+},
+"SeaSaltPans": {
+"age": "BronzeAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Shallow pans of brine drying in the sun, white salt raked into heaps.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Pans"
+]
+},
+"SeaStarSpire": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A slender crystal spire throwing a star-coloured beam out over the",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Focusing Rings",
+"Starfire Core"
+]
+},
+"SeaSteamerDocks": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Brick warehouses, a coaling tower and steamships at the iron quay.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Coaling Tower",
+"Wet Dock"
+]
+},
+"SeaStiltHuts": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Reed huts on posts over the shallows, a walkway between. Build them",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Reed Walls",
+"Raised Floors"
+]
+},
+"SeaStormBarrier": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A curved wall of concrete and steel that throws the waves back. Drag",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SeaTidalGenerator": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A barrage across the shoreline with turbines turned by the tide:",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Turbines",
+"Tide Gates"
+]
+},
+"SeaTradingPort": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A customs house with a clock, warehouses and the masts of galleons",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bonded Warehouse",
+"Customs House"
+]
+},
+"SeaTrawlerPort": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A concrete quay with an ice plant and big diesel stern trawlers that",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Freezer Holds",
+"Fish Finders"
+]
+},
+"SeaVoidMooring": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Black stone piers into a sea of starlight, and void barges moored",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pylon",
+"Tide Charts"
+]
+},
+"SeaVoidTrawler": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A dock of star-steel whose trawlers draw nets of light through the",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tide Engines",
+"Starlight Nets"
+]
+},
+"SeaWall": {
+"age": "IronAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Great dressed stones heaped against the waves. Drag out a line along",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SeaWhalingStation": {
+"age": "MedievalAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slipway with whaleboats, a try-works boiling blubber and barrels",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Try-Works",
+"Second Boat"
+]
+},
+"SeaWharf": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A timber wharf and a warehouse of amphorae; round-bellied merchant",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Berth",
+"Warehouse"
+]
+},
+"SeedYard": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A garden of gantries where living ships grow like seeds. Builds Genesis",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Seed",
+"Living Hulls"
+]
+},
+"SeraphSpire": {
+"age": "UniversalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white spire ringed with halos, where Seraphs fold their six wings",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"ShamansHut": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A round hut of wattle and hide, herbs drying in the smoke and charms",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Fire",
+"Strong Medicine"
+]
+},
+"SiegeWorks": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A riveting shed and a test track for steam siege tanks: armoured,",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"SiegeWorkshop": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Carpenters and rope-makers build onagers here: they lob stones at",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"SiegeYard": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A timber yard with a crane where trebuchets are raised. They throw",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"SiliconQuarry": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "An open pit of pale quartz. Must be built on or next to Silicon, or",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Excavators",
+"Sifting Drones"
+]
+},
+"SingularityLance": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A black spire with a point of collapsed star at its tip that fires",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Longer Reach",
+"Harder Strikes"
+]
+},
+"SkirmisherCamp": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Trains Peltasts: javelin throwers with light crescent shields.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Throwing Loops",
+"Iron Heads",
+"Pelta Shields"
+]
+},
+"SkyBank": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A sleek bank under a swooping roof and a starburst sign. Coin by the",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Credit Cards",
+"Computer Ledgers"
+]
+},
+"SkylancerHangar": {
+"age": "AstralAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A hangar with a launch rail on its roof. Builds Skylancers: mana",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"SkylineTower": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slim modernist tower on stilts with ribbons of glass. Houses 110",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Penthouse",
+"Express Lifts"
+]
+},
+"Skyscraper": {
+"age": "ModernAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+8
+],
+"desc": "A hundred floors of steel and glass, so tall its top is in the clouds.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SkyshipDock": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A mooring tower on a paved apron. Builds Skyships: steel-hulled,",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Mooring",
+"Warded Hulls"
+]
+},
+"SlingerCamp": {
+"age": "IronAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Trains Slingers: cheap ranged troops hurling stones.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lead Bullets",
+"Longer Cords",
+"Pebble Pile"
+]
+},
+"SmartTower": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A dark-glass tower that runs itself, a garden on its roof. Houses",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Sky Garden",
+"Smart Lifts"
+]
+},
+"Smithy": {
+"age": "IronAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Forges iron and charcoal into tools. Iron Age and later upgrades need",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bellows",
+"Second Forge"
+]
+},
+"SniperNest": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall concrete tower with sandbags on top. Its sniper's scoped rifle",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Telescopic Sight",
+"Heavy Rounds"
+]
+},
+"SolarCollector": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tower of light fed by a field of mirrors that turn with the sun.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"More Mirrors",
+"Noon Tracking"
+]
+},
+"SolarDock": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tall dock with golden mooring arms, a barque's sails of light unfurling",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Mooring",
+"Light Wards"
+]
+},
+"SpaceElevator": {
+"age": "AstralAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+9
+],
+"desc": "A tether from the ground to a station in orbit. Ships fly faster",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SpearGuardHall": {
+"age": "IronAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A long hall with round shields hung down its walls. Trains Spear",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Camp",
+"Better Weapons",
+"Seasoned Leaders"
+]
+},
+"SpecOpsBase": {
+"age": "InformationAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A low black compound with a radar mast. Trains Commandos.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"SpellbladeHall": {
+"age": "ArcaneAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A long moonstone hall, a great runeblade standing before its door.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"SpireOfLights": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A slender moonstone tower, a crystal floating over its roof. Houses",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Hanging Halls",
+"Folded Rooms"
+]
+},
+"Stables": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Trains Horsemen, fast cavalry that run down raiders.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Saddle Blankets",
+"Lances",
+"Paddock"
+]
+},
+"StarArcology": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tower of star-steel and glass that holds a whole town, rings of",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Garden Ring",
+"Sky Decks"
+]
+},
+"StarExchange": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A hall under a dome of glass, prices glowing on a star-map overhead.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Star Ledger",
+"Seven-World Trade"
+]
+},
+"StarFortGate": {
+"age": "EnlightenmentAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A stone gate between angled bastions.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StarFortWall": {
+"age": "EnlightenmentAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A low, angled rampart of dressed limestone.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StarFoundry": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A foundry of star-steel where starmetal is folded into the steel.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Star Crucibles",
+"Folding Presses"
+]
+},
+"StarGate": {
+"age": "GalacticAge",
+"size": [
+4,
+4
+],
+"art": [
+0,
+0
+],
+"desc": "A silver ring on two pylons, vast enough to fold space through, another",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StardustCollector": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A field of nets and funnels catching the dust of dead stars as it",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Finer Nets",
+"Star Survey"
+]
+},
+"StarfallSpire": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A needle of a spire with a star circling its tip. It pulls falling",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Wider Sky",
+"Heavier Stars"
+]
+},
+"StarknightHall": {
+"age": "AstralAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A hall of star-steel, its door flanked by blades of light. Trains",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Starport": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A landing pad with a control tower and a docking cradle. Builds Star",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pad",
+"Ward Shields"
+]
+},
+"StarwardGate": {
+"age": "AstralAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A star-steel gate that slides aside for friends.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StarwardWall": {
+"age": "AstralAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Panels of dark star-steel, seamed with gold, starlight glittering",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StarweaverConclave": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A dome where little galaxies turn over the students' heads. Trains",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"SteamGunTurret": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "An enclosed iron turret on a brick base. Its gunners work in safety",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Rifled Barrel",
+"High Explosive",
+"Armour Plate"
+]
+},
+"SteelMill": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A long shed of open-hearth furnaces under a row of stacks. Steel by",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Oxygen Lances",
+"Strip Mill"
+]
+},
+"Steelworks": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A blast house and water-driven bellows: fires Iron with Charcoal",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Furnace",
+"Trip Hammer"
+]
+},
+"StellarAnvil": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge round an anvil of neutron-star matter. Steel without end.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Heavier Anvil",
+"Star-Hot Hearths"
+]
+},
+"StoneCircle": {
+"age": "StoneAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+5
+],
+"desc": "A ring of great standing stones that marks the turning of the year.",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StoneGatehouse": {
+"age": "IronAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Put it in a wall: your people and troops walk through, raiders have",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StoneHouse": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Solid stone walls and a chimney. Houses more people.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tiled Roof",
+"Courtyard"
+]
+},
+"StoneTower": {
+"age": "IronAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A stone tower; its archer shoots raiders in range.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 49364285e64a6e94f91e36c14d348f09, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.45}"
+]
+],
+"ups": [
+"Higher Battlements",
+"Iron Arrowheads",
+"Thick Walls"
+]
+},
+"StoneWall": {
+"age": "IronAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Drag out a line to build it. Blocks everyone; raiders have to smash",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"StrikeUplink": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A dish array that links to the fleet overhead. Its orbital beacons",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"SunForge": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A forge under a great mirror, its crucible heated by focused sunlight.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Mirror",
+"Noon Crucibles"
+]
+},
+"SunLance": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A white needle crowned with a lens of heliolite that fires bolts of",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Clearer Lens",
+"Noon Light"
+]
+},
+"SunfireRefinery": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Heliolite is melted with mana under a lens into Sunfire, bottled light",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Finer Lenses",
+"Mana Cooling"
+]
+},
+"Sunmarket": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A golden hall where bottled sunlight is traded. Coin from sunfire.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bottled Dawn",
+"Solar Guilds"
+]
+},
+"SunwardGate": {
+"age": "StellarAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A gate of white stone and gold that opens like a sunrise.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SunwardWall": {
+"age": "StellarAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "White stone inlaid with gold suns that glow at dusk.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"SunwingAerie": {
+"age": "StellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A tall perch of white stone where wings of light are woven. Trains",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"SupernovaArray": {
+"age": "GalacticAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of mirrors round a captured supernova. It burns raiders from",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Further Still",
+"Heavier Blows"
+]
+},
+"SurgeonsHall": {
+"age": "EnlightenmentAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A limestone hall with a domed anatomy theatre. Trains Regimental Surgeons.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lying-in Ward",
+"Anatomy Lessons"
+]
+},
+"TankFactory": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A huge assembly hall with tanks rolling out of its doors. Builds",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Line",
+"Sloped Armour"
+]
+},
+"TechnomancyCollege": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A tower of glass and star-steel, its spells running as light down",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"TempleOfLife": {
+"age": "GalacticAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A temple of living crystal where a great tree grows out of starlight.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Loom",
+"Endless Thread"
+]
+},
+"TempleOfLight": {
+"age": "ArcaneAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A white temple under a turning golden sun. Trains Lightbringers.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Choir",
+"Dawn Hymn"
+]
+},
+"TempleOfPaths": {
+"age": "InterstellarAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A temple of endless corridors folded into one room. Trains Riftmenders.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Path",
+"Unwound Wounds"
+]
+},
+"TercioBarracks": {
+"age": "RenaissanceAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Brick barracks and a drill square. Trains Halberdiers in breastplates.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"Terrace": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A row of narrow brick houses with chimney pots. Houses 72 people.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Attic Rooms",
+"Gas Lighting"
+]
+},
+"TeslaCoil": {
+"age": "ElectricAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall coil topped with a copper ball. Lightning leaps from it to",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 0.85, y: 1.45}"
+]
+],
+"ups": [
+"Bigger Ball",
+"Overcharge"
+]
+},
+"TeslaTower": {
+"age": "ElectricAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+8
+],
+"desc": "A copper tower of lightning that sends power through the air. +30%",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"ThroneWorks": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A star-steel hall with a launch ring before it, a throne hovering",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Ring",
+"Ward Shields"
+]
+},
+"ThrowingGround": {
+"age": "StoneAge",
+"size": [
+3,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A trampled field with straw targets and a rack of light spears. Trains",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Camp",
+"Better Weapons",
+"Seasoned Leaders"
+]
+},
+"Timeworks": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A workshop under a great clock where the hours run faster than outside.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Faster Hours",
+"Stolen Minutes"
+]
+},
+"TitanVault": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A bronze vault where time stands still, Chrono Titans waiting in it",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Titan",
+"Stopped Hearts"
+]
+},
+"Townhouse": {
+"age": "MedievalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Half-timbered houses with jettied upper floors. Houses 40 people.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Third Storey",
+"Glazed Windows"
+]
+},
+"TradeCaravanserai": {
+"age": "ClassicalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A walled courtyard for caravans to rest in, with a great arched gate.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Stables",
+"Bazaar"
+]
+},
+"TradeCoachingInn": {
+"age": "RenaissanceAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A timber-framed inn with a swinging sign and a coach house. Runs",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Post House",
+"Merchant Guild"
+]
+},
+"TradeHoverPort": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A landing pad of glowing rings and a dome hangar. Runs hover freighters",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Pad",
+"Grav Cradles"
+]
+},
+"TradeMaglevGuideway": {
+"age": "ElectricAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A pale concrete beam with a humming strip of galvanic coils. Drag",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TradeMaglevTerminal": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A streamlined terminal of chrome and neon over a humming guideway.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Freight Deck",
+"Galvanic Coils"
+]
+},
+"TradePost": {
+"age": "BronzeAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A mud-brick store and an awning over sacks of grain and pots of oil.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Wagon",
+"Storehouse"
+]
+},
+"TradeRailStation": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A brick station with a clock tower and an iron canopy over the platform.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Goods Yard",
+"Express Line"
+]
+},
+"TradeRailTrack": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Iron rails spiked to wooden sleepers on a bed of ballast. Drag out",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TradeRoadAsphalt": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Smooth black tarmac with a dashed white line down the middle. Drag",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TradeRoadCobble": {
+"age": "ClassicalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Rounded setts laid in sand between kerb stones. Drag out a line like",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TradeRoadDirt": {
+"age": "BronzeAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Packed earth worn into ruts by cartwheels. Drag out a line like a",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TradeRoadMacadam": {
+"age": "EnlightenmentAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "Layers of crushed stone, rolled hard and cambered to shed the rain.",
+"fps": 4.0,
+"sort": 4.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"TrooperAcademy": {
+"age": "ElectricAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A low modernist academy with a rocket on a plinth. Trains Ray Troopers.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Drill Yard",
+"Steel Harness",
+"Veteran Captains"
+]
+},
+"UniversalExchange": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A hall where every coin that ever was is good, the ceiling a window",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Every Coin That Was",
+"The Last Ledger"
+]
+},
+"UnmakingEngine": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A ring of pale stone round a fold in the world. Reality breakers float",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crew",
+"Master Engineers"
+]
+},
+"UraniumMine": {
+"age": "ElectricAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A shaft with yellow hazard bands, green ore glowing in the carts.",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lead Shielding",
+"Deep Shaft"
+]
+},
+"UtlAetherReactor": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A spire where a bead of aether burns inside spinning golden rings.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Harmonic Rings"
+]
+},
+"UtlAqueduct": {
+"age": "ClassicalAge",
+"size": [
+1,
+1
+],
+"art": [
+0,
+0
+],
+"desc": "A stone channel carried on arches, falling gently all the way from",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlAtmoExtractor": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Chilled fins wring water out of the air itself: it works anywhere,",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlBeamRelay": {
+"age": "StellarAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A crystal lens on a slender tower, passing power up to the collectors",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlCistern": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A plastered stone tank sunk into the ground, filled by the rain from",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlCityPark": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Lawns, plane trees and a bandstand: the lungs of the industrial city.",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Boating Lake"
+]
+},
+"UtlCoalPlant": {
+"age": "ModernAge",
+"size": [
+4,
+3
+],
+"art": [
+4,
+5
+],
+"desc": "Cooling towers, a turbine hall and a coal yard: a lot of power and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Electrostatic Precipitators",
+"Supercritical Boilers"
+]
+},
+"UtlDataCentre": {
+"age": "InformationAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A windowless hall of humming server racks and chillers on the roof.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Liquid Cooling",
+"Optical Backbone"
+]
+},
+"UtlDataRelay": {
+"age": "InformationAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+3
+],
+"desc": "A mast of antennas and microwave dishes blinking red at the top:",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlDysonCollector": {
+"age": "InterstellarAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+5
+],
+"desc": "The ground station of a swarm of mirrors round the star: a pillar",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Denser Swarm"
+]
+},
+"UtlFontOfWaters": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A rune-carved basin that never empties, its water drawn from somewhere",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlFountain": {
+"age": "ClassicalAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A castellum where the aqueduct ends, sharing its water out to the",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Lead Pipes"
+]
+},
+"UtlGarden": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Walled beds of herbs and fruit trees round a sundial: sweet air in",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlHydroDam": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A stone weir across the stream and a turbine hall on the bank: clean",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Turbine"
+]
+},
+"UtlLeyObelisk": {
+"age": "ArcaneAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+3
+],
+"desc": "A rune-cut standing stone that sings power along the ley lines to",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlManaReactor": {
+"age": "ArcaneAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A ring of runestones round a blazing crystal, wound in copper: mana",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Crystal"
+]
+},
+"UtlMatterSynth": {
+"age": "GalacticAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Water assembled molecule by molecule from raw energy, for a whole",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlMindwebSpire": {
+"age": "AstralAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+4
+],
+"desc": "A spire of violet crystal where seers sit linked mind to mind, thinking",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlNoosphere": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A lattice of light rising into the sky that links every mind and machine",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlNuclearPlant": {
+"age": "ElectricAge",
+"size": [
+4,
+4
+],
+"art": [
+4,
+5
+],
+"desc": "A chrome reactor dome, glowing blue, between two cooling towers:",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Breeder Core",
+"Containment Field"
+]
+},
+"UtlOilPlant": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Fuel tanks, a boiler and a striped chimney. Burns oil; needs cooling",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Gas Turbines",
+"Combined Cycle"
+]
+},
+"UtlPowerPole": {
+"age": "IndustrialAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+2
+],
+"desc": "A creosoted wooden pole with a crossarm and glass insulators: a power",
+"fps": 1.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlPumpStation": {
+"age": "IndustrialAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A brick engine house where a beam engine pumps from a bored well into",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Triple Expansion",
+"Second Bore"
+]
+},
+"UtlPurifier": {
+"age": "ModernAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Settling tanks, sand filters and a chlorine house: clean water for",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Ozone Towers",
+"Membrane Filters"
+]
+},
+"UtlPylon": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+3
+],
+"desc": "A lattice tower carrying the high-voltage lines between districts",
+"fps": 1.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlQuantumNode": {
+"age": "InterstellarAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A frosted vacuum chamber holding entangled atoms: data anywhere in",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlRecycler": {
+"age": "ModernAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "Sorting belts, balers and a furnace that burns clean: the works round",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlScrubber": {
+"age": "InformationAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+4
+],
+"desc": "A tall tower of fans and filter beds drawing the smog in and breathing",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Fan Bank"
+]
+},
+"UtlSolarFarm": {
+"age": "InformationAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Rows of dark glass panels turning to follow the sun. Clean power;",
+"fps": 2.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tracking Mounts"
+]
+},
+"UtlSteamDynamo": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "A boiler house and a roaring dynamo under a tall chimney: the first",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Compound Engine",
+"Feedwater Heater"
+]
+},
+"UtlStellarTap": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A mirrored dish that catches a beam sent down from collectors circling",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Beam"
+]
+},
+"UtlSubstation": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "Transformers humming behind a fence: they power a whole district",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlSylvanGrove": {
+"age": "ArcaneAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Enchanted trees with silver leaves round a dryad''s pool: they drink",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlTerraformer": {
+"age": "StellarAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A towering engine that cleans the sky for miles and, on toxic worlds,",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlTeslaMast": {
+"age": "ElectricAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+3
+],
+"desc": "A copper mast topped with a crackling sphere: power sent through",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlVoidEngine": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "A black sphere in a cage of light, drawing power out of empty space",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Singularity"
+]
+},
+"UtlWaterTower": {
+"age": "IndustrialAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+4
+],
+"desc": "A riveted iron tank on a brick tower, keeping the pressure up in the",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"UtlWaterwheel": {
+"age": "RenaissanceAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "A great undershot wheel turning in the stream, working a chain of",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Wheel"
+]
+},
+"UtlWindTurbine": {
+"age": "ModernAge",
+"size": [
+1,
+1
+],
+"art": [
+1,
+3
+],
+"desc": "A tall white mast and three long blades. Clean, small, and best on",
+"fps": 8.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": []
+},
+"Valetudinarium": {
+"age": "ClassicalAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A hospital. Trains Capsarii: medics who follow your troops and heal",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Herb Garden",
+"Surgeons' Tools"
+]
+},
+"WalkerWorks": {
+"age": "ModernAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tall gantry shed where diesel walkers are bolted together. The automaton,",
+"fps": 5.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Gantry",
+"Aether Pistons"
+]
+},
+"WarpCellPlant": {
+"age": "InterstellarAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Riftstone is folded with mana into Warp Cells: a pocket of bent space",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tighter Folds",
+"Mana Seals"
+]
+},
+"WarriorLodge": {
+"age": "BronzeAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "Trains Bronze Spearmen.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Shield Wall Drills",
+"Bronze Spearheads",
+"Great Hall"
+]
+},
+"Watchtower": {
+"age": "BronzeAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "An archer on an open platform shoots raiders in range.",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 21300000, guid: 64cf9caa9961c9e448990cd9b75505c5, type: 3}"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.45}"
+]
+],
+"ups": [
+"Taller Tower",
+"Bronze-Tipped Arrows",
+"Bronze Plating"
+]
+},
+"WildBeastPen": {
+"age": "StoneAge",
+"size": [
+3,
+2
+],
+"art": [
+3,
+3
+],
+"desc": "A stockade, a cage and some very brave tamers. They tame wolves and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Bigger Pens",
+"Strong Leashes",
+"Patient Tamers"
+]
+},
+"WildHuntCamp": {
+"age": "StoneAge",
+"size": [
+2,
+2
+],
+"art": [
+2,
+3
+],
+"desc": "Hunters'' tents and drying racks. Its hunters bring in food from",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Skinning Racks",
+"Wider Trails",
+"Smokehouse"
+]
+},
+"WildMenagerie": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Gilded cages and an aerie. Tames every beast of the home world within",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Aerie",
+"Beast Armour",
+"Master Tamers"
+]
+},
+"WildRanch": {
+"age": "MedievalAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Fenced pastures where wild herds are rounded up and kept. Food (and,",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Tannery",
+"Drovers",
+"Winter Barns"
+]
+},
+"WildReserve": {
+"age": "IndustrialAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+4
+],
+"desc": "Wardens, a lodge and a great deal of wild land. Food and coin from",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Game Wardens",
+"Rail Siding",
+"Cold Store"
+]
+},
+"WildXenoLab": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Domes of glass where alien beasts are studied and bred. Much food",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Gene Bank",
+"Drone Herders",
+"Cloning Vats"
+]
+},
+"WildXenoPen": {
+"age": "AstralAge",
+"size": [
+3,
+3
+],
+"art": [
+3,
+5
+],
+"desc": "Force-fenced habitats for the beasts of other worlds. Tames any beast",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Habitat Domes",
+"Neural Harness",
+"Xeno Handlers"
+]
+},
+"WorldEngineCradle": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A cradle where little planets are grown, given rings and a sky, and",
+"fps": 4.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Second Cradle",
+"Brighter Suns"
+]
+},
+"WorldTree": {
+"age": "UniversalAge",
+"size": [
+2,
+2
+],
+"art": [
+0,
+0
+],
+"desc": "A tree the size of a city, grown from a seed of creation, its branches",
+"fps": 3.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"New Branches",
+"Canopy Cities"
+]
+},
+"ZeroPointTap": {
+"age": "UniversalAge",
+"size": [
+3,
+3
+],
+"art": [
+0,
+0
+],
+"desc": "A ring round nothing at all, drawing power out of the empty middle.",
+"fps": 6.0,
+"sort": 0.0,
+"op": [
+[
+"operatorIdle",
+"{fileID: 0}"
+],
+[
+"operatorShoot",
+"[]"
+],
+[
+"operatorReleaseFrame",
+"2"
+],
+[
+"operatorOffset",
+"{x: 1, y: 1.3}"
+]
+],
+"ups": [
+"Emptier Nothing",
+"Deeper Zero"
+]
+}
+}
